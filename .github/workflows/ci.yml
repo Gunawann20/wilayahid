@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+
+      - name: Build
+        run: go build ./...
+
+      - name: Test
+        run: go test ./...
+
+      - name: Validate dataset
+        run: go run ./cmd/cli validate --path data/datasets
+
+  api-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+
+      - name: Build API
+        run: go build -o /dev/null ./cmd/api/...
+
+      - name: API tests
+        run: go test ./internal/api/... ./internal/services/... ./internal/cache/... ./sdk/go/wilayah/...
+
+  sdk-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Node SDK tests
+        run: cd sdk/node && npm test
+
+      - name: Python SDK tests
+        run: cd sdk/python && python3 -m unittest discover -s tests -q
+
+  cdn-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build CDN bundle
+        run: make cdn-build
+
+      - name: Verify manifest
+        run: test -f dist/cdn/manifest.json

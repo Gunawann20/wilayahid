@@ -1,0 +1,51 @@
+[
+    {
+      "id": "1101012001",
+      "district_id": "110101",
+      "code": "1101012001",
+      "name": "Keude Bakongan",
+      "is_active": true
+    },
+    {
+      "id": "1101012002",
+      "district_id": "110101",
+      "code": "1101012002",
+      "name": "Ujong Mangki",
+      "is_active": true
+    },
+    {
+      "id": "1101012003",
+      "district_id": "110101",
+      "code": "1101012003",
+      "name": "Ujong Padang",
+      "is_active": true
+    },
+    {
+      "id": "1101012004",
+      "district_id": "110101",
+      "code": "1101012004",
+      "name": "Gampong Drien",
+      "is_active": true
+    },
+    {
+      "id": "1101012015",
+      "district_id": "110101",
+      "code": "1101012015",
+      "name": "Darul Ikhsan",
+      "is_active": true
+    },
+    {
+      "id": "1101012016",
+      "district_id": "110101",
+      "code": "1101012016",
+      "name": "Padang Beurahan",
+      "is_active": true
+    },
+    {
+      "id": "1101012017",
+      "district_id": "110101",
+      "code": "1101012017",
+      "name": "Gampong Baro",
+      "is_active": true
+    }
+]

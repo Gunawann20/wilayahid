@@ -1,0 +1,25 @@
+{
+  "version": "2026.2",
+  "changes": {
+    "districts": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "provinces": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "regencies": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "villages": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    }
+  }
+}

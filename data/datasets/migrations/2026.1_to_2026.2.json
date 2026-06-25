@@ -1,0 +1,26 @@
+{
+  "from": "2026.1",
+  "to": "2026.2",
+  "changes": {
+    "districts": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "provinces": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "regencies": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    "villages": {
+      "added": [],
+      "updated": [],
+      "removed": []
+    }
+  }
+}

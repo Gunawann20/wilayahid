@@ -1,0 +1,11 @@
+[
+    {
+        "id": "11",
+        "code": "11",
+        "name": "Aceh",
+        "aliases": [],
+        "is_active": true,
+        "effective_from": "2000-01-01",
+        "effective_until": null
+    }
+]

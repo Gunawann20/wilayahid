@@ -1,0 +1,22 @@
+dataset:
+  path: data/datasets
+
+database:
+  dsn: postgres://wilayahid:wilayahid@localhost:5432/wilayahid?sslmode=disable
+
+log:
+  level: info
+
+api:
+  host: "0.0.0.0"
+  port: 3000
+  driver: json
+  rate_limit: 100
+
+cache:
+  type: null
+  ttl_seconds: 300
+  redis:
+    addr: "localhost:6379"
+  file:
+    path: ".cache/wilayah"
