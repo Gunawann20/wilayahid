@@ -1,0 +1,2753 @@
+[
+  {
+    "id": "1901011001",
+    "district_id": "190101",
+    "code": "1901011001",
+    "name": "Sungailiat",
+    "is_active": true
+  },
+  {
+    "id": "1901011002",
+    "district_id": "190101",
+    "code": "1901011002",
+    "name": "Sri Menanti",
+    "is_active": true
+  },
+  {
+    "id": "1901011003",
+    "district_id": "190101",
+    "code": "1901011003",
+    "name": "Kudai",
+    "is_active": true
+  },
+  {
+    "id": "1901011004",
+    "district_id": "190101",
+    "code": "1901011004",
+    "name": "Sinar Baru",
+    "is_active": true
+  },
+  {
+    "id": "1901011005",
+    "district_id": "190101",
+    "code": "1901011005",
+    "name": "Kenanga",
+    "is_active": true
+  },
+  {
+    "id": "1901011006",
+    "district_id": "190101",
+    "code": "1901011006",
+    "name": "Parit Padang",
+    "is_active": true
+  },
+  {
+    "id": "1901011008",
+    "district_id": "190101",
+    "code": "1901011008",
+    "name": "Sinar Jaya Jelutung",
+    "is_active": true
+  },
+  {
+    "id": "1901011009",
+    "district_id": "190101",
+    "code": "1901011009",
+    "name": "Matras",
+    "is_active": true
+  },
+  {
+    "id": "1901011010",
+    "district_id": "190101",
+    "code": "1901011010",
+    "name": "Jelitik",
+    "is_active": true
+  },
+  {
+    "id": "1901011011",
+    "district_id": "190101",
+    "code": "1901011011",
+    "name": "Surya Timur",
+    "is_active": true
+  },
+  {
+    "id": "1901011012",
+    "district_id": "190101",
+    "code": "1901011012",
+    "name": "Lubuk Kelik",
+    "is_active": true
+  },
+  {
+    "id": "1901011013",
+    "district_id": "190101",
+    "code": "1901011013",
+    "name": "Bukit Betung",
+    "is_active": true
+  },
+  {
+    "id": "1901012007",
+    "district_id": "190101",
+    "code": "1901012007",
+    "name": "Rebo",
+    "is_active": true
+  },
+  {
+    "id": "1901021001",
+    "district_id": "190102",
+    "code": "1901021001",
+    "name": "Kuto Panji",
+    "is_active": true
+  },
+  {
+    "id": "1901021002",
+    "district_id": "190102",
+    "code": "1901021002",
+    "name": "Air Jukung",
+    "is_active": true
+  },
+  {
+    "id": "1901021003",
+    "district_id": "190102",
+    "code": "1901021003",
+    "name": "Bukit Ketok",
+    "is_active": true
+  },
+  {
+    "id": "1901021009",
+    "district_id": "190102",
+    "code": "1901021009",
+    "name": "Remodong Indah",
+    "is_active": true
+  },
+  {
+    "id": "1901021010",
+    "district_id": "190102",
+    "code": "1901021010",
+    "name": "Air Asam",
+    "is_active": true
+  },
+  {
+    "id": "1901021011",
+    "district_id": "190102",
+    "code": "1901021011",
+    "name": "Mantung",
+    "is_active": true
+  },
+  {
+    "id": "1901021012",
+    "district_id": "190102",
+    "code": "1901021012",
+    "name": "Belinyu",
+    "is_active": true
+  },
+  {
+    "id": "1901022004",
+    "district_id": "190102",
+    "code": "1901022004",
+    "name": "Gunung Muda",
+    "is_active": true
+  },
+  {
+    "id": "1901022005",
+    "district_id": "190102",
+    "code": "1901022005",
+    "name": "Gunung Pelawan",
+    "is_active": true
+  },
+  {
+    "id": "1901022006",
+    "district_id": "190102",
+    "code": "1901022006",
+    "name": "Riding Panjang",
+    "is_active": true
+  },
+  {
+    "id": "1901022007",
+    "district_id": "190102",
+    "code": "1901022007",
+    "name": "Lumut",
+    "is_active": true
+  },
+  {
+    "id": "1901022008",
+    "district_id": "190102",
+    "code": "1901022008",
+    "name": "Bintet",
+    "is_active": true
+  },
+  {
+    "id": "1901032001",
+    "district_id": "190103",
+    "code": "1901032001",
+    "name": "Batu Rusa",
+    "is_active": true
+  },
+  {
+    "id": "1901032002",
+    "district_id": "190103",
+    "code": "1901032002",
+    "name": "Balun Ijuk",
+    "is_active": true
+  },
+  {
+    "id": "1901032003",
+    "district_id": "190103",
+    "code": "1901032003",
+    "name": "Riding Panjang",
+    "is_active": true
+  },
+  {
+    "id": "1901032004",
+    "district_id": "190103",
+    "code": "1901032004",
+    "name": "Jurung",
+    "is_active": true
+  },
+  {
+    "id": "1901032005",
+    "district_id": "190103",
+    "code": "1901032005",
+    "name": "Kimak",
+    "is_active": true
+  },
+  {
+    "id": "1901032006",
+    "district_id": "190103",
+    "code": "1901032006",
+    "name": "Pagarawan",
+    "is_active": true
+  },
+  {
+    "id": "1901032007",
+    "district_id": "190103",
+    "code": "1901032007",
+    "name": "Merawang",
+    "is_active": true
+  },
+  {
+    "id": "1901032008",
+    "district_id": "190103",
+    "code": "1901032008",
+    "name": "Air Anyir",
+    "is_active": true
+  },
+  {
+    "id": "1901032009",
+    "district_id": "190103",
+    "code": "1901032009",
+    "name": "Dwi Makmur",
+    "is_active": true
+  },
+  {
+    "id": "1901032010",
+    "district_id": "190103",
+    "code": "1901032010",
+    "name": "Jada Bahrin",
+    "is_active": true
+  },
+  {
+    "id": "1901042001",
+    "district_id": "190104",
+    "code": "1901042001",
+    "name": "Petaling",
+    "is_active": true
+  },
+  {
+    "id": "1901042002",
+    "district_id": "190104",
+    "code": "1901042002",
+    "name": "Penagan",
+    "is_active": true
+  },
+  {
+    "id": "1901042003",
+    "district_id": "190104",
+    "code": "1901042003",
+    "name": "Zed",
+    "is_active": true
+  },
+  {
+    "id": "1901042004",
+    "district_id": "190104",
+    "code": "1901042004",
+    "name": "Mendo",
+    "is_active": true
+  },
+  {
+    "id": "1901042005",
+    "district_id": "190104",
+    "code": "1901042005",
+    "name": "Paya Benua",
+    "is_active": true
+  },
+  {
+    "id": "1901042006",
+    "district_id": "190104",
+    "code": "1901042006",
+    "name": "Cengkong Abang",
+    "is_active": true
+  },
+  {
+    "id": "1901042007",
+    "district_id": "190104",
+    "code": "1901042007",
+    "name": "Kace",
+    "is_active": true
+  },
+  {
+    "id": "1901042008",
+    "district_id": "190104",
+    "code": "1901042008",
+    "name": "Kemuja",
+    "is_active": true
+  },
+  {
+    "id": "1901042009",
+    "district_id": "190104",
+    "code": "1901042009",
+    "name": "Air Duren",
+    "is_active": true
+  },
+  {
+    "id": "1901042010",
+    "district_id": "190104",
+    "code": "1901042010",
+    "name": "Kota Kapur",
+    "is_active": true
+  },
+  {
+    "id": "1901042011",
+    "district_id": "190104",
+    "code": "1901042011",
+    "name": "Air Buluh",
+    "is_active": true
+  },
+  {
+    "id": "1901042012",
+    "district_id": "190104",
+    "code": "1901042012",
+    "name": "Rukam",
+    "is_active": true
+  },
+  {
+    "id": "1901042013",
+    "district_id": "190104",
+    "code": "1901042013",
+    "name": "Labuh Air Pandan",
+    "is_active": true
+  },
+  {
+    "id": "1901042014",
+    "district_id": "190104",
+    "code": "1901042014",
+    "name": "Kace Timur",
+    "is_active": true
+  },
+  {
+    "id": "1901042015",
+    "district_id": "190104",
+    "code": "1901042015",
+    "name": "Petaling Banjar",
+    "is_active": true
+  },
+  {
+    "id": "1901052001",
+    "district_id": "190105",
+    "code": "1901052001",
+    "name": "Air Ruai",
+    "is_active": true
+  },
+  {
+    "id": "1901052002",
+    "district_id": "190105",
+    "code": "1901052002",
+    "name": "Air Duren",
+    "is_active": true
+  },
+  {
+    "id": "1901052003",
+    "district_id": "190105",
+    "code": "1901052003",
+    "name": "Penyamun",
+    "is_active": true
+  },
+  {
+    "id": "1901052004",
+    "district_id": "190105",
+    "code": "1901052004",
+    "name": "Sempan",
+    "is_active": true
+  },
+  {
+    "id": "1901052005",
+    "district_id": "190105",
+    "code": "1901052005",
+    "name": "Pemali",
+    "is_active": true
+  },
+  {
+    "id": "1901052006",
+    "district_id": "190105",
+    "code": "1901052006",
+    "name": "Karya Makmur",
+    "is_active": true
+  },
+  {
+    "id": "1901062001",
+    "district_id": "190106",
+    "code": "1901062001",
+    "name": "Bakam",
+    "is_active": true
+  },
+  {
+    "id": "1901062002",
+    "district_id": "190106",
+    "code": "1901062002",
+    "name": "Kapuk",
+    "is_active": true
+  },
+  {
+    "id": "1901062003",
+    "district_id": "190106",
+    "code": "1901062003",
+    "name": "Dalil",
+    "is_active": true
+  },
+  {
+    "id": "1901062004",
+    "district_id": "190106",
+    "code": "1901062004",
+    "name": "Neknang",
+    "is_active": true
+  },
+  {
+    "id": "1901062005",
+    "district_id": "190106",
+    "code": "1901062005",
+    "name": "Tiang Tarah",
+    "is_active": true
+  },
+  {
+    "id": "1901062006",
+    "district_id": "190106",
+    "code": "1901062006",
+    "name": "Mangka",
+    "is_active": true
+  },
+  {
+    "id": "1901062007",
+    "district_id": "190106",
+    "code": "1901062007",
+    "name": "Mabat",
+    "is_active": true
+  },
+  {
+    "id": "1901062008",
+    "district_id": "190106",
+    "code": "1901062008",
+    "name": "Bukit Layang",
+    "is_active": true
+  },
+  {
+    "id": "1901062009",
+    "district_id": "190106",
+    "code": "1901062009",
+    "name": "Maras Senang",
+    "is_active": true
+  },
+  {
+    "id": "1901072001",
+    "district_id": "190107",
+    "code": "1901072001",
+    "name": "Riau",
+    "is_active": true
+  },
+  {
+    "id": "1901072002",
+    "district_id": "190107",
+    "code": "1901072002",
+    "name": "Pangkal Niur",
+    "is_active": true
+  },
+  {
+    "id": "1901072003",
+    "district_id": "190107",
+    "code": "1901072003",
+    "name": "Pugul",
+    "is_active": true
+  },
+  {
+    "id": "1901072004",
+    "district_id": "190107",
+    "code": "1901072004",
+    "name": "Cit",
+    "is_active": true
+  },
+  {
+    "id": "1901072005",
+    "district_id": "190107",
+    "code": "1901072005",
+    "name": "Deniang",
+    "is_active": true
+  },
+  {
+    "id": "1901072006",
+    "district_id": "190107",
+    "code": "1901072006",
+    "name": "Silip",
+    "is_active": true
+  },
+  {
+    "id": "1901072007",
+    "district_id": "190107",
+    "code": "1901072007",
+    "name": "Mapur",
+    "is_active": true
+  },
+  {
+    "id": "1901072008",
+    "district_id": "190107",
+    "code": "1901072008",
+    "name": "Banyu Asin",
+    "is_active": true
+  },
+  {
+    "id": "1901072009",
+    "district_id": "190107",
+    "code": "1901072009",
+    "name": "Berbura",
+    "is_active": true
+  },
+  {
+    "id": "1901082001",
+    "district_id": "190108",
+    "code": "1901082001",
+    "name": "Puding Besar",
+    "is_active": true
+  },
+  {
+    "id": "1901082002",
+    "district_id": "190108",
+    "code": "1901082002",
+    "name": "Labu",
+    "is_active": true
+  },
+  {
+    "id": "1901082003",
+    "district_id": "190108",
+    "code": "1901082003",
+    "name": "Nibung",
+    "is_active": true
+  },
+  {
+    "id": "1901082004",
+    "district_id": "190108",
+    "code": "1901082004",
+    "name": "Tanah Bawah",
+    "is_active": true
+  },
+  {
+    "id": "1901082005",
+    "district_id": "190108",
+    "code": "1901082005",
+    "name": "Saing",
+    "is_active": true
+  },
+  {
+    "id": "1901082006",
+    "district_id": "190108",
+    "code": "1901082006",
+    "name": "Kota Waringin",
+    "is_active": true
+  },
+  {
+    "id": "1901082007",
+    "district_id": "190108",
+    "code": "1901082007",
+    "name": "Kayu Besi",
+    "is_active": true
+  },
+  {
+    "id": "1902011001",
+    "district_id": "190201",
+    "code": "1902011001",
+    "name": "Kota",
+    "is_active": true
+  },
+  {
+    "id": "1902011002",
+    "district_id": "190201",
+    "code": "1902011002",
+    "name": "Parit",
+    "is_active": true
+  },
+  {
+    "id": "1902011005",
+    "district_id": "190201",
+    "code": "1902011005",
+    "name": "Lesung Batang",
+    "is_active": true
+  },
+  {
+    "id": "1902011006",
+    "district_id": "190201",
+    "code": "1902011006",
+    "name": "Pangkallalang",
+    "is_active": true
+  },
+  {
+    "id": "1902011009",
+    "district_id": "190201",
+    "code": "1902011009",
+    "name": "Tanjungpendam",
+    "is_active": true
+  },
+  {
+    "id": "1902011011",
+    "district_id": "190201",
+    "code": "1902011011",
+    "name": "Paal Satu",
+    "is_active": true
+  },
+  {
+    "id": "1902011016",
+    "district_id": "190201",
+    "code": "1902011016",
+    "name": "Kampong Damai",
+    "is_active": true
+  },
+  {
+    "id": "1902012003",
+    "district_id": "190201",
+    "code": "1902012003",
+    "name": "Buluh Tumbang",
+    "is_active": true
+  },
+  {
+    "id": "1902012004",
+    "district_id": "190201",
+    "code": "1902012004",
+    "name": "Perawas",
+    "is_active": true
+  },
+  {
+    "id": "1902012007",
+    "district_id": "190201",
+    "code": "1902012007",
+    "name": "Dukong",
+    "is_active": true
+  },
+  {
+    "id": "1902012008",
+    "district_id": "190201",
+    "code": "1902012008",
+    "name": "Juru Seberang",
+    "is_active": true
+  },
+  {
+    "id": "1902012010",
+    "district_id": "190201",
+    "code": "1902012010",
+    "name": "Air Saga",
+    "is_active": true
+  },
+  {
+    "id": "1902012012",
+    "district_id": "190201",
+    "code": "1902012012",
+    "name": "Air Merbau",
+    "is_active": true
+  },
+  {
+    "id": "1902012013",
+    "district_id": "190201",
+    "code": "1902012013",
+    "name": "Aik Pelempang Jaya",
+    "is_active": true
+  },
+  {
+    "id": "1902012014",
+    "district_id": "190201",
+    "code": "1902012014",
+    "name": "Aik Ketekok",
+    "is_active": true
+  },
+  {
+    "id": "1902012015",
+    "district_id": "190201",
+    "code": "1902012015",
+    "name": "Aik Rayak",
+    "is_active": true
+  },
+  {
+    "id": "1902022001",
+    "district_id": "190202",
+    "code": "1902022001",
+    "name": "Membalong",
+    "is_active": true
+  },
+  {
+    "id": "1902022002",
+    "district_id": "190202",
+    "code": "1902022002",
+    "name": "Perpat",
+    "is_active": true
+  },
+  {
+    "id": "1902022003",
+    "district_id": "190202",
+    "code": "1902022003",
+    "name": "Lassar",
+    "is_active": true
+  },
+  {
+    "id": "1902022004",
+    "district_id": "190202",
+    "code": "1902022004",
+    "name": "Simpang Rusa",
+    "is_active": true
+  },
+  {
+    "id": "1902022005",
+    "district_id": "190202",
+    "code": "1902022005",
+    "name": "Kembiri",
+    "is_active": true
+  },
+  {
+    "id": "1902022006",
+    "district_id": "190202",
+    "code": "1902022006",
+    "name": "Bantan",
+    "is_active": true
+  },
+  {
+    "id": "1902022007",
+    "district_id": "190202",
+    "code": "1902022007",
+    "name": "Tanjungrusa",
+    "is_active": true
+  },
+  {
+    "id": "1902022008",
+    "district_id": "190202",
+    "code": "1902022008",
+    "name": "Mentigi",
+    "is_active": true
+  },
+  {
+    "id": "1902022009",
+    "district_id": "190202",
+    "code": "1902022009",
+    "name": "Pulau Seliu",
+    "is_active": true
+  },
+  {
+    "id": "1902022010",
+    "district_id": "190202",
+    "code": "1902022010",
+    "name": "Pulau Sumedang",
+    "is_active": true
+  },
+  {
+    "id": "1902022011",
+    "district_id": "190202",
+    "code": "1902022011",
+    "name": "Gunung Riting",
+    "is_active": true
+  },
+  {
+    "id": "1902022012",
+    "district_id": "190202",
+    "code": "1902022012",
+    "name": "Padang Kandis",
+    "is_active": true
+  },
+  {
+    "id": "1902032001",
+    "district_id": "190203",
+    "code": "1902032001",
+    "name": "Selat Nasik",
+    "is_active": true
+  },
+  {
+    "id": "1902032002",
+    "district_id": "190203",
+    "code": "1902032002",
+    "name": "Petaling",
+    "is_active": true
+  },
+  {
+    "id": "1902032003",
+    "district_id": "190203",
+    "code": "1902032003",
+    "name": "Suak Gual",
+    "is_active": true
+  },
+  {
+    "id": "1902032004",
+    "district_id": "190203",
+    "code": "1902032004",
+    "name": "Pulau Gersik",
+    "is_active": true
+  },
+  {
+    "id": "1902042001",
+    "district_id": "190204",
+    "code": "1902042001",
+    "name": "Sijuk",
+    "is_active": true
+  },
+  {
+    "id": "1902042002",
+    "district_id": "190204",
+    "code": "1902042002",
+    "name": "Batu Itam",
+    "is_active": true
+  },
+  {
+    "id": "1902042003",
+    "district_id": "190204",
+    "code": "1902042003",
+    "name": "Terong",
+    "is_active": true
+  },
+  {
+    "id": "1902042004",
+    "district_id": "190204",
+    "code": "1902042004",
+    "name": "Air Seruk",
+    "is_active": true
+  },
+  {
+    "id": "1902042005",
+    "district_id": "190204",
+    "code": "1902042005",
+    "name": "Tanjung Binga",
+    "is_active": true
+  },
+  {
+    "id": "1902042006",
+    "district_id": "190204",
+    "code": "1902042006",
+    "name": "Air Selumar",
+    "is_active": true
+  },
+  {
+    "id": "1902042007",
+    "district_id": "190204",
+    "code": "1902042007",
+    "name": "Sungai Padang",
+    "is_active": true
+  },
+  {
+    "id": "1902042008",
+    "district_id": "190204",
+    "code": "1902042008",
+    "name": "Keciput",
+    "is_active": true
+  },
+  {
+    "id": "1902042009",
+    "district_id": "190204",
+    "code": "1902042009",
+    "name": "Pelepak Pute",
+    "is_active": true
+  },
+  {
+    "id": "1902042010",
+    "district_id": "190204",
+    "code": "1902042010",
+    "name": "Tanjong Tinggi",
+    "is_active": true
+  },
+  {
+    "id": "1902052001",
+    "district_id": "190205",
+    "code": "1902052001",
+    "name": "Badau",
+    "is_active": true
+  },
+  {
+    "id": "1902052002",
+    "district_id": "190205",
+    "code": "1902052002",
+    "name": "Air Batu Buding",
+    "is_active": true
+  },
+  {
+    "id": "1902052003",
+    "district_id": "190205",
+    "code": "1902052003",
+    "name": "Sungai Samak",
+    "is_active": true
+  },
+  {
+    "id": "1902052004",
+    "district_id": "190205",
+    "code": "1902052004",
+    "name": "Kacang Butor",
+    "is_active": true
+  },
+  {
+    "id": "1902052005",
+    "district_id": "190205",
+    "code": "1902052005",
+    "name": "Cerucuk",
+    "is_active": true
+  },
+  {
+    "id": "1902052006",
+    "district_id": "190205",
+    "code": "1902052006",
+    "name": "Pegantungan",
+    "is_active": true
+  },
+  {
+    "id": "1902052007",
+    "district_id": "190205",
+    "code": "1902052007",
+    "name": "Ibul",
+    "is_active": true
+  },
+  {
+    "id": "1903011001",
+    "district_id": "190301",
+    "code": "1903011001",
+    "name": "Toboali",
+    "is_active": true
+  },
+  {
+    "id": "1903011002",
+    "district_id": "190301",
+    "code": "1903011002",
+    "name": "Teladan",
+    "is_active": true
+  },
+  {
+    "id": "1903011003",
+    "district_id": "190301",
+    "code": "1903011003",
+    "name": "Tanjung Ketapang",
+    "is_active": true
+  },
+  {
+    "id": "1903012004",
+    "district_id": "190301",
+    "code": "1903012004",
+    "name": "Serdang",
+    "is_active": true
+  },
+  {
+    "id": "1903012005",
+    "district_id": "190301",
+    "code": "1903012005",
+    "name": "Jeriji",
+    "is_active": true
+  },
+  {
+    "id": "1903012006",
+    "district_id": "190301",
+    "code": "1903012006",
+    "name": "Bikang",
+    "is_active": true
+  },
+  {
+    "id": "1903012007",
+    "district_id": "190301",
+    "code": "1903012007",
+    "name": "Gadung",
+    "is_active": true
+  },
+  {
+    "id": "1903012008",
+    "district_id": "190301",
+    "code": "1903012008",
+    "name": "Rias",
+    "is_active": true
+  },
+  {
+    "id": "1903012010",
+    "district_id": "190301",
+    "code": "1903012010",
+    "name": "Kepoh",
+    "is_active": true
+  },
+  {
+    "id": "1903012012",
+    "district_id": "190301",
+    "code": "1903012012",
+    "name": "Keposang",
+    "is_active": true
+  },
+  {
+    "id": "1903012013",
+    "district_id": "190301",
+    "code": "1903012013",
+    "name": "Rindik",
+    "is_active": true
+  },
+  {
+    "id": "1903022001",
+    "district_id": "190302",
+    "code": "1903022001",
+    "name": "Tanjung Labu",
+    "is_active": true
+  },
+  {
+    "id": "1903022002",
+    "district_id": "190302",
+    "code": "1903022002",
+    "name": "Tanjung Sangkar",
+    "is_active": true
+  },
+  {
+    "id": "1903022004",
+    "district_id": "190302",
+    "code": "1903022004",
+    "name": "Kumbung",
+    "is_active": true
+  },
+  {
+    "id": "1903022005",
+    "district_id": "190302",
+    "code": "1903022005",
+    "name": "Penutuk",
+    "is_active": true
+  },
+  {
+    "id": "1903032001",
+    "district_id": "190303",
+    "code": "1903032001",
+    "name": "Airgegas",
+    "is_active": true
+  },
+  {
+    "id": "1903032002",
+    "district_id": "190303",
+    "code": "1903032002",
+    "name": "Delas",
+    "is_active": true
+  },
+  {
+    "id": "1903032003",
+    "district_id": "190303",
+    "code": "1903032003",
+    "name": "Pergam",
+    "is_active": true
+  },
+  {
+    "id": "1903032004",
+    "district_id": "190303",
+    "code": "1903032004",
+    "name": "Bencah",
+    "is_active": true
+  },
+  {
+    "id": "1903032005",
+    "district_id": "190303",
+    "code": "1903032005",
+    "name": "Nyelanding",
+    "is_active": true
+  },
+  {
+    "id": "1903032006",
+    "district_id": "190303",
+    "code": "1903032006",
+    "name": "Nangka",
+    "is_active": true
+  },
+  {
+    "id": "1903032007",
+    "district_id": "190303",
+    "code": "1903032007",
+    "name": "Ranggas",
+    "is_active": true
+  },
+  {
+    "id": "1903032008",
+    "district_id": "190303",
+    "code": "1903032008",
+    "name": "Airbara",
+    "is_active": true
+  },
+  {
+    "id": "1903032009",
+    "district_id": "190303",
+    "code": "1903032009",
+    "name": "Sidoharjo",
+    "is_active": true
+  },
+  {
+    "id": "1903032010",
+    "district_id": "190303",
+    "code": "1903032010",
+    "name": "Tepus",
+    "is_active": true
+  },
+  {
+    "id": "1903042001",
+    "district_id": "190304",
+    "code": "1903042001",
+    "name": "Jelutung II",
+    "is_active": true
+  },
+  {
+    "id": "1903042002",
+    "district_id": "190304",
+    "code": "1903042002",
+    "name": "Gudang",
+    "is_active": true
+  },
+  {
+    "id": "1903042003",
+    "district_id": "190304",
+    "code": "1903042003",
+    "name": "Bangka Kota",
+    "is_active": true
+  },
+  {
+    "id": "1903042004",
+    "district_id": "190304",
+    "code": "1903042004",
+    "name": "Rajik",
+    "is_active": true
+  },
+  {
+    "id": "1903042005",
+    "district_id": "190304",
+    "code": "1903042005",
+    "name": "Sebagin",
+    "is_active": true
+  },
+  {
+    "id": "1903042006",
+    "district_id": "190304",
+    "code": "1903042006",
+    "name": "Simpang Rimba",
+    "is_active": true
+  },
+  {
+    "id": "1903042007",
+    "district_id": "190304",
+    "code": "1903042007",
+    "name": "Permis",
+    "is_active": true
+  },
+  {
+    "id": "1903052001",
+    "district_id": "190305",
+    "code": "1903052001",
+    "name": "Payung",
+    "is_active": true
+  },
+  {
+    "id": "1903052002",
+    "district_id": "190305",
+    "code": "1903052002",
+    "name": "Malik",
+    "is_active": true
+  },
+  {
+    "id": "1903052003",
+    "district_id": "190305",
+    "code": "1903052003",
+    "name": "Sengir",
+    "is_active": true
+  },
+  {
+    "id": "1903052004",
+    "district_id": "190305",
+    "code": "1903052004",
+    "name": "Pangkal Buluh",
+    "is_active": true
+  },
+  {
+    "id": "1903052005",
+    "district_id": "190305",
+    "code": "1903052005",
+    "name": "Irat",
+    "is_active": true
+  },
+  {
+    "id": "1903052006",
+    "district_id": "190305",
+    "code": "1903052006",
+    "name": "Bedengung",
+    "is_active": true
+  },
+  {
+    "id": "1903052008",
+    "district_id": "190305",
+    "code": "1903052008",
+    "name": "Nadung",
+    "is_active": true
+  },
+  {
+    "id": "1903052009",
+    "district_id": "190305",
+    "code": "1903052009",
+    "name": "Ranggung",
+    "is_active": true
+  },
+  {
+    "id": "1903052012",
+    "district_id": "190305",
+    "code": "1903052012",
+    "name": "Paku",
+    "is_active": true
+  },
+  {
+    "id": "1903062001",
+    "district_id": "190306",
+    "code": "1903062001",
+    "name": "Sadai",
+    "is_active": true
+  },
+  {
+    "id": "1903062002",
+    "district_id": "190306",
+    "code": "1903062002",
+    "name": "Tukak",
+    "is_active": true
+  },
+  {
+    "id": "1903062003",
+    "district_id": "190306",
+    "code": "1903062003",
+    "name": "Pasir Putih",
+    "is_active": true
+  },
+  {
+    "id": "1903062004",
+    "district_id": "190306",
+    "code": "1903062004",
+    "name": "Tiram",
+    "is_active": true
+  },
+  {
+    "id": "1903062005",
+    "district_id": "190306",
+    "code": "1903062005",
+    "name": "Bukit Terap",
+    "is_active": true
+  },
+  {
+    "id": "1903072001",
+    "district_id": "190307",
+    "code": "1903072001",
+    "name": "Batu Betumpang",
+    "is_active": true
+  },
+  {
+    "id": "1903072002",
+    "district_id": "190307",
+    "code": "1903072002",
+    "name": "Sukajaya",
+    "is_active": true
+  },
+  {
+    "id": "1903072003",
+    "district_id": "190307",
+    "code": "1903072003",
+    "name": "Panca Tunggal",
+    "is_active": true
+  },
+  {
+    "id": "1903072004",
+    "district_id": "190307",
+    "code": "1903072004",
+    "name": "Sumber Jaya Permai",
+    "is_active": true
+  },
+  {
+    "id": "1903072005",
+    "district_id": "190307",
+    "code": "1903072005",
+    "name": "Fajar Indah",
+    "is_active": true
+  },
+  {
+    "id": "1903082001",
+    "district_id": "190308",
+    "code": "1903082001",
+    "name": "Pongok",
+    "is_active": true
+  },
+  {
+    "id": "1903082002",
+    "district_id": "190308",
+    "code": "1903082002",
+    "name": "Celagen",
+    "is_active": true
+  },
+  {
+    "id": "1904011001",
+    "district_id": "190401",
+    "code": "1904011001",
+    "name": "Koba",
+    "is_active": true
+  },
+  {
+    "id": "1904011002",
+    "district_id": "190401",
+    "code": "1904011002",
+    "name": "Arung Dalam",
+    "is_active": true
+  },
+  {
+    "id": "1904011017",
+    "district_id": "190401",
+    "code": "1904011017",
+    "name": "Berok",
+    "is_active": true
+  },
+  {
+    "id": "1904011018",
+    "district_id": "190401",
+    "code": "1904011018",
+    "name": "Padang Mulia",
+    "is_active": true
+  },
+  {
+    "id": "1904011019",
+    "district_id": "190401",
+    "code": "1904011019",
+    "name": "Simpang Perlang",
+    "is_active": true
+  },
+  {
+    "id": "1904012003",
+    "district_id": "190401",
+    "code": "1904012003",
+    "name": "Nibung",
+    "is_active": true
+  },
+  {
+    "id": "1904012005",
+    "district_id": "190401",
+    "code": "1904012005",
+    "name": "Kurau (Timur)",
+    "is_active": true
+  },
+  {
+    "id": "1904012006",
+    "district_id": "190401",
+    "code": "1904012006",
+    "name": "Guntung",
+    "is_active": true
+  },
+  {
+    "id": "1904012007",
+    "district_id": "190401",
+    "code": "1904012007",
+    "name": "Penyak",
+    "is_active": true
+  },
+  {
+    "id": "1904012008",
+    "district_id": "190401",
+    "code": "1904012008",
+    "name": "Terentang III",
+    "is_active": true
+  },
+  {
+    "id": "1904012010",
+    "district_id": "190401",
+    "code": "1904012010",
+    "name": "Kurau Barat",
+    "is_active": true
+  },
+  {
+    "id": "1904021001",
+    "district_id": "190402",
+    "code": "1904021001",
+    "name": "Dul",
+    "is_active": true
+  },
+  {
+    "id": "1904022004",
+    "district_id": "190402",
+    "code": "1904022004",
+    "name": "Air Mesu",
+    "is_active": true
+  },
+  {
+    "id": "1904022006",
+    "district_id": "190402",
+    "code": "1904022006",
+    "name": "Mangkol",
+    "is_active": true
+  },
+  {
+    "id": "1904022007",
+    "district_id": "190402",
+    "code": "1904022007",
+    "name": "Tanjung Gunung",
+    "is_active": true
+  },
+  {
+    "id": "1904022010",
+    "district_id": "190402",
+    "code": "1904022010",
+    "name": "Benteng",
+    "is_active": true
+  },
+  {
+    "id": "1904022012",
+    "district_id": "190402",
+    "code": "1904022012",
+    "name": "Padang Baru",
+    "is_active": true
+  },
+  {
+    "id": "1904022013",
+    "district_id": "190402",
+    "code": "1904022013",
+    "name": "Jeruk",
+    "is_active": true
+  },
+  {
+    "id": "1904022014",
+    "district_id": "190402",
+    "code": "1904022014",
+    "name": "Beluluk",
+    "is_active": true
+  },
+  {
+    "id": "1904022016",
+    "district_id": "190402",
+    "code": "1904022016",
+    "name": "Pedindang",
+    "is_active": true
+  },
+  {
+    "id": "1904022018",
+    "district_id": "190402",
+    "code": "1904022018",
+    "name": "Batu Belubang",
+    "is_active": true
+  },
+  {
+    "id": "1904022020",
+    "district_id": "190402",
+    "code": "1904022020",
+    "name": "Air Mesu Timur",
+    "is_active": true
+  },
+  {
+    "id": "1904022021",
+    "district_id": "190402",
+    "code": "1904022021",
+    "name": "Kebintik",
+    "is_active": true
+  },
+  {
+    "id": "1904031001",
+    "district_id": "190403",
+    "code": "1904031001",
+    "name": "Sungai Selan",
+    "is_active": true
+  },
+  {
+    "id": "1904032002",
+    "district_id": "190403",
+    "code": "1904032002",
+    "name": "Kerantai",
+    "is_active": true
+  },
+  {
+    "id": "1904032003",
+    "district_id": "190403",
+    "code": "1904032003",
+    "name": "Keretak",
+    "is_active": true
+  },
+  {
+    "id": "1904032004",
+    "district_id": "190403",
+    "code": "1904032004",
+    "name": "Lampur",
+    "is_active": true
+  },
+  {
+    "id": "1904032005",
+    "district_id": "190403",
+    "code": "1904032005",
+    "name": "Sarang Mandi",
+    "is_active": true
+  },
+  {
+    "id": "1904032006",
+    "district_id": "190403",
+    "code": "1904032006",
+    "name": "Munggu",
+    "is_active": true
+  },
+  {
+    "id": "1904032007",
+    "district_id": "190403",
+    "code": "1904032007",
+    "name": "Kemingking",
+    "is_active": true
+  },
+  {
+    "id": "1904032008",
+    "district_id": "190403",
+    "code": "1904032008",
+    "name": "Sungai Selan Atas",
+    "is_active": true
+  },
+  {
+    "id": "1904032009",
+    "district_id": "190403",
+    "code": "1904032009",
+    "name": "Tanjung Pura",
+    "is_active": true
+  },
+  {
+    "id": "1904032010",
+    "district_id": "190403",
+    "code": "1904032010",
+    "name": "Romadhon",
+    "is_active": true
+  },
+  {
+    "id": "1904032011",
+    "district_id": "190403",
+    "code": "1904032011",
+    "name": "Kerakas",
+    "is_active": true
+  },
+  {
+    "id": "1904032012",
+    "district_id": "190403",
+    "code": "1904032012",
+    "name": "Melabun",
+    "is_active": true
+  },
+  {
+    "id": "1904032013",
+    "district_id": "190403",
+    "code": "1904032013",
+    "name": "Keretak Atas",
+    "is_active": true
+  },
+  {
+    "id": "1904042001",
+    "district_id": "190404",
+    "code": "1904042001",
+    "name": "Simpang Katis",
+    "is_active": true
+  },
+  {
+    "id": "1904042002",
+    "district_id": "190404",
+    "code": "1904042002",
+    "name": "Celuak",
+    "is_active": true
+  },
+  {
+    "id": "1904042003",
+    "district_id": "190404",
+    "code": "1904042003",
+    "name": "Sungkap",
+    "is_active": true
+  },
+  {
+    "id": "1904042004",
+    "district_id": "190404",
+    "code": "1904042004",
+    "name": "Beruas",
+    "is_active": true
+  },
+  {
+    "id": "1904042005",
+    "district_id": "190404",
+    "code": "1904042005",
+    "name": "Puput",
+    "is_active": true
+  },
+  {
+    "id": "1904042006",
+    "district_id": "190404",
+    "code": "1904042006",
+    "name": "Teru",
+    "is_active": true
+  },
+  {
+    "id": "1904042007",
+    "district_id": "190404",
+    "code": "1904042007",
+    "name": "Terak",
+    "is_active": true
+  },
+  {
+    "id": "1904042008",
+    "district_id": "190404",
+    "code": "1904042008",
+    "name": "Pasir Garam",
+    "is_active": true
+  },
+  {
+    "id": "1904042009",
+    "district_id": "190404",
+    "code": "1904042009",
+    "name": "Katis",
+    "is_active": true
+  },
+  {
+    "id": "1904042010",
+    "district_id": "190404",
+    "code": "1904042010",
+    "name": "Pinang Sebatang",
+    "is_active": true
+  },
+  {
+    "id": "1904052001",
+    "district_id": "190405",
+    "code": "1904052001",
+    "name": "Namang",
+    "is_active": true
+  },
+  {
+    "id": "1904052002",
+    "district_id": "190405",
+    "code": "1904052002",
+    "name": "Cambai",
+    "is_active": true
+  },
+  {
+    "id": "1904052003",
+    "district_id": "190405",
+    "code": "1904052003",
+    "name": "Kayu Besi",
+    "is_active": true
+  },
+  {
+    "id": "1904052004",
+    "district_id": "190405",
+    "code": "1904052004",
+    "name": "Jelutung",
+    "is_active": true
+  },
+  {
+    "id": "1904052005",
+    "district_id": "190405",
+    "code": "1904052005",
+    "name": "Belilik",
+    "is_active": true
+  },
+  {
+    "id": "1904052006",
+    "district_id": "190405",
+    "code": "1904052006",
+    "name": "Bhaskara Bhakti",
+    "is_active": true
+  },
+  {
+    "id": "1904052008",
+    "district_id": "190405",
+    "code": "1904052008",
+    "name": "Bukit Kijang",
+    "is_active": true
+  },
+  {
+    "id": "1904052009",
+    "district_id": "190405",
+    "code": "1904052009",
+    "name": "Cambai Selatan",
+    "is_active": true
+  },
+  {
+    "id": "1904062001",
+    "district_id": "190406",
+    "code": "1904062001",
+    "name": "Perlang",
+    "is_active": true
+  },
+  {
+    "id": "1904062002",
+    "district_id": "190406",
+    "code": "1904062002",
+    "name": "Batu Beriga",
+    "is_active": true
+  },
+  {
+    "id": "1904062003",
+    "district_id": "190406",
+    "code": "1904062003",
+    "name": "Lubuk Besar",
+    "is_active": true
+  },
+  {
+    "id": "1904062004",
+    "district_id": "190406",
+    "code": "1904062004",
+    "name": "Kulur",
+    "is_active": true
+  },
+  {
+    "id": "1904062005",
+    "district_id": "190406",
+    "code": "1904062005",
+    "name": "Lubuk Lingkuk",
+    "is_active": true
+  },
+  {
+    "id": "1904062006",
+    "district_id": "190406",
+    "code": "1904062006",
+    "name": "Lubuk Pabrik",
+    "is_active": true
+  },
+  {
+    "id": "1904062007",
+    "district_id": "190406",
+    "code": "1904062007",
+    "name": "Trubus",
+    "is_active": true
+  },
+  {
+    "id": "1904062008",
+    "district_id": "190406",
+    "code": "1904062008",
+    "name": "Kulur Ilir",
+    "is_active": true
+  },
+  {
+    "id": "1904062009",
+    "district_id": "190406",
+    "code": "1904062009",
+    "name": "Belimbing",
+    "is_active": true
+  },
+  {
+    "id": "1905011001",
+    "district_id": "190501",
+    "code": "1905011001",
+    "name": "Tanjung",
+    "is_active": true
+  },
+  {
+    "id": "1905011002",
+    "district_id": "190501",
+    "code": "1905011002",
+    "name": "Sungai Daeng",
+    "is_active": true
+  },
+  {
+    "id": "1905011003",
+    "district_id": "190501",
+    "code": "1905011003",
+    "name": "Sungai Baru",
+    "is_active": true
+  },
+  {
+    "id": "1905011008",
+    "district_id": "190501",
+    "code": "1905011008",
+    "name": "Keranggan",
+    "is_active": true
+  },
+  {
+    "id": "1905011009",
+    "district_id": "190501",
+    "code": "1905011009",
+    "name": "Menjelang",
+    "is_active": true
+  },
+  {
+    "id": "1905012004",
+    "district_id": "190501",
+    "code": "1905012004",
+    "name": "Air Putih",
+    "is_active": true
+  },
+  {
+    "id": "1905012005",
+    "district_id": "190501",
+    "code": "1905012005",
+    "name": "Air Belo",
+    "is_active": true
+  },
+  {
+    "id": "1905012006",
+    "district_id": "190501",
+    "code": "1905012006",
+    "name": "Belo Laut",
+    "is_active": true
+  },
+  {
+    "id": "1905012007",
+    "district_id": "190501",
+    "code": "1905012007",
+    "name": "Air Limau",
+    "is_active": true
+  },
+  {
+    "id": "1905022001",
+    "district_id": "190502",
+    "code": "1905022001",
+    "name": "Pelangas",
+    "is_active": true
+  },
+  {
+    "id": "1905022002",
+    "district_id": "190502",
+    "code": "1905022002",
+    "name": "Kundi",
+    "is_active": true
+  },
+  {
+    "id": "1905022003",
+    "district_id": "190502",
+    "code": "1905022003",
+    "name": "Mayang",
+    "is_active": true
+  },
+  {
+    "id": "1905022004",
+    "district_id": "190502",
+    "code": "1905022004",
+    "name": "Peradong",
+    "is_active": true
+  },
+  {
+    "id": "1905022005",
+    "district_id": "190502",
+    "code": "1905022005",
+    "name": "Air Nyatoh",
+    "is_active": true
+  },
+  {
+    "id": "1905022006",
+    "district_id": "190502",
+    "code": "1905022006",
+    "name": "Berang",
+    "is_active": true
+  },
+  {
+    "id": "1905022007",
+    "district_id": "190502",
+    "code": "1905022007",
+    "name": "Rambat",
+    "is_active": true
+  },
+  {
+    "id": "1905022008",
+    "district_id": "190502",
+    "code": "1905022008",
+    "name": "Simpang Gong",
+    "is_active": true
+  },
+  {
+    "id": "1905022009",
+    "district_id": "190502",
+    "code": "1905022009",
+    "name": "Simpang Tiga",
+    "is_active": true
+  },
+  {
+    "id": "1905022010",
+    "district_id": "190502",
+    "code": "1905022010",
+    "name": "Ibul",
+    "is_active": true
+  },
+  {
+    "id": "1905022011",
+    "district_id": "190502",
+    "code": "1905022011",
+    "name": "Pangek",
+    "is_active": true
+  },
+  {
+    "id": "1905022012",
+    "district_id": "190502",
+    "code": "1905022012",
+    "name": "Bukit Terak",
+    "is_active": true
+  },
+  {
+    "id": "1905022013",
+    "district_id": "190502",
+    "code": "1905022013",
+    "name": "Air Menduyung",
+    "is_active": true
+  },
+  {
+    "id": "1905032001",
+    "district_id": "190503",
+    "code": "1905032001",
+    "name": "Jebus",
+    "is_active": true
+  },
+  {
+    "id": "1905032002",
+    "district_id": "190503",
+    "code": "1905032002",
+    "name": "Sungai Buluh",
+    "is_active": true
+  },
+  {
+    "id": "1905032003",
+    "district_id": "190503",
+    "code": "1905032003",
+    "name": "Tumbak Petar",
+    "is_active": true
+  },
+  {
+    "id": "1905032004",
+    "district_id": "190503",
+    "code": "1905032004",
+    "name": "Limbung",
+    "is_active": true
+  },
+  {
+    "id": "1905032005",
+    "district_id": "190503",
+    "code": "1905032005",
+    "name": "Rukam",
+    "is_active": true
+  },
+  {
+    "id": "1905032008",
+    "district_id": "190503",
+    "code": "1905032008",
+    "name": "Ranggi Asam",
+    "is_active": true
+  },
+  {
+    "id": "1905032009",
+    "district_id": "190503",
+    "code": "1905032009",
+    "name": "Ketap",
+    "is_active": true
+  },
+  {
+    "id": "1905032018",
+    "district_id": "190503",
+    "code": "1905032018",
+    "name": "Mislak",
+    "is_active": true
+  },
+  {
+    "id": "1905032019",
+    "district_id": "190503",
+    "code": "1905032019",
+    "name": "Pebuar",
+    "is_active": true
+  },
+  {
+    "id": "1905032020",
+    "district_id": "190503",
+    "code": "1905032020",
+    "name": "Sinar Manik",
+    "is_active": true
+  },
+  {
+    "id": "1905032021",
+    "district_id": "190503",
+    "code": "1905032021",
+    "name": "Air Kuang",
+    "is_active": true
+  },
+  {
+    "id": "1905041001",
+    "district_id": "190504",
+    "code": "1905041001",
+    "name": "Kelapa",
+    "is_active": true
+  },
+  {
+    "id": "1905042002",
+    "district_id": "190504",
+    "code": "1905042002",
+    "name": "Mancung",
+    "is_active": true
+  },
+  {
+    "id": "1905042003",
+    "district_id": "190504",
+    "code": "1905042003",
+    "name": "Kayu Arang",
+    "is_active": true
+  },
+  {
+    "id": "1905042004",
+    "district_id": "190504",
+    "code": "1905042004",
+    "name": "Pusuk",
+    "is_active": true
+  },
+  {
+    "id": "1905042005",
+    "district_id": "190504",
+    "code": "1905042005",
+    "name": "Dendang",
+    "is_active": true
+  },
+  {
+    "id": "1905042006",
+    "district_id": "190504",
+    "code": "1905042006",
+    "name": "Kacung",
+    "is_active": true
+  },
+  {
+    "id": "1905042007",
+    "district_id": "190504",
+    "code": "1905042007",
+    "name": "Sinar Sari",
+    "is_active": true
+  },
+  {
+    "id": "1905042008",
+    "district_id": "190504",
+    "code": "1905042008",
+    "name": "Beruas",
+    "is_active": true
+  },
+  {
+    "id": "1905042009",
+    "district_id": "190504",
+    "code": "1905042009",
+    "name": "Tebing",
+    "is_active": true
+  },
+  {
+    "id": "1905042010",
+    "district_id": "190504",
+    "code": "1905042010",
+    "name": "Terentang",
+    "is_active": true
+  },
+  {
+    "id": "1905042011",
+    "district_id": "190504",
+    "code": "1905042011",
+    "name": "Tuik",
+    "is_active": true
+  },
+  {
+    "id": "1905042012",
+    "district_id": "190504",
+    "code": "1905042012",
+    "name": "Tugang",
+    "is_active": true
+  },
+  {
+    "id": "1905042013",
+    "district_id": "190504",
+    "code": "1905042013",
+    "name": "Air Bulin",
+    "is_active": true
+  },
+  {
+    "id": "1905042014",
+    "district_id": "190504",
+    "code": "1905042014",
+    "name": "Pangkal Beras",
+    "is_active": true
+  },
+  {
+    "id": "1905052001",
+    "district_id": "190505",
+    "code": "1905052001",
+    "name": "Tempilang",
+    "is_active": true
+  },
+  {
+    "id": "1905052002",
+    "district_id": "190505",
+    "code": "1905052002",
+    "name": "Tanjung Niur",
+    "is_active": true
+  },
+  {
+    "id": "1905052003",
+    "district_id": "190505",
+    "code": "1905052003",
+    "name": "Sangku",
+    "is_active": true
+  },
+  {
+    "id": "1905052004",
+    "district_id": "190505",
+    "code": "1905052004",
+    "name": "Buyan Kelumbi",
+    "is_active": true
+  },
+  {
+    "id": "1905052005",
+    "district_id": "190505",
+    "code": "1905052005",
+    "name": "Penyampak",
+    "is_active": true
+  },
+  {
+    "id": "1905052006",
+    "district_id": "190505",
+    "code": "1905052006",
+    "name": "Benteng Kota",
+    "is_active": true
+  },
+  {
+    "id": "1905052007",
+    "district_id": "190505",
+    "code": "1905052007",
+    "name": "Air Lintang",
+    "is_active": true
+  },
+  {
+    "id": "1905052008",
+    "district_id": "190505",
+    "code": "1905052008",
+    "name": "Sinar Surya",
+    "is_active": true
+  },
+  {
+    "id": "1905052009",
+    "district_id": "190505",
+    "code": "1905052009",
+    "name": "Simpang Yul",
+    "is_active": true
+  },
+  {
+    "id": "1905062001",
+    "district_id": "190506",
+    "code": "1905062001",
+    "name": "Sekar Biru",
+    "is_active": true
+  },
+  {
+    "id": "1905062002",
+    "district_id": "190506",
+    "code": "1905062002",
+    "name": "Telak",
+    "is_active": true
+  },
+  {
+    "id": "1905062003",
+    "district_id": "190506",
+    "code": "1905062003",
+    "name": "Cupat",
+    "is_active": true
+  },
+  {
+    "id": "1905062004",
+    "district_id": "190506",
+    "code": "1905062004",
+    "name": "Bakit",
+    "is_active": true
+  },
+  {
+    "id": "1905062005",
+    "district_id": "190506",
+    "code": "1905062005",
+    "name": "Puput",
+    "is_active": true
+  },
+  {
+    "id": "1905062006",
+    "district_id": "190506",
+    "code": "1905062006",
+    "name": "Air Gantang",
+    "is_active": true
+  },
+  {
+    "id": "1905062007",
+    "district_id": "190506",
+    "code": "1905062007",
+    "name": "Kelabat",
+    "is_active": true
+  },
+  {
+    "id": "1905062008",
+    "district_id": "190506",
+    "code": "1905062008",
+    "name": "Kapit",
+    "is_active": true
+  },
+  {
+    "id": "1905062009",
+    "district_id": "190506",
+    "code": "1905062009",
+    "name": "Semulut",
+    "is_active": true
+  },
+  {
+    "id": "1905062010",
+    "district_id": "190506",
+    "code": "1905062010",
+    "name": "Teluk Limau",
+    "is_active": true
+  },
+  {
+    "id": "1906012001",
+    "district_id": "190601",
+    "code": "1906012001",
+    "name": "Lalang Jaya",
+    "is_active": true
+  },
+  {
+    "id": "1906012002",
+    "district_id": "190601",
+    "code": "1906012002",
+    "name": "Kurnia Jaya",
+    "is_active": true
+  },
+  {
+    "id": "1906012003",
+    "district_id": "190601",
+    "code": "1906012003",
+    "name": "Padang",
+    "is_active": true
+  },
+  {
+    "id": "1906012004",
+    "district_id": "190601",
+    "code": "1906012004",
+    "name": "Kelubi",
+    "is_active": true
+  },
+  {
+    "id": "1906012006",
+    "district_id": "190601",
+    "code": "1906012006",
+    "name": "Lalang",
+    "is_active": true
+  },
+  {
+    "id": "1906012007",
+    "district_id": "190601",
+    "code": "1906012007",
+    "name": "Baru",
+    "is_active": true
+  },
+  {
+    "id": "1906012010",
+    "district_id": "190601",
+    "code": "1906012010",
+    "name": "Buku Limau",
+    "is_active": true
+  },
+  {
+    "id": "1906012012",
+    "district_id": "190601",
+    "code": "1906012012",
+    "name": "Mekar Jaya",
+    "is_active": true
+  },
+  {
+    "id": "1906012013",
+    "district_id": "190601",
+    "code": "1906012013",
+    "name": "Bentaian Jaya",
+    "is_active": true
+  },
+  {
+    "id": "1906022001",
+    "district_id": "190602",
+    "code": "1906022001",
+    "name": "Gantung",
+    "is_active": true
+  },
+  {
+    "id": "1906022002",
+    "district_id": "190602",
+    "code": "1906022002",
+    "name": "Selingsing",
+    "is_active": true
+  },
+  {
+    "id": "1906022003",
+    "district_id": "190602",
+    "code": "1906022003",
+    "name": "Jangkar Asam",
+    "is_active": true
+  },
+  {
+    "id": "1906022004",
+    "district_id": "190602",
+    "code": "1906022004",
+    "name": "Lilangan",
+    "is_active": true
+  },
+  {
+    "id": "1906022009",
+    "district_id": "190602",
+    "code": "1906022009",
+    "name": "Lenggang",
+    "is_active": true
+  },
+  {
+    "id": "1906022010",
+    "district_id": "190602",
+    "code": "1906022010",
+    "name": "Batu Penyu",
+    "is_active": true
+  },
+  {
+    "id": "1906022011",
+    "district_id": "190602",
+    "code": "1906022011",
+    "name": "Limbongan",
+    "is_active": true
+  },
+  {
+    "id": "1906032001",
+    "district_id": "190603",
+    "code": "1906032001",
+    "name": "Dendang",
+    "is_active": true
+  },
+  {
+    "id": "1906032002",
+    "district_id": "190603",
+    "code": "1906032002",
+    "name": "Jangkang",
+    "is_active": true
+  },
+  {
+    "id": "1906032005",
+    "district_id": "190603",
+    "code": "1906032005",
+    "name": "Nyuruk",
+    "is_active": true
+  },
+  {
+    "id": "1906032008",
+    "district_id": "190603",
+    "code": "1906032008",
+    "name": "Balok",
+    "is_active": true
+  },
+  {
+    "id": "1906042001",
+    "district_id": "190604",
+    "code": "1906042001",
+    "name": "Mentawak",
+    "is_active": true
+  },
+  {
+    "id": "1906042002",
+    "district_id": "190604",
+    "code": "1906042002",
+    "name": "Senyubuk",
+    "is_active": true
+  },
+  {
+    "id": "1906042003",
+    "district_id": "190604",
+    "code": "1906042003",
+    "name": "Cendil",
+    "is_active": true
+  },
+  {
+    "id": "1906042005",
+    "district_id": "190604",
+    "code": "1906042005",
+    "name": "Buding",
+    "is_active": true
+  },
+  {
+    "id": "1906042006",
+    "district_id": "190604",
+    "code": "1906042006",
+    "name": "Mayang",
+    "is_active": true
+  },
+  {
+    "id": "1906042007",
+    "district_id": "190604",
+    "code": "1906042007",
+    "name": "Pembaharuan",
+    "is_active": true
+  },
+  {
+    "id": "1906052001",
+    "district_id": "190605",
+    "code": "1906052001",
+    "name": "Air Kelik",
+    "is_active": true
+  },
+  {
+    "id": "1906052002",
+    "district_id": "190605",
+    "code": "1906052002",
+    "name": "Mempaya",
+    "is_active": true
+  },
+  {
+    "id": "1906052003",
+    "district_id": "190605",
+    "code": "1906052003",
+    "name": "Burong Mandi",
+    "is_active": true
+  },
+  {
+    "id": "1906052004",
+    "district_id": "190605",
+    "code": "1906052004",
+    "name": "Mengkubang",
+    "is_active": true
+  },
+  {
+    "id": "1906052005",
+    "district_id": "190605",
+    "code": "1906052005",
+    "name": "Sukamandi",
+    "is_active": true
+  },
+  {
+    "id": "1906062001",
+    "district_id": "190606",
+    "code": "1906062001",
+    "name": "Simpang Tiga",
+    "is_active": true
+  },
+  {
+    "id": "1906062002",
+    "district_id": "190606",
+    "code": "1906062002",
+    "name": "Renggiang",
+    "is_active": true
+  },
+  {
+    "id": "1906062003",
+    "district_id": "190606",
+    "code": "1906062003",
+    "name": "Aik Madu",
+    "is_active": true
+  },
+  {
+    "id": "1906062004",
+    "district_id": "190606",
+    "code": "1906062004",
+    "name": "Lintang",
+    "is_active": true
+  },
+  {
+    "id": "1906072001",
+    "district_id": "190607",
+    "code": "1906072001",
+    "name": "Simpang Pesak",
+    "is_active": true
+  },
+  {
+    "id": "1906072002",
+    "district_id": "190607",
+    "code": "1906072002",
+    "name": "Tanjung Batu Itam",
+    "is_active": true
+  },
+  {
+    "id": "1906072003",
+    "district_id": "190607",
+    "code": "1906072003",
+    "name": "Tanjung Kelumpang",
+    "is_active": true
+  },
+  {
+    "id": "1906072004",
+    "district_id": "190607",
+    "code": "1906072004",
+    "name": "Dukong",
+    "is_active": true
+  },
+  {
+    "id": "1971011004",
+    "district_id": "197101",
+    "code": "1971011004",
+    "name": "Semabung Lama",
+    "is_active": true
+  },
+  {
+    "id": "1971011006",
+    "district_id": "197101",
+    "code": "1971011006",
+    "name": "Bacang",
+    "is_active": true
+  },
+  {
+    "id": "1971011007",
+    "district_id": "197101",
+    "code": "1971011007",
+    "name": "Air Itam",
+    "is_active": true
+  },
+  {
+    "id": "1971011008",
+    "district_id": "197101",
+    "code": "1971011008",
+    "name": "Pasir Putih",
+    "is_active": true
+  },
+  {
+    "id": "1971011009",
+    "district_id": "197101",
+    "code": "1971011009",
+    "name": "Temberan",
+    "is_active": true
+  },
+  {
+    "id": "1971011010",
+    "district_id": "197101",
+    "code": "1971011010",
+    "name": "Sinar Bulan",
+    "is_active": true
+  },
+  {
+    "id": "1971011011",
+    "district_id": "197101",
+    "code": "1971011011",
+    "name": "Air Mawar",
+    "is_active": true
+  },
+  {
+    "id": "1971021001",
+    "district_id": "197102",
+    "code": "1971021001",
+    "name": "Opas Indah",
+    "is_active": true
+  },
+  {
+    "id": "1971021002",
+    "district_id": "197102",
+    "code": "1971021002",
+    "name": "Gedung Nasional",
+    "is_active": true
+  },
+  {
+    "id": "1971021003",
+    "district_id": "197102",
+    "code": "1971021003",
+    "name": "Batin Tikal",
+    "is_active": true
+  },
+  {
+    "id": "1971021004",
+    "district_id": "197102",
+    "code": "1971021004",
+    "name": "Rawa Bangun",
+    "is_active": true
+  },
+  {
+    "id": "1971021005",
+    "district_id": "197102",
+    "code": "1971021005",
+    "name": "Kejaksaan",
+    "is_active": true
+  },
+  {
+    "id": "1971031004",
+    "district_id": "197103",
+    "code": "1971031004",
+    "name": "Pasir Garam",
+    "is_active": true
+  },
+  {
+    "id": "1971031005",
+    "district_id": "197103",
+    "code": "1971031005",
+    "name": "Lontong Pancur",
+    "is_active": true
+  },
+  {
+    "id": "1971031006",
+    "district_id": "197103",
+    "code": "1971031006",
+    "name": "Ketapang",
+    "is_active": true
+  },
+  {
+    "id": "1971031007",
+    "district_id": "197103",
+    "code": "1971031007",
+    "name": "Ampui",
+    "is_active": true
+  },
+  {
+    "id": "1971031008",
+    "district_id": "197103",
+    "code": "1971031008",
+    "name": "Rejosari",
+    "is_active": true
+  },
+  {
+    "id": "1971041001",
+    "district_id": "197104",
+    "code": "1971041001",
+    "name": "Pintu Air",
+    "is_active": true
+  },
+  {
+    "id": "1971041002",
+    "district_id": "197104",
+    "code": "1971041002",
+    "name": "Bintang",
+    "is_active": true
+  },
+  {
+    "id": "1971041005",
+    "district_id": "197104",
+    "code": "1971041005",
+    "name": "Masjid Jamik",
+    "is_active": true
+  },
+  {
+    "id": "1971041006",
+    "district_id": "197104",
+    "code": "1971041006",
+    "name": "Asam",
+    "is_active": true
+  },
+  {
+    "id": "1971041007",
+    "district_id": "197104",
+    "code": "1971041007",
+    "name": "Melintang",
+    "is_active": true
+  },
+  {
+    "id": "1971041008",
+    "district_id": "197104",
+    "code": "1971041008",
+    "name": "Parit Lalang",
+    "is_active": true
+  },
+  {
+    "id": "1971041009",
+    "district_id": "197104",
+    "code": "1971041009",
+    "name": "Keramat",
+    "is_active": true
+  },
+  {
+    "id": "1971041010",
+    "district_id": "197104",
+    "code": "1971041010",
+    "name": "Gajah Mada",
+    "is_active": true
+  },
+  {
+    "id": "1971051001",
+    "district_id": "197105",
+    "code": "1971051001",
+    "name": "Taman Bunga",
+    "is_active": true
+  },
+  {
+    "id": "1971051002",
+    "district_id": "197105",
+    "code": "1971051002",
+    "name": "Bukit Merapen",
+    "is_active": true
+  },
+  {
+    "id": "1971051004",
+    "district_id": "197105",
+    "code": "1971051004",
+    "name": "Bukit Sari",
+    "is_active": true
+  },
+  {
+    "id": "1971051005",
+    "district_id": "197105",
+    "code": "1971051005",
+    "name": "Tua Tunu Indah",
+    "is_active": true
+  },
+  {
+    "id": "1971051006",
+    "district_id": "197105",
+    "code": "1971051006",
+    "name": "Kacang Pedang",
+    "is_active": true
+  },
+  {
+    "id": "1971051007",
+    "district_id": "197105",
+    "code": "1971051007",
+    "name": "Air Kepala Tujuh",
+    "is_active": true
+  },
+  {
+    "id": "1971061001",
+    "district_id": "197106",
+    "code": "1971061001",
+    "name": "Selindung",
+    "is_active": true
+  },
+  {
+    "id": "1971061002",
+    "district_id": "197106",
+    "code": "1971061002",
+    "name": "Selindung Baru",
+    "is_active": true
+  },
+  {
+    "id": "1971061003",
+    "district_id": "197106",
+    "code": "1971061003",
+    "name": "Gabek Satu",
+    "is_active": true
+  },
+  {
+    "id": "1971061004",
+    "district_id": "197106",
+    "code": "1971061004",
+    "name": "Gabek Dua",
+    "is_active": true
+  },
+  {
+    "id": "1971061005",
+    "district_id": "197106",
+    "code": "1971061005",
+    "name": "Air Salemba",
+    "is_active": true
+  },
+  {
+    "id": "1971061006",
+    "district_id": "197106",
+    "code": "1971061006",
+    "name": "Jerambah Gantung",
+    "is_active": true
+  },
+  {
+    "id": "1971071001",
+    "district_id": "197107",
+    "code": "1971071001",
+    "name": "Pasar Padi",
+    "is_active": true
+  },
+  {
+    "id": "1971071002",
+    "district_id": "197107",
+    "code": "1971071002",
+    "name": "Batu Intan",
+    "is_active": true
+  },
+  {
+    "id": "1971071003",
+    "district_id": "197107",
+    "code": "1971071003",
+    "name": "Bukit Besar",
+    "is_active": true
+  },
+  {
+    "id": "1971071004",
+    "district_id": "197107",
+    "code": "1971071004",
+    "name": "Sriwijaya",
+    "is_active": true
+  },
+  {
+    "id": "1971071005",
+    "district_id": "197107",
+    "code": "1971071005",
+    "name": "Semabung Baru",
+    "is_active": true
+  }
+]

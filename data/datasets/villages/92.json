@@ -1,0 +1,5770 @@
+[
+  {
+    "id": "9202032001",
+    "district_id": "920203",
+    "code": "9202032001",
+    "name": "Dindey",
+    "is_active": true
+  },
+  {
+    "id": "9202032002",
+    "district_id": "920203",
+    "code": "9202032002",
+    "name": "Indisey",
+    "is_active": true
+  },
+  {
+    "id": "9202032003",
+    "district_id": "920203",
+    "code": "9202032003",
+    "name": "Hingk",
+    "is_active": true
+  },
+  {
+    "id": "9202032004",
+    "district_id": "920203",
+    "code": "9202032004",
+    "name": "Warmare",
+    "is_active": true
+  },
+  {
+    "id": "9202032005",
+    "district_id": "920203",
+    "code": "9202032005",
+    "name": "Nimbay",
+    "is_active": true
+  },
+  {
+    "id": "9202032006",
+    "district_id": "920203",
+    "code": "9202032006",
+    "name": "Meny",
+    "is_active": true
+  },
+  {
+    "id": "9202032007",
+    "district_id": "920203",
+    "code": "9202032007",
+    "name": "Tanah Merah",
+    "is_active": true
+  },
+  {
+    "id": "9202032008",
+    "district_id": "920203",
+    "code": "9202032008",
+    "name": "Umcen",
+    "is_active": true
+  },
+  {
+    "id": "9202032009",
+    "district_id": "920203",
+    "code": "9202032009",
+    "name": "Subsay",
+    "is_active": true
+  },
+  {
+    "id": "9202032010",
+    "district_id": "920203",
+    "code": "9202032010",
+    "name": "Madrat",
+    "is_active": true
+  },
+  {
+    "id": "9202032011",
+    "district_id": "920203",
+    "code": "9202032011",
+    "name": "Snaimboy",
+    "is_active": true
+  },
+  {
+    "id": "9202032012",
+    "district_id": "920203",
+    "code": "9202032012",
+    "name": "Guentuy",
+    "is_active": true
+  },
+  {
+    "id": "9202032013",
+    "district_id": "920203",
+    "code": "9202032013",
+    "name": "Ngungguen",
+    "is_active": true
+  },
+  {
+    "id": "9202032014",
+    "district_id": "920203",
+    "code": "9202032014",
+    "name": "Sotea",
+    "is_active": true
+  },
+  {
+    "id": "9202032015",
+    "district_id": "920203",
+    "code": "9202032015",
+    "name": "Duwin",
+    "is_active": true
+  },
+  {
+    "id": "9202032016",
+    "district_id": "920203",
+    "code": "9202032016",
+    "name": "Ibuwau",
+    "is_active": true
+  },
+  {
+    "id": "9202032017",
+    "district_id": "920203",
+    "code": "9202032017",
+    "name": "Iboisrati",
+    "is_active": true
+  },
+  {
+    "id": "9202032018",
+    "district_id": "920203",
+    "code": "9202032018",
+    "name": "Sraindabey",
+    "is_active": true
+  },
+  {
+    "id": "9202032023",
+    "district_id": "920203",
+    "code": "9202032023",
+    "name": "Indonbey",
+    "is_active": true
+  },
+  {
+    "id": "9202042001",
+    "district_id": "920204",
+    "code": "9202042001",
+    "name": "Prafi Mulya",
+    "is_active": true
+  },
+  {
+    "id": "9202042002",
+    "district_id": "920204",
+    "code": "9202042002",
+    "name": "Umbuy",
+    "is_active": true
+  },
+  {
+    "id": "9202042003",
+    "district_id": "920204",
+    "code": "9202042003",
+    "name": "Desay",
+    "is_active": true
+  },
+  {
+    "id": "9202042008",
+    "district_id": "920204",
+    "code": "9202042008",
+    "name": "Ingkwoisi",
+    "is_active": true
+  },
+  {
+    "id": "9202042010",
+    "district_id": "920204",
+    "code": "9202042010",
+    "name": "Somi",
+    "is_active": true
+  },
+  {
+    "id": "9202042016",
+    "district_id": "920204",
+    "code": "9202042016",
+    "name": "Mebji",
+    "is_active": true
+  },
+  {
+    "id": "9202052001",
+    "district_id": "920205",
+    "code": "9202052001",
+    "name": "Masni",
+    "is_active": true
+  },
+  {
+    "id": "9202052002",
+    "district_id": "920205",
+    "code": "9202052002",
+    "name": "Sumber Boga",
+    "is_active": true
+  },
+  {
+    "id": "9202052008",
+    "district_id": "920205",
+    "code": "9202052008",
+    "name": "Wariori",
+    "is_active": true
+  },
+  {
+    "id": "9202052009",
+    "district_id": "920205",
+    "code": "9202052009",
+    "name": "Bowi Subur",
+    "is_active": true
+  },
+  {
+    "id": "9202052014",
+    "district_id": "920205",
+    "code": "9202052014",
+    "name": "Yensum",
+    "is_active": true
+  },
+  {
+    "id": "9202052015",
+    "district_id": "920205",
+    "code": "9202052015",
+    "name": "Mansaburi",
+    "is_active": true
+  },
+  {
+    "id": "9202052016",
+    "district_id": "920205",
+    "code": "9202052016",
+    "name": "Igor",
+    "is_active": true
+  },
+  {
+    "id": "9202052020",
+    "district_id": "920205",
+    "code": "9202052020",
+    "name": "Sembab",
+    "is_active": true
+  },
+  {
+    "id": "9202052027",
+    "district_id": "920205",
+    "code": "9202052027",
+    "name": "Yonsoribo",
+    "is_active": true
+  },
+  {
+    "id": "9202052034",
+    "district_id": "920205",
+    "code": "9202052034",
+    "name": "Koyani",
+    "is_active": true
+  },
+  {
+    "id": "9202052037",
+    "district_id": "920205",
+    "code": "9202052037",
+    "name": "Undi",
+    "is_active": true
+  },
+  {
+    "id": "9202052038",
+    "district_id": "920205",
+    "code": "9202052038",
+    "name": "Jowen",
+    "is_active": true
+  },
+  {
+    "id": "9202121001",
+    "district_id": "920212",
+    "code": "9202121001",
+    "name": "Manokwari Barat",
+    "is_active": true
+  },
+  {
+    "id": "9202121002",
+    "district_id": "920212",
+    "code": "9202121002",
+    "name": "Sanggeng",
+    "is_active": true
+  },
+  {
+    "id": "9202121003",
+    "district_id": "920212",
+    "code": "9202121003",
+    "name": "Wosi",
+    "is_active": true
+  },
+  {
+    "id": "9202121004",
+    "district_id": "920212",
+    "code": "9202121004",
+    "name": "Amban",
+    "is_active": true
+  },
+  {
+    "id": "9202121005",
+    "district_id": "920212",
+    "code": "9202121005",
+    "name": "Padarni",
+    "is_active": true
+  },
+  {
+    "id": "9202121006",
+    "district_id": "920212",
+    "code": "9202121006",
+    "name": "Manokwari Timur",
+    "is_active": true
+  },
+  {
+    "id": "9202122007",
+    "district_id": "920212",
+    "code": "9202122007",
+    "name": "Udopi",
+    "is_active": true
+  },
+  {
+    "id": "9202122008",
+    "district_id": "920212",
+    "code": "9202122008",
+    "name": "Ingramui",
+    "is_active": true
+  },
+  {
+    "id": "9202122009",
+    "district_id": "920212",
+    "code": "9202122009",
+    "name": "Soribo",
+    "is_active": true
+  },
+  {
+    "id": "9202122010",
+    "district_id": "920212",
+    "code": "9202122010",
+    "name": "Tanah Merah Indah",
+    "is_active": true
+  },
+  {
+    "id": "9202131001",
+    "district_id": "920213",
+    "code": "9202131001",
+    "name": "Pasir Putih",
+    "is_active": true
+  },
+  {
+    "id": "9202132002",
+    "district_id": "920213",
+    "code": "9202132002",
+    "name": "Mansinam",
+    "is_active": true
+  },
+  {
+    "id": "9202132003",
+    "district_id": "920213",
+    "code": "9202132003",
+    "name": "Ayambori",
+    "is_active": true
+  },
+  {
+    "id": "9202132004",
+    "district_id": "920213",
+    "code": "9202132004",
+    "name": "Bakaro",
+    "is_active": true
+  },
+  {
+    "id": "9202132005",
+    "district_id": "920213",
+    "code": "9202132005",
+    "name": "Arowi",
+    "is_active": true
+  },
+  {
+    "id": "9202132006",
+    "district_id": "920213",
+    "code": "9202132006",
+    "name": "Aipiri",
+    "is_active": true
+  },
+  {
+    "id": "9202132007",
+    "district_id": "920213",
+    "code": "9202132007",
+    "name": "Susweni",
+    "is_active": true
+  },
+  {
+    "id": "9202142001",
+    "district_id": "920214",
+    "code": "9202142001",
+    "name": "Yoom I",
+    "is_active": true
+  },
+  {
+    "id": "9202142004",
+    "district_id": "920214",
+    "code": "9202142004",
+    "name": "Yoom II",
+    "is_active": true
+  },
+  {
+    "id": "9202142007",
+    "district_id": "920214",
+    "code": "9202142007",
+    "name": "Bremi",
+    "is_active": true
+  },
+  {
+    "id": "9202142008",
+    "district_id": "920214",
+    "code": "9202142008",
+    "name": "Saubeba",
+    "is_active": true
+  },
+  {
+    "id": "9202142009",
+    "district_id": "920214",
+    "code": "9202142009",
+    "name": "Pami",
+    "is_active": true
+  },
+  {
+    "id": "9202142011",
+    "district_id": "920214",
+    "code": "9202142011",
+    "name": "Asai",
+    "is_active": true
+  },
+  {
+    "id": "9202142013",
+    "district_id": "920214",
+    "code": "9202142013",
+    "name": "Meyunfoka",
+    "is_active": true
+  },
+  {
+    "id": "9202142014",
+    "district_id": "920214",
+    "code": "9202142014",
+    "name": "Tanah Rubuh",
+    "is_active": true
+  },
+  {
+    "id": "9202142015",
+    "district_id": "920214",
+    "code": "9202142015",
+    "name": "Sairo",
+    "is_active": true
+  },
+  {
+    "id": "9202142017",
+    "district_id": "920214",
+    "code": "9202142017",
+    "name": "Inoduas",
+    "is_active": true
+  },
+  {
+    "id": "9202142018",
+    "district_id": "920214",
+    "code": "9202142018",
+    "name": "Lebau",
+    "is_active": true
+  },
+  {
+    "id": "9202142020",
+    "district_id": "920214",
+    "code": "9202142020",
+    "name": "Cabang Dua",
+    "is_active": true
+  },
+  {
+    "id": "9202142022",
+    "district_id": "920214",
+    "code": "9202142022",
+    "name": "Indou Oufa",
+    "is_active": true
+  },
+  {
+    "id": "9202151001",
+    "district_id": "920215",
+    "code": "9202151001",
+    "name": "Sowi",
+    "is_active": true
+  },
+  {
+    "id": "9202151002",
+    "district_id": "920215",
+    "code": "9202151002",
+    "name": "Anday",
+    "is_active": true
+  },
+  {
+    "id": "9202152003",
+    "district_id": "920215",
+    "code": "9202152003",
+    "name": "Katebu",
+    "is_active": true
+  },
+  {
+    "id": "9202152004",
+    "district_id": "920215",
+    "code": "9202152004",
+    "name": "Masyepi",
+    "is_active": true
+  },
+  {
+    "id": "9202152005",
+    "district_id": "920215",
+    "code": "9202152005",
+    "name": "Warmomi",
+    "is_active": true
+  },
+  {
+    "id": "9202152006",
+    "district_id": "920215",
+    "code": "9202152006",
+    "name": "Dihara",
+    "is_active": true
+  },
+  {
+    "id": "9202152007",
+    "district_id": "920215",
+    "code": "9202152007",
+    "name": "Waluri",
+    "is_active": true
+  },
+  {
+    "id": "9202152008",
+    "district_id": "920215",
+    "code": "9202152008",
+    "name": "Maruni",
+    "is_active": true
+  },
+  {
+    "id": "9202152009",
+    "district_id": "920215",
+    "code": "9202152009",
+    "name": "Misapmeysi",
+    "is_active": true
+  },
+  {
+    "id": "9202152010",
+    "district_id": "920215",
+    "code": "9202152010",
+    "name": "Wasai",
+    "is_active": true
+  },
+  {
+    "id": "9202152011",
+    "district_id": "920215",
+    "code": "9202152011",
+    "name": "Anggresi",
+    "is_active": true
+  },
+  {
+    "id": "9202152012",
+    "district_id": "920215",
+    "code": "9202152012",
+    "name": "Mupi",
+    "is_active": true
+  },
+  {
+    "id": "9202152013",
+    "district_id": "920215",
+    "code": "9202152013",
+    "name": "Warswami",
+    "is_active": true
+  },
+  {
+    "id": "9202152014",
+    "district_id": "920215",
+    "code": "9202152014",
+    "name": "Acemo",
+    "is_active": true
+  },
+  {
+    "id": "9202152015",
+    "district_id": "920215",
+    "code": "9202152015",
+    "name": "Wamesa",
+    "is_active": true
+  },
+  {
+    "id": "9202152016",
+    "district_id": "920215",
+    "code": "9202152016",
+    "name": "Dobut",
+    "is_active": true
+  },
+  {
+    "id": "9202152017",
+    "district_id": "920215",
+    "code": "9202152017",
+    "name": "Warkomi",
+    "is_active": true
+  },
+  {
+    "id": "9202152018",
+    "district_id": "920215",
+    "code": "9202152018",
+    "name": "Ngunimbouw",
+    "is_active": true
+  },
+  {
+    "id": "9202172001",
+    "district_id": "920217",
+    "code": "9202172001",
+    "name": "Warkapi",
+    "is_active": true
+  },
+  {
+    "id": "9202172002",
+    "district_id": "920217",
+    "code": "9202172002",
+    "name": "Ayawi",
+    "is_active": true
+  },
+  {
+    "id": "9202172003",
+    "district_id": "920217",
+    "code": "9202172003",
+    "name": "Ukopti",
+    "is_active": true
+  },
+  {
+    "id": "9202172004",
+    "district_id": "920217",
+    "code": "9202172004",
+    "name": "Misabugoid",
+    "is_active": true
+  },
+  {
+    "id": "9202172005",
+    "district_id": "920217",
+    "code": "9202172005",
+    "name": "Mbatma",
+    "is_active": true
+  },
+  {
+    "id": "9202172006",
+    "district_id": "920217",
+    "code": "9202172006",
+    "name": "Urwambei",
+    "is_active": true
+  },
+  {
+    "id": "9202172007",
+    "district_id": "920217",
+    "code": "9202172007",
+    "name": "Imbeisika I",
+    "is_active": true
+  },
+  {
+    "id": "9202172008",
+    "district_id": "920217",
+    "code": "9202172008",
+    "name": "Imbeisika II",
+    "is_active": true
+  },
+  {
+    "id": "9202172009",
+    "district_id": "920217",
+    "code": "9202172009",
+    "name": "Warmawai",
+    "is_active": true
+  },
+  {
+    "id": "9202172010",
+    "district_id": "920217",
+    "code": "9202172010",
+    "name": "Rembuy",
+    "is_active": true
+  },
+  {
+    "id": "9202172011",
+    "district_id": "920217",
+    "code": "9202172011",
+    "name": "Imhasuma",
+    "is_active": true
+  },
+  {
+    "id": "9202172012",
+    "district_id": "920217",
+    "code": "9202172012",
+    "name": "Cuyehep",
+    "is_active": true
+  },
+  {
+    "id": "9202172013",
+    "district_id": "920217",
+    "code": "9202172013",
+    "name": "Hanghouw",
+    "is_active": true
+  },
+  {
+    "id": "9202172014",
+    "district_id": "920217",
+    "code": "9202172014",
+    "name": "Ningdip",
+    "is_active": true
+  },
+  {
+    "id": "9202172015",
+    "district_id": "920217",
+    "code": "9202172015",
+    "name": "Warami",
+    "is_active": true
+  },
+  {
+    "id": "9202172016",
+    "district_id": "920217",
+    "code": "9202172016",
+    "name": "Imboiti",
+    "is_active": true
+  },
+  {
+    "id": "9202172017",
+    "district_id": "920217",
+    "code": "9202172017",
+    "name": "Wariari",
+    "is_active": true
+  },
+  {
+    "id": "9202172018",
+    "district_id": "920217",
+    "code": "9202172018",
+    "name": "Indibo",
+    "is_active": true
+  },
+  {
+    "id": "9202172019",
+    "district_id": "920217",
+    "code": "9202172019",
+    "name": "Umnum",
+    "is_active": true
+  },
+  {
+    "id": "9202172020",
+    "district_id": "920217",
+    "code": "9202172020",
+    "name": "Ukemboisi",
+    "is_active": true
+  },
+  {
+    "id": "9202172021",
+    "district_id": "920217",
+    "code": "9202172021",
+    "name": "Menyumfoku",
+    "is_active": true
+  },
+  {
+    "id": "9202172022",
+    "district_id": "920217",
+    "code": "9202172022",
+    "name": "Wedoni",
+    "is_active": true
+  },
+  {
+    "id": "9202172023",
+    "district_id": "920217",
+    "code": "9202172023",
+    "name": "Mirowi",
+    "is_active": true
+  },
+  {
+    "id": "9202172024",
+    "district_id": "920217",
+    "code": "9202172024",
+    "name": "Warnyeti",
+    "is_active": true
+  },
+  {
+    "id": "9202212001",
+    "district_id": "920221",
+    "code": "9202212001",
+    "name": "Kaironi",
+    "is_active": true
+  },
+  {
+    "id": "9202212002",
+    "district_id": "920221",
+    "code": "9202212002",
+    "name": "Sidey",
+    "is_active": true
+  },
+  {
+    "id": "9202212003",
+    "district_id": "920221",
+    "code": "9202212003",
+    "name": "Waramui",
+    "is_active": true
+  },
+  {
+    "id": "9202212004",
+    "district_id": "920221",
+    "code": "9202212004",
+    "name": "Kassi",
+    "is_active": true
+  },
+  {
+    "id": "9202212005",
+    "district_id": "920221",
+    "code": "9202212005",
+    "name": "Saray",
+    "is_active": true
+  },
+  {
+    "id": "9202212006",
+    "district_id": "920221",
+    "code": "9202212006",
+    "name": "Sidey Baru",
+    "is_active": true
+  },
+  {
+    "id": "9202212007",
+    "district_id": "920221",
+    "code": "9202212007",
+    "name": "Sidey Makmur",
+    "is_active": true
+  },
+  {
+    "id": "9202212008",
+    "district_id": "920221",
+    "code": "9202212008",
+    "name": "Meyof I",
+    "is_active": true
+  },
+  {
+    "id": "9202212009",
+    "district_id": "920221",
+    "code": "9202212009",
+    "name": "Wariki",
+    "is_active": true
+  },
+  {
+    "id": "9202212010",
+    "district_id": "920221",
+    "code": "9202212010",
+    "name": "Womnowi",
+    "is_active": true
+  },
+  {
+    "id": "9202212011",
+    "district_id": "920221",
+    "code": "9202212011",
+    "name": "Manggupi",
+    "is_active": true
+  },
+  {
+    "id": "9202212012",
+    "district_id": "920221",
+    "code": "9202212012",
+    "name": "Sidey Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9202312001",
+    "district_id": "920231",
+    "code": "9202312001",
+    "name": "Kerenu",
+    "is_active": true
+  },
+  {
+    "id": "9202312002",
+    "district_id": "920231",
+    "code": "9202312002",
+    "name": "Wasegi Indah",
+    "is_active": true
+  },
+  {
+    "id": "9202312003",
+    "district_id": "920231",
+    "code": "9202312003",
+    "name": "Udapi Hilir",
+    "is_active": true
+  },
+  {
+    "id": "9202312004",
+    "district_id": "920231",
+    "code": "9202312004",
+    "name": "Waseki Pop",
+    "is_active": true
+  },
+  {
+    "id": "9202312005",
+    "district_id": "920231",
+    "code": "9202312005",
+    "name": "Uhyehebrig",
+    "is_active": true
+  },
+  {
+    "id": "9202312006",
+    "district_id": "920231",
+    "code": "9202312006",
+    "name": "Kali Amin",
+    "is_active": true
+  },
+  {
+    "id": "9202312007",
+    "district_id": "920231",
+    "code": "9202312007",
+    "name": "Bogor",
+    "is_active": true
+  },
+  {
+    "id": "9202312008",
+    "district_id": "920231",
+    "code": "9202312008",
+    "name": "Aimasi",
+    "is_active": true
+  },
+  {
+    "id": "9202312009",
+    "district_id": "920231",
+    "code": "9202312009",
+    "name": "Lismaungu",
+    "is_active": true
+  },
+  {
+    "id": "9202312010",
+    "district_id": "920231",
+    "code": "9202312010",
+    "name": "Bedip Matoa",
+    "is_active": true
+  },
+  {
+    "id": "9202322001",
+    "district_id": "920232",
+    "code": "9202322001",
+    "name": "Duweibey",
+    "is_active": true
+  },
+  {
+    "id": "9202322002",
+    "district_id": "920232",
+    "code": "9202322002",
+    "name": "Mingre",
+    "is_active": true
+  },
+  {
+    "id": "9202322003",
+    "district_id": "920232",
+    "code": "9202322003",
+    "name": "Figoud",
+    "is_active": true
+  },
+  {
+    "id": "9202322004",
+    "district_id": "920232",
+    "code": "9202322004",
+    "name": "Kwau",
+    "is_active": true
+  },
+  {
+    "id": "9202322005",
+    "district_id": "920232",
+    "code": "9202322005",
+    "name": "Mokwam",
+    "is_active": true
+  },
+  {
+    "id": "9202322006",
+    "district_id": "920232",
+    "code": "9202322006",
+    "name": "Syou",
+    "is_active": true
+  },
+  {
+    "id": "9202322007",
+    "district_id": "920232",
+    "code": "9202322007",
+    "name": "Amber",
+    "is_active": true
+  },
+  {
+    "id": "9202322008",
+    "district_id": "920232",
+    "code": "9202322008",
+    "name": "Asarbey",
+    "is_active": true
+  },
+  {
+    "id": "9202322009",
+    "district_id": "920232",
+    "code": "9202322009",
+    "name": "Minoqbei",
+    "is_active": true
+  },
+  {
+    "id": "9202322010",
+    "district_id": "920232",
+    "code": "9202322010",
+    "name": "Bahamyenti",
+    "is_active": true
+  },
+  {
+    "id": "9202322011",
+    "district_id": "920232",
+    "code": "9202322011",
+    "name": "Kipuwau",
+    "is_active": true
+  },
+  {
+    "id": "9202322012",
+    "district_id": "920232",
+    "code": "9202322012",
+    "name": "Aiwow",
+    "is_active": true
+  },
+  {
+    "id": "9202332001",
+    "district_id": "920233",
+    "code": "9202332001",
+    "name": "Sibuni",
+    "is_active": true
+  },
+  {
+    "id": "9202332002",
+    "district_id": "920233",
+    "code": "9202332002",
+    "name": "Kali Merah",
+    "is_active": true
+  },
+  {
+    "id": "9202332003",
+    "district_id": "920233",
+    "code": "9202332003",
+    "name": "Prafi Barat",
+    "is_active": true
+  },
+  {
+    "id": "9202332004",
+    "district_id": "920233",
+    "code": "9202332004",
+    "name": "Macuan",
+    "is_active": true
+  },
+  {
+    "id": "9202332005",
+    "district_id": "920233",
+    "code": "9202332005",
+    "name": "Meiforga",
+    "is_active": true
+  },
+  {
+    "id": "9202332006",
+    "district_id": "920233",
+    "code": "9202332006",
+    "name": "Muara Prafi",
+    "is_active": true
+  },
+  {
+    "id": "9202332007",
+    "district_id": "920233",
+    "code": "9202332007",
+    "name": "Makwan",
+    "is_active": true
+  },
+  {
+    "id": "9202332008",
+    "district_id": "920233",
+    "code": "9202332008",
+    "name": "Urey",
+    "is_active": true
+  },
+  {
+    "id": "9202332009",
+    "district_id": "920233",
+    "code": "9202332009",
+    "name": "Mantedi",
+    "is_active": true
+  },
+  {
+    "id": "9202332010",
+    "district_id": "920233",
+    "code": "9202332010",
+    "name": "Aska",
+    "is_active": true
+  },
+  {
+    "id": "9202342001",
+    "district_id": "920234",
+    "code": "9202342001",
+    "name": "Moubja",
+    "is_active": true
+  },
+  {
+    "id": "9202342002",
+    "district_id": "920234",
+    "code": "9202342002",
+    "name": "Meyof II",
+    "is_active": true
+  },
+  {
+    "id": "9202342003",
+    "district_id": "920234",
+    "code": "9202342003",
+    "name": "Membowi",
+    "is_active": true
+  },
+  {
+    "id": "9202342004",
+    "district_id": "920234",
+    "code": "9202342004",
+    "name": "Ririnfos",
+    "is_active": true
+  },
+  {
+    "id": "9202342005",
+    "district_id": "920234",
+    "code": "9202342005",
+    "name": "Wariori Indah",
+    "is_active": true
+  },
+  {
+    "id": "9202342006",
+    "district_id": "920234",
+    "code": "9202342006",
+    "name": "Merejemeg",
+    "is_active": true
+  },
+  {
+    "id": "9202342007",
+    "district_id": "920234",
+    "code": "9202342007",
+    "name": "Wamfoura",
+    "is_active": true
+  },
+  {
+    "id": "9202342008",
+    "district_id": "920234",
+    "code": "9202342008",
+    "name": "Meyeruk",
+    "is_active": true
+  },
+  {
+    "id": "9202342009",
+    "district_id": "920234",
+    "code": "9202342009",
+    "name": "Aurmios",
+    "is_active": true
+  },
+  {
+    "id": "9202342010",
+    "district_id": "920234",
+    "code": "9202342010",
+    "name": "Muara Wariori",
+    "is_active": true
+  },
+  {
+    "id": "9202352001",
+    "district_id": "920235",
+    "code": "9202352001",
+    "name": "Mubraidiba",
+    "is_active": true
+  },
+  {
+    "id": "9202352002",
+    "district_id": "920235",
+    "code": "9202352002",
+    "name": "Mandopi",
+    "is_active": true
+  },
+  {
+    "id": "9202352003",
+    "district_id": "920235",
+    "code": "9202352003",
+    "name": "Mubri",
+    "is_active": true
+  },
+  {
+    "id": "9202352004",
+    "district_id": "920235",
+    "code": "9202352004",
+    "name": "Teluk Mubri",
+    "is_active": true
+  },
+  {
+    "id": "9202352005",
+    "district_id": "920235",
+    "code": "9202352005",
+    "name": "Meyes",
+    "is_active": true
+  },
+  {
+    "id": "9202352006",
+    "district_id": "920235",
+    "code": "9202352006",
+    "name": "Inya",
+    "is_active": true
+  },
+  {
+    "id": "9202352007",
+    "district_id": "920235",
+    "code": "9202352007",
+    "name": "Warbefor",
+    "is_active": true
+  },
+  {
+    "id": "9202352008",
+    "district_id": "920235",
+    "code": "9202352008",
+    "name": "Yonggam",
+    "is_active": true
+  },
+  {
+    "id": "9202352009",
+    "district_id": "920235",
+    "code": "9202352009",
+    "name": "Singgimeba",
+    "is_active": true
+  },
+  {
+    "id": "9202352010",
+    "district_id": "920235",
+    "code": "9202352010",
+    "name": "Inyei",
+    "is_active": true
+  },
+  {
+    "id": "9203011001",
+    "district_id": "920301",
+    "code": "9203011001",
+    "name": "Fak Fak Selatan",
+    "is_active": true
+  },
+  {
+    "id": "9203011002",
+    "district_id": "920301",
+    "code": "9203011002",
+    "name": "Fak Fak Utara",
+    "is_active": true
+  },
+  {
+    "id": "9203012007",
+    "district_id": "920301",
+    "code": "9203012007",
+    "name": "Gewerpe",
+    "is_active": true
+  },
+  {
+    "id": "9203012011",
+    "district_id": "920301",
+    "code": "9203012011",
+    "name": "Lusi Peri",
+    "is_active": true
+  },
+  {
+    "id": "9203012012",
+    "district_id": "920301",
+    "code": "9203012012",
+    "name": "Wrikapal",
+    "is_active": true
+  },
+  {
+    "id": "9203022001",
+    "district_id": "920302",
+    "code": "9203022001",
+    "name": "Werba",
+    "is_active": true
+  },
+  {
+    "id": "9203022002",
+    "district_id": "920302",
+    "code": "9203022002",
+    "name": "Kiat",
+    "is_active": true
+  },
+  {
+    "id": "9203022003",
+    "district_id": "920302",
+    "code": "9203022003",
+    "name": "Purwasak",
+    "is_active": true
+  },
+  {
+    "id": "9203022008",
+    "district_id": "920302",
+    "code": "9203022008",
+    "name": "Wurkendik",
+    "is_active": true
+  },
+  {
+    "id": "9203022010",
+    "district_id": "920302",
+    "code": "9203022010",
+    "name": "Kwuhkendak",
+    "is_active": true
+  },
+  {
+    "id": "9203022011",
+    "district_id": "920302",
+    "code": "9203022011",
+    "name": "Purwahab Tonggo",
+    "is_active": true
+  },
+  {
+    "id": "9203022012",
+    "district_id": "920302",
+    "code": "9203022012",
+    "name": "Pahger Nkindik",
+    "is_active": true
+  },
+  {
+    "id": "9203022013",
+    "district_id": "920302",
+    "code": "9203022013",
+    "name": "Werba Utara",
+    "is_active": true
+  },
+  {
+    "id": "9203022014",
+    "district_id": "920302",
+    "code": "9203022014",
+    "name": "Porum",
+    "is_active": true
+  },
+  {
+    "id": "9203032001",
+    "district_id": "920303",
+    "code": "9203032001",
+    "name": "Tunas Gain",
+    "is_active": true
+  },
+  {
+    "id": "9203032003",
+    "district_id": "920303",
+    "code": "9203032003",
+    "name": "Urat",
+    "is_active": true
+  },
+  {
+    "id": "9203032004",
+    "district_id": "920303",
+    "code": "9203032004",
+    "name": "Sanggram",
+    "is_active": true
+  },
+  {
+    "id": "9203032010",
+    "district_id": "920303",
+    "code": "9203032010",
+    "name": "Weri",
+    "is_active": true
+  },
+  {
+    "id": "9203032012",
+    "district_id": "920303",
+    "code": "9203032012",
+    "name": "Kiria Bisa",
+    "is_active": true
+  },
+  {
+    "id": "9203032013",
+    "district_id": "920303",
+    "code": "9203032013",
+    "name": "Saharei",
+    "is_active": true
+  },
+  {
+    "id": "9203041001",
+    "district_id": "920304",
+    "code": "9203041001",
+    "name": "Kokas Kota",
+    "is_active": true
+  },
+  {
+    "id": "9203042003",
+    "district_id": "920304",
+    "code": "9203042003",
+    "name": "Mandoni",
+    "is_active": true
+  },
+  {
+    "id": "9203042008",
+    "district_id": "920304",
+    "code": "9203042008",
+    "name": "Sekar",
+    "is_active": true
+  },
+  {
+    "id": "9203042009",
+    "district_id": "920304",
+    "code": "9203042009",
+    "name": "Ugar",
+    "is_active": true
+  },
+  {
+    "id": "9203042010",
+    "district_id": "920304",
+    "code": "9203042010",
+    "name": "Sisir",
+    "is_active": true
+  },
+  {
+    "id": "9203042011",
+    "district_id": "920304",
+    "code": "9203042011",
+    "name": "Kampung Baru",
+    "is_active": true
+  },
+  {
+    "id": "9203042012",
+    "district_id": "920304",
+    "code": "9203042012",
+    "name": "Patimburak",
+    "is_active": true
+  },
+  {
+    "id": "9203042013",
+    "district_id": "920304",
+    "code": "9203042013",
+    "name": "Batufiafas",
+    "is_active": true
+  },
+  {
+    "id": "9203042014",
+    "district_id": "920304",
+    "code": "9203042014",
+    "name": "Kinam",
+    "is_active": true
+  },
+  {
+    "id": "9203042021",
+    "district_id": "920304",
+    "code": "9203042021",
+    "name": "Mambunibuni",
+    "is_active": true
+  },
+  {
+    "id": "9203042024",
+    "district_id": "920304",
+    "code": "9203042024",
+    "name": "Kriawaswas",
+    "is_active": true
+  },
+  {
+    "id": "9203042028",
+    "district_id": "920304",
+    "code": "9203042028",
+    "name": "Sosar",
+    "is_active": true
+  },
+  {
+    "id": "9203042029",
+    "district_id": "920304",
+    "code": "9203042029",
+    "name": "Pang Wadar",
+    "is_active": true
+  },
+  {
+    "id": "9203042030",
+    "district_id": "920304",
+    "code": "9203042030",
+    "name": "Masina",
+    "is_active": true
+  },
+  {
+    "id": "9203042031",
+    "district_id": "920304",
+    "code": "9203042031",
+    "name": "Kimina Kra",
+    "is_active": true
+  },
+  {
+    "id": "9203051001",
+    "district_id": "920305",
+    "code": "9203051001",
+    "name": "Danaweria",
+    "is_active": true
+  },
+  {
+    "id": "9203052002",
+    "district_id": "920305",
+    "code": "9203052002",
+    "name": "Kayu Merah",
+    "is_active": true
+  },
+  {
+    "id": "9203052003",
+    "district_id": "920305",
+    "code": "9203052003",
+    "name": "Katemba",
+    "is_active": true
+  },
+  {
+    "id": "9203052004",
+    "district_id": "920305",
+    "code": "9203052004",
+    "name": "Nemewikarya",
+    "is_active": true
+  },
+  {
+    "id": "9203052005",
+    "district_id": "920305",
+    "code": "9203052005",
+    "name": "Raduria",
+    "is_active": true
+  },
+  {
+    "id": "9203052006",
+    "district_id": "920305",
+    "code": "9203052006",
+    "name": "Brongkendik",
+    "is_active": true
+  },
+  {
+    "id": "9203052007",
+    "district_id": "920305",
+    "code": "9203052007",
+    "name": "Air Besar",
+    "is_active": true
+  },
+  {
+    "id": "9203052008",
+    "district_id": "920305",
+    "code": "9203052008",
+    "name": "Mandopma",
+    "is_active": true
+  },
+  {
+    "id": "9203052009",
+    "district_id": "920305",
+    "code": "9203052009",
+    "name": "Kanantare",
+    "is_active": true
+  },
+  {
+    "id": "9203052010",
+    "district_id": "920305",
+    "code": "9203052010",
+    "name": "Pasir Putih",
+    "is_active": true
+  },
+  {
+    "id": "9203052011",
+    "district_id": "920305",
+    "code": "9203052011",
+    "name": "Pirma",
+    "is_active": true
+  },
+  {
+    "id": "9203052012",
+    "district_id": "920305",
+    "code": "9203052012",
+    "name": "Sakartemin",
+    "is_active": true
+  },
+  {
+    "id": "9203052013",
+    "district_id": "920305",
+    "code": "9203052013",
+    "name": "Hambrangkendik",
+    "is_active": true
+  },
+  {
+    "id": "9203052014",
+    "district_id": "920305",
+    "code": "9203052014",
+    "name": "Unipokpok",
+    "is_active": true
+  },
+  {
+    "id": "9203062001",
+    "district_id": "920306",
+    "code": "9203062001",
+    "name": "Malakuli",
+    "is_active": true
+  },
+  {
+    "id": "9203062002",
+    "district_id": "920306",
+    "code": "9203062002",
+    "name": "Faur",
+    "is_active": true
+  },
+  {
+    "id": "9203062003",
+    "district_id": "920306",
+    "code": "9203062003",
+    "name": "Kiaba",
+    "is_active": true
+  },
+  {
+    "id": "9203062004",
+    "district_id": "920306",
+    "code": "9203062004",
+    "name": "Antalisa",
+    "is_active": true
+  },
+  {
+    "id": "9203062005",
+    "district_id": "920306",
+    "code": "9203062005",
+    "name": "Tarak",
+    "is_active": true
+  },
+  {
+    "id": "9203062006",
+    "district_id": "920306",
+    "code": "9203062006",
+    "name": "Tuberwasak",
+    "is_active": true
+  },
+  {
+    "id": "9203062007",
+    "district_id": "920306",
+    "code": "9203062007",
+    "name": "Mas",
+    "is_active": true
+  },
+  {
+    "id": "9203072007",
+    "district_id": "920307",
+    "code": "9203072007",
+    "name": "Onimsari",
+    "is_active": true
+  },
+  {
+    "id": "9203072008",
+    "district_id": "920307",
+    "code": "9203072008",
+    "name": "Mekarsari",
+    "is_active": true
+  },
+  {
+    "id": "9203072009",
+    "district_id": "920307",
+    "code": "9203072009",
+    "name": "Pinang Agung",
+    "is_active": true
+  },
+  {
+    "id": "9203072010",
+    "district_id": "920307",
+    "code": "9203072010",
+    "name": "Bumi Moroh Indah",
+    "is_active": true
+  },
+  {
+    "id": "9203072012",
+    "district_id": "920307",
+    "code": "9203072012",
+    "name": "Tesha",
+    "is_active": true
+  },
+  {
+    "id": "9203072014",
+    "district_id": "920307",
+    "code": "9203072014",
+    "name": "Onim Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9203072015",
+    "district_id": "920307",
+    "code": "9203072015",
+    "name": "Wono Rejo",
+    "is_active": true
+  },
+  {
+    "id": "9203082001",
+    "district_id": "920308",
+    "code": "9203082001",
+    "name": "Kramongmongga",
+    "is_active": true
+  },
+  {
+    "id": "9203082007",
+    "district_id": "920308",
+    "code": "9203082007",
+    "name": "Wargep",
+    "is_active": true
+  },
+  {
+    "id": "9203082008",
+    "district_id": "920308",
+    "code": "9203082008",
+    "name": "Mamur",
+    "is_active": true
+  },
+  {
+    "id": "9203082009",
+    "district_id": "920308",
+    "code": "9203082009",
+    "name": "Nembukteb",
+    "is_active": true
+  },
+  {
+    "id": "9203082010",
+    "district_id": "920308",
+    "code": "9203082010",
+    "name": "Pikpik",
+    "is_active": true
+  },
+  {
+    "id": "9203082011",
+    "district_id": "920308",
+    "code": "9203082011",
+    "name": "Kwamkwamur",
+    "is_active": true
+  },
+  {
+    "id": "9203082012",
+    "district_id": "920308",
+    "code": "9203082012",
+    "name": "Bahbadan",
+    "is_active": true
+  },
+  {
+    "id": "9203082016",
+    "district_id": "920308",
+    "code": "9203082016",
+    "name": "Gewab",
+    "is_active": true
+  },
+  {
+    "id": "9203082017",
+    "district_id": "920308",
+    "code": "9203082017",
+    "name": "Tentreda",
+    "is_active": true
+  },
+  {
+    "id": "9203082018",
+    "district_id": "920308",
+    "code": "9203082018",
+    "name": "Mbaham Ma Youn",
+    "is_active": true
+  },
+  {
+    "id": "9203092001",
+    "district_id": "920309",
+    "code": "9203092001",
+    "name": "Puar",
+    "is_active": true
+  },
+  {
+    "id": "9203092002",
+    "district_id": "920309",
+    "code": "9203092002",
+    "name": "Degen",
+    "is_active": true
+  },
+  {
+    "id": "9203092003",
+    "district_id": "920309",
+    "code": "9203092003",
+    "name": "Tetar",
+    "is_active": true
+  },
+  {
+    "id": "9203092005",
+    "district_id": "920309",
+    "code": "9203092005",
+    "name": "Sum",
+    "is_active": true
+  },
+  {
+    "id": "9203092011",
+    "district_id": "920309",
+    "code": "9203092011",
+    "name": "Adora",
+    "is_active": true
+  },
+  {
+    "id": "9203092012",
+    "district_id": "920309",
+    "code": "9203092012",
+    "name": "Us",
+    "is_active": true
+  },
+  {
+    "id": "9203092014",
+    "district_id": "920309",
+    "code": "9203092014",
+    "name": "Patipi Pasir",
+    "is_active": true
+  },
+  {
+    "id": "9203092015",
+    "district_id": "920309",
+    "code": "9203092015",
+    "name": "Patipi Pulau",
+    "is_active": true
+  },
+  {
+    "id": "9203092017",
+    "district_id": "920309",
+    "code": "9203092017",
+    "name": "Mawar",
+    "is_active": true
+  },
+  {
+    "id": "9203092018",
+    "district_id": "920309",
+    "code": "9203092018",
+    "name": "Tibatibananam",
+    "is_active": true
+  },
+  {
+    "id": "9203092020",
+    "district_id": "920309",
+    "code": "9203092020",
+    "name": "Offie",
+    "is_active": true
+  },
+  {
+    "id": "9203092021",
+    "district_id": "920309",
+    "code": "9203092021",
+    "name": "Muhri",
+    "is_active": true
+  },
+  {
+    "id": "9203092022",
+    "district_id": "920309",
+    "code": "9203092022",
+    "name": "Bisa",
+    "is_active": true
+  },
+  {
+    "id": "9203101001",
+    "district_id": "920310",
+    "code": "9203101001",
+    "name": "Wagom",
+    "is_active": true
+  },
+  {
+    "id": "9203101002",
+    "district_id": "920310",
+    "code": "9203101002",
+    "name": "Wagom Utara",
+    "is_active": true
+  },
+  {
+    "id": "9203101003",
+    "district_id": "920310",
+    "code": "9203101003",
+    "name": "Dulanpokpok",
+    "is_active": true
+  },
+  {
+    "id": "9203102004",
+    "district_id": "920310",
+    "code": "9203102004",
+    "name": "Tanama",
+    "is_active": true
+  },
+  {
+    "id": "9203102005",
+    "district_id": "920310",
+    "code": "9203102005",
+    "name": "Kapaurtutin",
+    "is_active": true
+  },
+  {
+    "id": "9203102006",
+    "district_id": "920310",
+    "code": "9203102006",
+    "name": "Sekban",
+    "is_active": true
+  },
+  {
+    "id": "9203102007",
+    "district_id": "920310",
+    "code": "9203102007",
+    "name": "Torea",
+    "is_active": true
+  },
+  {
+    "id": "9203102008",
+    "district_id": "920310",
+    "code": "9203102008",
+    "name": "Sekru",
+    "is_active": true
+  },
+  {
+    "id": "9203102009",
+    "district_id": "920310",
+    "code": "9203102009",
+    "name": "Sukuru Tuare",
+    "is_active": true
+  },
+  {
+    "id": "9203112001",
+    "district_id": "920311",
+    "code": "9203112001",
+    "name": "Werpigan",
+    "is_active": true
+  },
+  {
+    "id": "9203112002",
+    "district_id": "920311",
+    "code": "9203112002",
+    "name": "Werabuan",
+    "is_active": true
+  },
+  {
+    "id": "9203112003",
+    "district_id": "920311",
+    "code": "9203112003",
+    "name": "Wartutin",
+    "is_active": true
+  },
+  {
+    "id": "9203112004",
+    "district_id": "920311",
+    "code": "9203112004",
+    "name": "Siboru",
+    "is_active": true
+  },
+  {
+    "id": "9203112005",
+    "district_id": "920311",
+    "code": "9203112005",
+    "name": "Sipatnanam",
+    "is_active": true
+  },
+  {
+    "id": "9203112006",
+    "district_id": "920311",
+    "code": "9203112006",
+    "name": "Kamandur Tetar",
+    "is_active": true
+  },
+  {
+    "id": "9203122001",
+    "district_id": "920312",
+    "code": "9203122001",
+    "name": "Waserat",
+    "is_active": true
+  },
+  {
+    "id": "9203122002",
+    "district_id": "920312",
+    "code": "9203122002",
+    "name": "Wambar",
+    "is_active": true
+  },
+  {
+    "id": "9203122003",
+    "district_id": "920312",
+    "code": "9203122003",
+    "name": "Kotam",
+    "is_active": true
+  },
+  {
+    "id": "9203122004",
+    "district_id": "920312",
+    "code": "9203122004",
+    "name": "Kwama",
+    "is_active": true
+  },
+  {
+    "id": "9203122005",
+    "district_id": "920312",
+    "code": "9203122005",
+    "name": "Kalamanuk",
+    "is_active": true
+  },
+  {
+    "id": "9203122006",
+    "district_id": "920312",
+    "code": "9203122006",
+    "name": "Wayati Timur",
+    "is_active": true
+  },
+  {
+    "id": "9203122007",
+    "district_id": "920312",
+    "code": "9203122007",
+    "name": "Wayati",
+    "is_active": true
+  },
+  {
+    "id": "9203122008",
+    "district_id": "920312",
+    "code": "9203122008",
+    "name": "Wayati Barat",
+    "is_active": true
+  },
+  {
+    "id": "9203122009",
+    "district_id": "920312",
+    "code": "9203122009",
+    "name": "Krabelang",
+    "is_active": true
+  },
+  {
+    "id": "9203122010",
+    "district_id": "920312",
+    "code": "9203122010",
+    "name": "Wambar Timur",
+    "is_active": true
+  },
+  {
+    "id": "9203132001",
+    "district_id": "920313",
+    "code": "9203132001",
+    "name": "Andamata",
+    "is_active": true
+  },
+  {
+    "id": "9203132002",
+    "district_id": "920313",
+    "code": "9203132002",
+    "name": "Taver",
+    "is_active": true
+  },
+  {
+    "id": "9203132003",
+    "district_id": "920313",
+    "code": "9203132003",
+    "name": "Arguni",
+    "is_active": true
+  },
+  {
+    "id": "9203132004",
+    "district_id": "920313",
+    "code": "9203132004",
+    "name": "Fior",
+    "is_active": true
+  },
+  {
+    "id": "9203132005",
+    "district_id": "920313",
+    "code": "9203132005",
+    "name": "Furir",
+    "is_active": true
+  },
+  {
+    "id": "9203142001",
+    "district_id": "920314",
+    "code": "9203142001",
+    "name": "Darembang",
+    "is_active": true
+  },
+  {
+    "id": "9203142002",
+    "district_id": "920314",
+    "code": "9203142002",
+    "name": "Goras",
+    "is_active": true
+  },
+  {
+    "id": "9203142003",
+    "district_id": "920314",
+    "code": "9203142003",
+    "name": "Mitimber",
+    "is_active": true
+  },
+  {
+    "id": "9203142004",
+    "district_id": "920314",
+    "code": "9203142004",
+    "name": "Waremu",
+    "is_active": true
+  },
+  {
+    "id": "9203142005",
+    "district_id": "920314",
+    "code": "9203142005",
+    "name": "Wos",
+    "is_active": true
+  },
+  {
+    "id": "9203142006",
+    "district_id": "920314",
+    "code": "9203142006",
+    "name": "Mbahamdandra",
+    "is_active": true
+  },
+  {
+    "id": "9203142007",
+    "district_id": "920314",
+    "code": "9203142007",
+    "name": "Goras Selatan",
+    "is_active": true
+  },
+  {
+    "id": "9203152001",
+    "district_id": "920315",
+    "code": "9203152001",
+    "name": "Kaburbur",
+    "is_active": true
+  },
+  {
+    "id": "9203152002",
+    "district_id": "920315",
+    "code": "9203152002",
+    "name": "Ubadari",
+    "is_active": true
+  },
+  {
+    "id": "9203152004",
+    "district_id": "920315",
+    "code": "9203152004",
+    "name": "Homorkokma",
+    "is_active": true
+  },
+  {
+    "id": "9203152005",
+    "district_id": "920315",
+    "code": "9203152005",
+    "name": "Pattukar",
+    "is_active": true
+  },
+  {
+    "id": "9203152006",
+    "district_id": "920315",
+    "code": "9203152006",
+    "name": "Kayuni",
+    "is_active": true
+  },
+  {
+    "id": "9203152007",
+    "district_id": "920315",
+    "code": "9203152007",
+    "name": "Kuagas",
+    "is_active": true
+  },
+  {
+    "id": "9203152008",
+    "district_id": "920315",
+    "code": "9203152008",
+    "name": "Rangkendak",
+    "is_active": true
+  },
+  {
+    "id": "9203152009",
+    "district_id": "920315",
+    "code": "9203152009",
+    "name": "Mananmur",
+    "is_active": true
+  },
+  {
+    "id": "9203152010",
+    "district_id": "920315",
+    "code": "9203152010",
+    "name": "Warpa",
+    "is_active": true
+  },
+  {
+    "id": "9203162001",
+    "district_id": "920316",
+    "code": "9203162001",
+    "name": "Salakiti",
+    "is_active": true
+  },
+  {
+    "id": "9203162002",
+    "district_id": "920316",
+    "code": "9203162002",
+    "name": "Tawar",
+    "is_active": true
+  },
+  {
+    "id": "9203162003",
+    "district_id": "920316",
+    "code": "9203162003",
+    "name": "Gar",
+    "is_active": true
+  },
+  {
+    "id": "9203162004",
+    "district_id": "920316",
+    "code": "9203162004",
+    "name": "Rumbati",
+    "is_active": true
+  },
+  {
+    "id": "9203162005",
+    "district_id": "920316",
+    "code": "9203162005",
+    "name": "Werfra",
+    "is_active": true
+  },
+  {
+    "id": "9203162006",
+    "district_id": "920316",
+    "code": "9203162006",
+    "name": "Tanehamur",
+    "is_active": true
+  },
+  {
+    "id": "9203162007",
+    "district_id": "920316",
+    "code": "9203162007",
+    "name": "Sengkiti",
+    "is_active": true
+  },
+  {
+    "id": "9203162008",
+    "district_id": "920316",
+    "code": "9203162008",
+    "name": "Twootkindik",
+    "is_active": true
+  },
+  {
+    "id": "9203172001",
+    "district_id": "920317",
+    "code": "9203172001",
+    "name": "Mbima Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9203172002",
+    "district_id": "920317",
+    "code": "9203172002",
+    "name": "Warisa Mulya",
+    "is_active": true
+  },
+  {
+    "id": "9203172003",
+    "district_id": "920317",
+    "code": "9203172003",
+    "name": "Wonodadi Mulya",
+    "is_active": true
+  },
+  {
+    "id": "9203172004",
+    "district_id": "920317",
+    "code": "9203172004",
+    "name": "Tomage",
+    "is_active": true
+  },
+  {
+    "id": "9203172005",
+    "district_id": "920317",
+    "code": "9203172005",
+    "name": "Otoweri",
+    "is_active": true
+  },
+  {
+    "id": "9203172006",
+    "district_id": "920317",
+    "code": "9203172006",
+    "name": "Wamosan",
+    "is_active": true
+  },
+  {
+    "id": "9203172007",
+    "district_id": "920317",
+    "code": "9203172007",
+    "name": "Salawier",
+    "is_active": true
+  },
+  {
+    "id": "9203172008",
+    "district_id": "920317",
+    "code": "9203172008",
+    "name": "Wasa Mulya",
+    "is_active": true
+  },
+  {
+    "id": "9203172009",
+    "district_id": "920317",
+    "code": "9203172009",
+    "name": "Wammar",
+    "is_active": true
+  },
+  {
+    "id": "9206011001",
+    "district_id": "920601",
+    "code": "9206011001",
+    "name": "Bintuni Timur",
+    "is_active": true
+  },
+  {
+    "id": "9206011002",
+    "district_id": "920601",
+    "code": "9206011002",
+    "name": "Bintuni Barat",
+    "is_active": true
+  },
+  {
+    "id": "9206012004",
+    "district_id": "920601",
+    "code": "9206012004",
+    "name": "Tuasai",
+    "is_active": true
+  },
+  {
+    "id": "9206012005",
+    "district_id": "920601",
+    "code": "9206012005",
+    "name": "Argosigemerai",
+    "is_active": true
+  },
+  {
+    "id": "9206012009",
+    "district_id": "920601",
+    "code": "9206012009",
+    "name": "Beimes",
+    "is_active": true
+  },
+  {
+    "id": "9206012010",
+    "district_id": "920601",
+    "code": "9206012010",
+    "name": "Iguriji",
+    "is_active": true
+  },
+  {
+    "id": "9206012022",
+    "district_id": "920601",
+    "code": "9206012022",
+    "name": "Masina",
+    "is_active": true
+  },
+  {
+    "id": "9206012026",
+    "district_id": "920601",
+    "code": "9206012026",
+    "name": "Wesiri",
+    "is_active": true
+  },
+  {
+    "id": "9206022001",
+    "district_id": "920602",
+    "code": "9206022001",
+    "name": "Merdey",
+    "is_active": true
+  },
+  {
+    "id": "9206022002",
+    "district_id": "920602",
+    "code": "9206022002",
+    "name": "Meryeb",
+    "is_active": true
+  },
+  {
+    "id": "9206022004",
+    "district_id": "920602",
+    "code": "9206022004",
+    "name": "Meyom",
+    "is_active": true
+  },
+  {
+    "id": "9206022007",
+    "district_id": "920602",
+    "code": "9206022007",
+    "name": "Menggerba",
+    "is_active": true
+  },
+  {
+    "id": "9206022008",
+    "district_id": "920602",
+    "code": "9206022008",
+    "name": "Anajero",
+    "is_active": true
+  },
+  {
+    "id": "9206022010",
+    "district_id": "920602",
+    "code": "9206022010",
+    "name": "Mogromus",
+    "is_active": true
+  },
+  {
+    "id": "9206022011",
+    "district_id": "920602",
+    "code": "9206022011",
+    "name": "Morombuy",
+    "is_active": true
+  },
+  {
+    "id": "9206022014",
+    "district_id": "920602",
+    "code": "9206022014",
+    "name": "Mekiesefeb",
+    "is_active": true
+  },
+  {
+    "id": "9206022020",
+    "district_id": "920602",
+    "code": "9206022020",
+    "name": "Meyetga",
+    "is_active": true
+  },
+  {
+    "id": "9206032020",
+    "district_id": "920603",
+    "code": "9206032020",
+    "name": "Irarutu III",
+    "is_active": true
+  },
+  {
+    "id": "9206032021",
+    "district_id": "920603",
+    "code": "9206032021",
+    "name": "Amutu",
+    "is_active": true
+  },
+  {
+    "id": "9206032022",
+    "district_id": "920603",
+    "code": "9206032022",
+    "name": "Nusei",
+    "is_active": true
+  },
+  {
+    "id": "9206032023",
+    "district_id": "920603",
+    "code": "9206032023",
+    "name": "Kasira",
+    "is_active": true
+  },
+  {
+    "id": "9206042001",
+    "district_id": "920604",
+    "code": "9206042001",
+    "name": "Aranday",
+    "is_active": true
+  },
+  {
+    "id": "9206042007",
+    "district_id": "920604",
+    "code": "9206042007",
+    "name": "Kampung Baru",
+    "is_active": true
+  },
+  {
+    "id": "9206042008",
+    "district_id": "920604",
+    "code": "9206042008",
+    "name": "Kecap",
+    "is_active": true
+  },
+  {
+    "id": "9206042009",
+    "district_id": "920604",
+    "code": "9206042009",
+    "name": "Manunggal Karya",
+    "is_active": true
+  },
+  {
+    "id": "9206052001",
+    "district_id": "920605",
+    "code": "9206052001",
+    "name": "Jagiro",
+    "is_active": true
+  },
+  {
+    "id": "9206052004",
+    "district_id": "920605",
+    "code": "9206052004",
+    "name": "Meyenda",
+    "is_active": true
+  },
+  {
+    "id": "9206052005",
+    "district_id": "920605",
+    "code": "9206052005",
+    "name": "Rawara",
+    "is_active": true
+  },
+  {
+    "id": "9206052006",
+    "district_id": "920605",
+    "code": "9206052006",
+    "name": "Barma Barat",
+    "is_active": true
+  },
+  {
+    "id": "9206052011",
+    "district_id": "920605",
+    "code": "9206052011",
+    "name": "Inggof",
+    "is_active": true
+  },
+  {
+    "id": "9206062001",
+    "district_id": "920606",
+    "code": "9206062001",
+    "name": "Moyeba",
+    "is_active": true
+  },
+  {
+    "id": "9206062004",
+    "district_id": "920606",
+    "code": "9206062004",
+    "name": "Merestim",
+    "is_active": true
+  },
+  {
+    "id": "9206062005",
+    "district_id": "920606",
+    "code": "9206062005",
+    "name": "Inofina",
+    "is_active": true
+  },
+  {
+    "id": "9206062006",
+    "district_id": "920606",
+    "code": "9206062006",
+    "name": "Mosum",
+    "is_active": true
+  },
+  {
+    "id": "9206072001",
+    "district_id": "920607",
+    "code": "9206072001",
+    "name": "Wamesa I/Idoor",
+    "is_active": true
+  },
+  {
+    "id": "9206072002",
+    "district_id": "920607",
+    "code": "9206072002",
+    "name": "Wamesa II/Yakati",
+    "is_active": true
+  },
+  {
+    "id": "9206072003",
+    "district_id": "920607",
+    "code": "9206072003",
+    "name": "Yansei",
+    "is_active": true
+  },
+  {
+    "id": "9206072004",
+    "district_id": "920607",
+    "code": "9206072004",
+    "name": "Mamuranu",
+    "is_active": true
+  },
+  {
+    "id": "9206082001",
+    "district_id": "920608",
+    "code": "9206082001",
+    "name": "Fruata/Irowutu II",
+    "is_active": true
+  },
+  {
+    "id": "9206082002",
+    "district_id": "920608",
+    "code": "9206082002",
+    "name": "Meryedi",
+    "is_active": true
+  },
+  {
+    "id": "9206082003",
+    "district_id": "920608",
+    "code": "9206082003",
+    "name": "Riendo",
+    "is_active": true
+  },
+  {
+    "id": "9206092001",
+    "district_id": "920609",
+    "code": "9206092001",
+    "name": "Tembuni",
+    "is_active": true
+  },
+  {
+    "id": "9206092002",
+    "district_id": "920609",
+    "code": "9206092002",
+    "name": "Mogoi Baru",
+    "is_active": true
+  },
+  {
+    "id": "9206092003",
+    "district_id": "920609",
+    "code": "9206092003",
+    "name": "Araisum",
+    "is_active": true
+  },
+  {
+    "id": "9206092004",
+    "district_id": "920609",
+    "code": "9206092004",
+    "name": "Bangun Mulya",
+    "is_active": true
+  },
+  {
+    "id": "9206102001",
+    "district_id": "920610",
+    "code": "9206102001",
+    "name": "Sarbe",
+    "is_active": true
+  },
+  {
+    "id": "9206102002",
+    "district_id": "920610",
+    "code": "9206102002",
+    "name": "Wagura",
+    "is_active": true
+  },
+  {
+    "id": "9206102003",
+    "district_id": "920610",
+    "code": "9206102003",
+    "name": "Refideso",
+    "is_active": true
+  },
+  {
+    "id": "9206102004",
+    "district_id": "920610",
+    "code": "9206102004",
+    "name": "Naramasa",
+    "is_active": true
+  },
+  {
+    "id": "9206102005",
+    "district_id": "920610",
+    "code": "9206102005",
+    "name": "Obo",
+    "is_active": true
+  },
+  {
+    "id": "9206112001",
+    "district_id": "920611",
+    "code": "9206112001",
+    "name": "Bumi Saniari",
+    "is_active": true
+  },
+  {
+    "id": "9206112002",
+    "district_id": "920611",
+    "code": "9206112002",
+    "name": "Banjar Ausoy",
+    "is_active": true
+  },
+  {
+    "id": "9206112003",
+    "district_id": "920611",
+    "code": "9206112003",
+    "name": "Waraitama",
+    "is_active": true
+  },
+  {
+    "id": "9206112004",
+    "district_id": "920611",
+    "code": "9206112004",
+    "name": "Atibo Manimeri",
+    "is_active": true
+  },
+  {
+    "id": "9206112005",
+    "district_id": "920611",
+    "code": "9206112005",
+    "name": "Pasamai",
+    "is_active": true
+  },
+  {
+    "id": "9206112006",
+    "district_id": "920611",
+    "code": "9206112006",
+    "name": "Korano Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9206122001",
+    "district_id": "920612",
+    "code": "9206122001",
+    "name": "Tuhiba",
+    "is_active": true
+  },
+  {
+    "id": "9206122002",
+    "district_id": "920612",
+    "code": "9206122002",
+    "name": "Tisaida",
+    "is_active": true
+  },
+  {
+    "id": "9206122003",
+    "district_id": "920612",
+    "code": "9206122003",
+    "name": "Kucir",
+    "is_active": true
+  },
+  {
+    "id": "9206122004",
+    "district_id": "920612",
+    "code": "9206122004",
+    "name": "Sibena Raya",
+    "is_active": true
+  },
+  {
+    "id": "9206122005",
+    "district_id": "920612",
+    "code": "9206122005",
+    "name": "Sibena Permai",
+    "is_active": true
+  },
+  {
+    "id": "9206132001",
+    "district_id": "920613",
+    "code": "9206132001",
+    "name": "Horna",
+    "is_active": true
+  },
+  {
+    "id": "9206132002",
+    "district_id": "920613",
+    "code": "9206132002",
+    "name": "Cumnaji",
+    "is_active": true
+  },
+  {
+    "id": "9206132003",
+    "district_id": "920613",
+    "code": "9206132003",
+    "name": "Menci",
+    "is_active": true
+  },
+  {
+    "id": "9206132004",
+    "district_id": "920613",
+    "code": "9206132004",
+    "name": "Sir",
+    "is_active": true
+  },
+  {
+    "id": "9206132005",
+    "district_id": "920613",
+    "code": "9206132005",
+    "name": "Huss",
+    "is_active": true
+  },
+  {
+    "id": "9206132006",
+    "district_id": "920613",
+    "code": "9206132006",
+    "name": "Ugdohop",
+    "is_active": true
+  },
+  {
+    "id": "9206142001",
+    "district_id": "920614",
+    "code": "9206142001",
+    "name": "Tofoi",
+    "is_active": true
+  },
+  {
+    "id": "9206142002",
+    "district_id": "920614",
+    "code": "9206142002",
+    "name": "Tanah Merah",
+    "is_active": true
+  },
+  {
+    "id": "9206142003",
+    "district_id": "920614",
+    "code": "9206142003",
+    "name": "Saengga",
+    "is_active": true
+  },
+  {
+    "id": "9206142004",
+    "district_id": "920614",
+    "code": "9206142004",
+    "name": "Forada",
+    "is_active": true
+  },
+  {
+    "id": "9206142005",
+    "district_id": "920614",
+    "code": "9206142005",
+    "name": "Materabu Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9206152001",
+    "district_id": "920615",
+    "code": "9206152001",
+    "name": "Sara",
+    "is_active": true
+  },
+  {
+    "id": "9206152002",
+    "district_id": "920615",
+    "code": "9206152002",
+    "name": "Warga Nusa I",
+    "is_active": true
+  },
+  {
+    "id": "9206152003",
+    "district_id": "920615",
+    "code": "9206152003",
+    "name": "Warga Nusa II",
+    "is_active": true
+  },
+  {
+    "id": "9206152004",
+    "district_id": "920615",
+    "code": "9206152004",
+    "name": "Tugarama",
+    "is_active": true
+  },
+  {
+    "id": "9206152005",
+    "district_id": "920615",
+    "code": "9206152005",
+    "name": "Suga",
+    "is_active": true
+  },
+  {
+    "id": "9206162001",
+    "district_id": "920616",
+    "code": "9206162001",
+    "name": "Aroba",
+    "is_active": true
+  },
+  {
+    "id": "9206162002",
+    "district_id": "920616",
+    "code": "9206162002",
+    "name": "Yaru",
+    "is_active": true
+  },
+  {
+    "id": "9206162003",
+    "district_id": "920616",
+    "code": "9206162003",
+    "name": "Sido Makmur",
+    "is_active": true
+  },
+  {
+    "id": "9206162004",
+    "district_id": "920616",
+    "code": "9206162004",
+    "name": "Wimbro",
+    "is_active": true
+  },
+  {
+    "id": "9206162005",
+    "district_id": "920616",
+    "code": "9206162005",
+    "name": "Sangguar",
+    "is_active": true
+  },
+  {
+    "id": "9206172001",
+    "district_id": "920617",
+    "code": "9206172001",
+    "name": "Masyeta",
+    "is_active": true
+  },
+  {
+    "id": "9206172002",
+    "district_id": "920617",
+    "code": "9206172002",
+    "name": "Mestofu",
+    "is_active": true
+  },
+  {
+    "id": "9206172003",
+    "district_id": "920617",
+    "code": "9206172003",
+    "name": "Kalibiru",
+    "is_active": true
+  },
+  {
+    "id": "9206172004",
+    "district_id": "920617",
+    "code": "9206172004",
+    "name": "Mesomda",
+    "is_active": true
+  },
+  {
+    "id": "9206182001",
+    "district_id": "920618",
+    "code": "9206182001",
+    "name": "Jahabra",
+    "is_active": true
+  },
+  {
+    "id": "9206182002",
+    "district_id": "920618",
+    "code": "9206182002",
+    "name": "Ibori",
+    "is_active": true
+  },
+  {
+    "id": "9206182003",
+    "district_id": "920618",
+    "code": "9206182003",
+    "name": "Menyembru",
+    "is_active": true
+  },
+  {
+    "id": "9206182004",
+    "district_id": "920618",
+    "code": "9206182004",
+    "name": "Meyorga",
+    "is_active": true
+  },
+  {
+    "id": "9206182005",
+    "district_id": "920618",
+    "code": "9206182005",
+    "name": "Laudoho",
+    "is_active": true
+  },
+  {
+    "id": "9206182006",
+    "district_id": "920618",
+    "code": "9206182006",
+    "name": "Eniba",
+    "is_active": true
+  },
+  {
+    "id": "9206182007",
+    "district_id": "920618",
+    "code": "9206182007",
+    "name": "Mowitka",
+    "is_active": true
+  },
+  {
+    "id": "9206192001",
+    "district_id": "920619",
+    "code": "9206192001",
+    "name": "Sebyar Rejosasi",
+    "is_active": true
+  },
+  {
+    "id": "9206192002",
+    "district_id": "920619",
+    "code": "9206192002",
+    "name": "Tomu",
+    "is_active": true
+  },
+  {
+    "id": "9206192003",
+    "district_id": "920619",
+    "code": "9206192003",
+    "name": "Taroy",
+    "is_active": true
+  },
+  {
+    "id": "9206192004",
+    "district_id": "920619",
+    "code": "9206192004",
+    "name": "Ekam",
+    "is_active": true
+  },
+  {
+    "id": "9206202001",
+    "district_id": "920620",
+    "code": "9206202001",
+    "name": "Kalitami I",
+    "is_active": true
+  },
+  {
+    "id": "9206202002",
+    "district_id": "920620",
+    "code": "9206202002",
+    "name": "Kalitami II",
+    "is_active": true
+  },
+  {
+    "id": "9206202003",
+    "district_id": "920620",
+    "code": "9206202003",
+    "name": "Kenara",
+    "is_active": true
+  },
+  {
+    "id": "9206202004",
+    "district_id": "920620",
+    "code": "9206202004",
+    "name": "Bibiram",
+    "is_active": true
+  },
+  {
+    "id": "9206212001",
+    "district_id": "920621",
+    "code": "9206212001",
+    "name": "Weriagar",
+    "is_active": true
+  },
+  {
+    "id": "9206212002",
+    "district_id": "920621",
+    "code": "9206212002",
+    "name": "Mogotira",
+    "is_active": true
+  },
+  {
+    "id": "9206212003",
+    "district_id": "920621",
+    "code": "9206212003",
+    "name": "Weriagar Baru",
+    "is_active": true
+  },
+  {
+    "id": "9206212004",
+    "district_id": "920621",
+    "code": "9206212004",
+    "name": "Weriagar Utara",
+    "is_active": true
+  },
+  {
+    "id": "9206212005",
+    "district_id": "920621",
+    "code": "9206212005",
+    "name": "Tuanaikin",
+    "is_active": true
+  },
+  {
+    "id": "9206222001",
+    "district_id": "920622",
+    "code": "9206222001",
+    "name": "Meyerga",
+    "is_active": true
+  },
+  {
+    "id": "9206222002",
+    "district_id": "920622",
+    "code": "9206222002",
+    "name": "Macok",
+    "is_active": true
+  },
+  {
+    "id": "9206222003",
+    "district_id": "920622",
+    "code": "9206222003",
+    "name": "Istiwkem",
+    "is_active": true
+  },
+  {
+    "id": "9206222004",
+    "district_id": "920622",
+    "code": "9206222004",
+    "name": "Majnic",
+    "is_active": true
+  },
+  {
+    "id": "9206232001",
+    "district_id": "920623",
+    "code": "9206232001",
+    "name": "Meyado",
+    "is_active": true
+  },
+  {
+    "id": "9206232002",
+    "district_id": "920623",
+    "code": "9206232002",
+    "name": "Barma",
+    "is_active": true
+  },
+  {
+    "id": "9206232003",
+    "district_id": "920623",
+    "code": "9206232003",
+    "name": "Barma Baru",
+    "is_active": true
+  },
+  {
+    "id": "9206232004",
+    "district_id": "920623",
+    "code": "9206232004",
+    "name": "Vasco Damneen",
+    "is_active": true
+  },
+  {
+    "id": "9206242001",
+    "district_id": "920624",
+    "code": "9206242001",
+    "name": "Igomu",
+    "is_active": true
+  },
+  {
+    "id": "9206242002",
+    "district_id": "920624",
+    "code": "9206242002",
+    "name": "Mesna",
+    "is_active": true
+  },
+  {
+    "id": "9206242003",
+    "district_id": "920624",
+    "code": "9206242003",
+    "name": "Sumuy",
+    "is_active": true
+  },
+  {
+    "id": "9207011001",
+    "district_id": "920701",
+    "code": "9207011001",
+    "name": "Wasior I",
+    "is_active": true
+  },
+  {
+    "id": "9207012002",
+    "district_id": "920701",
+    "code": "9207012002",
+    "name": "Rado",
+    "is_active": true
+  },
+  {
+    "id": "9207012003",
+    "district_id": "920701",
+    "code": "9207012003",
+    "name": "Dotir",
+    "is_active": true
+  },
+  {
+    "id": "9207012004",
+    "district_id": "920701",
+    "code": "9207012004",
+    "name": "Maniwak",
+    "is_active": true
+  },
+  {
+    "id": "9207012005",
+    "district_id": "920701",
+    "code": "9207012005",
+    "name": "Wasior II",
+    "is_active": true
+  },
+  {
+    "id": "9207012006",
+    "district_id": "920701",
+    "code": "9207012006",
+    "name": "Maimari",
+    "is_active": true
+  },
+  {
+    "id": "9207012007",
+    "district_id": "920701",
+    "code": "9207012007",
+    "name": "Moru",
+    "is_active": true
+  },
+  {
+    "id": "9207012009",
+    "district_id": "920701",
+    "code": "9207012009",
+    "name": "Manopi",
+    "is_active": true
+  },
+  {
+    "id": "9207012010",
+    "district_id": "920701",
+    "code": "9207012010",
+    "name": "Ramiki",
+    "is_active": true
+  },
+  {
+    "id": "9207012011",
+    "district_id": "920701",
+    "code": "9207012011",
+    "name": "Iriati",
+    "is_active": true
+  },
+  {
+    "id": "9207022001",
+    "district_id": "920702",
+    "code": "9207022001",
+    "name": "Wamesa Tengah",
+    "is_active": true
+  },
+  {
+    "id": "9207022002",
+    "district_id": "920702",
+    "code": "9207022002",
+    "name": "Yopmeos",
+    "is_active": true
+  },
+  {
+    "id": "9207022004",
+    "district_id": "920702",
+    "code": "9207022004",
+    "name": "Sombokoro",
+    "is_active": true
+  },
+  {
+    "id": "9207022007",
+    "district_id": "920702",
+    "code": "9207022007",
+    "name": "Windesi",
+    "is_active": true
+  },
+  {
+    "id": "9207022010",
+    "district_id": "920702",
+    "code": "9207022010",
+    "name": "Sandey",
+    "is_active": true
+  },
+  {
+    "id": "9207032001",
+    "district_id": "920703",
+    "code": "9207032001",
+    "name": "Aisandami",
+    "is_active": true
+  },
+  {
+    "id": "9207032002",
+    "district_id": "920703",
+    "code": "9207032002",
+    "name": "Sobey",
+    "is_active": true
+  },
+  {
+    "id": "9207032006",
+    "district_id": "920703",
+    "code": "9207032006",
+    "name": "Yopanggar",
+    "is_active": true
+  },
+  {
+    "id": "9207032011",
+    "district_id": "920703",
+    "code": "9207032011",
+    "name": "Sobey Indah",
+    "is_active": true
+  },
+  {
+    "id": "9207042002",
+    "district_id": "920704",
+    "code": "9207042002",
+    "name": "Wondiboy",
+    "is_active": true
+  },
+  {
+    "id": "9207042009",
+    "district_id": "920704",
+    "code": "9207042009",
+    "name": "Kabouw",
+    "is_active": true
+  },
+  {
+    "id": "9207042010",
+    "district_id": "920704",
+    "code": "9207042010",
+    "name": "Issui",
+    "is_active": true
+  },
+  {
+    "id": "9207042015",
+    "district_id": "920704",
+    "code": "9207042015",
+    "name": "Kaibi",
+    "is_active": true
+  },
+  {
+    "id": "9207052001",
+    "district_id": "920705",
+    "code": "9207052001",
+    "name": "Sabubar",
+    "is_active": true
+  },
+  {
+    "id": "9207052002",
+    "district_id": "920705",
+    "code": "9207052002",
+    "name": "Ambuar",
+    "is_active": true
+  },
+  {
+    "id": "9207052003",
+    "district_id": "920705",
+    "code": "9207052003",
+    "name": "Karuan",
+    "is_active": true
+  },
+  {
+    "id": "9207052007",
+    "district_id": "920705",
+    "code": "9207052007",
+    "name": "Yarpate",
+    "is_active": true
+  },
+  {
+    "id": "9207052009",
+    "district_id": "920705",
+    "code": "9207052009",
+    "name": "Nordiwar",
+    "is_active": true
+  },
+  {
+    "id": "9207062001",
+    "district_id": "920706",
+    "code": "9207062001",
+    "name": "Yombekiri I",
+    "is_active": true
+  },
+  {
+    "id": "9207062002",
+    "district_id": "920706",
+    "code": "9207062002",
+    "name": "Isenebuay",
+    "is_active": true
+  },
+  {
+    "id": "9207062003",
+    "district_id": "920706",
+    "code": "9207062003",
+    "name": "Yomakan",
+    "is_active": true
+  },
+  {
+    "id": "9207062005",
+    "district_id": "920706",
+    "code": "9207062005",
+    "name": "Iseren",
+    "is_active": true
+  },
+  {
+    "id": "9207062008",
+    "district_id": "920706",
+    "code": "9207062008",
+    "name": "Yembekiri II",
+    "is_active": true
+  },
+  {
+    "id": "9207062009",
+    "district_id": "920706",
+    "code": "9207062009",
+    "name": "Yariari",
+    "is_active": true
+  },
+  {
+    "id": "9207062011",
+    "district_id": "920706",
+    "code": "9207062011",
+    "name": "Wetitindau",
+    "is_active": true
+  },
+  {
+    "id": "9207072001",
+    "district_id": "920707",
+    "code": "9207072001",
+    "name": "Wosimi",
+    "is_active": true
+  },
+  {
+    "id": "9207072002",
+    "district_id": "920707",
+    "code": "9207072002",
+    "name": "Sararti",
+    "is_active": true
+  },
+  {
+    "id": "9207072003",
+    "district_id": "920707",
+    "code": "9207072003",
+    "name": "Yabore",
+    "is_active": true
+  },
+  {
+    "id": "9207072004",
+    "district_id": "920707",
+    "code": "9207072004",
+    "name": "Oyaa",
+    "is_active": true
+  },
+  {
+    "id": "9207072005",
+    "district_id": "920707",
+    "code": "9207072005",
+    "name": "Inyora",
+    "is_active": true
+  },
+  {
+    "id": "9207072006",
+    "district_id": "920707",
+    "code": "9207072006",
+    "name": "Undurara",
+    "is_active": true
+  },
+  {
+    "id": "9207082001",
+    "district_id": "920708",
+    "code": "9207082001",
+    "name": "Rasiei",
+    "is_active": true
+  },
+  {
+    "id": "9207082002",
+    "district_id": "920708",
+    "code": "9207082002",
+    "name": "Torey",
+    "is_active": true
+  },
+  {
+    "id": "9207082003",
+    "district_id": "920708",
+    "code": "9207082003",
+    "name": "Isey",
+    "is_active": true
+  },
+  {
+    "id": "9207082004",
+    "district_id": "920708",
+    "code": "9207082004",
+    "name": "Uriemi",
+    "is_active": true
+  },
+  {
+    "id": "9207082005",
+    "district_id": "920708",
+    "code": "9207082005",
+    "name": "Sasirei",
+    "is_active": true
+  },
+  {
+    "id": "9207082006",
+    "district_id": "920708",
+    "code": "9207082006",
+    "name": "Tandia",
+    "is_active": true
+  },
+  {
+    "id": "9207082007",
+    "district_id": "920708",
+    "code": "9207082007",
+    "name": "Webi",
+    "is_active": true
+  },
+  {
+    "id": "9207082008",
+    "district_id": "920708",
+    "code": "9207082008",
+    "name": "Nggatum",
+    "is_active": true
+  },
+  {
+    "id": "9207082009",
+    "district_id": "920708",
+    "code": "9207082009",
+    "name": "Senderawoy",
+    "is_active": true
+  },
+  {
+    "id": "9207092001",
+    "district_id": "920709",
+    "code": "9207092001",
+    "name": "Ambumi",
+    "is_active": true
+  },
+  {
+    "id": "9207092002",
+    "district_id": "920709",
+    "code": "9207092002",
+    "name": "Nanimori",
+    "is_active": true
+  },
+  {
+    "id": "9207092003",
+    "district_id": "920709",
+    "code": "9207092003",
+    "name": "Dusner",
+    "is_active": true
+  },
+  {
+    "id": "9207092004",
+    "district_id": "920709",
+    "code": "9207092004",
+    "name": "Yerenusi",
+    "is_active": true
+  },
+  {
+    "id": "9207092005",
+    "district_id": "920709",
+    "code": "9207092005",
+    "name": "Sobiar",
+    "is_active": true
+  },
+  {
+    "id": "9207092006",
+    "district_id": "920709",
+    "code": "9207092006",
+    "name": "Simei",
+    "is_active": true
+  },
+  {
+    "id": "9207102001",
+    "district_id": "920710",
+    "code": "9207102001",
+    "name": "Yende",
+    "is_active": true
+  },
+  {
+    "id": "9207102002",
+    "district_id": "920710",
+    "code": "9207102002",
+    "name": "Syabes",
+    "is_active": true
+  },
+  {
+    "id": "9207102003",
+    "district_id": "920710",
+    "code": "9207102003",
+    "name": "Menarbu",
+    "is_active": true
+  },
+  {
+    "id": "9207102004",
+    "district_id": "920710",
+    "code": "9207102004",
+    "name": "Niab",
+    "is_active": true
+  },
+  {
+    "id": "9207102005",
+    "district_id": "920710",
+    "code": "9207102005",
+    "name": "Inday",
+    "is_active": true
+  },
+  {
+    "id": "9207102006",
+    "district_id": "920710",
+    "code": "9207102006",
+    "name": "Sariay",
+    "is_active": true
+  },
+  {
+    "id": "9207102007",
+    "district_id": "920710",
+    "code": "9207102007",
+    "name": "Mena",
+    "is_active": true
+  },
+  {
+    "id": "9207112001",
+    "district_id": "920711",
+    "code": "9207112001",
+    "name": "Waprak",
+    "is_active": true
+  },
+  {
+    "id": "9207112002",
+    "district_id": "920711",
+    "code": "9207112002",
+    "name": "Yomber",
+    "is_active": true
+  },
+  {
+    "id": "9207112003",
+    "district_id": "920711",
+    "code": "9207112003",
+    "name": "Syeiwar",
+    "is_active": true
+  },
+  {
+    "id": "9207122001",
+    "district_id": "920712",
+    "code": "9207122001",
+    "name": "Werabur",
+    "is_active": true
+  },
+  {
+    "id": "9207122002",
+    "district_id": "920712",
+    "code": "9207122002",
+    "name": "Mamisi",
+    "is_active": true
+  },
+  {
+    "id": "9207122003",
+    "district_id": "920712",
+    "code": "9207122003",
+    "name": "Werianggi",
+    "is_active": true
+  },
+  {
+    "id": "9207122004",
+    "district_id": "920712",
+    "code": "9207122004",
+    "name": "Kurei",
+    "is_active": true
+  },
+  {
+    "id": "9207122005",
+    "district_id": "920712",
+    "code": "9207122005",
+    "name": "Tamoge",
+    "is_active": true
+  },
+  {
+    "id": "9207132001",
+    "district_id": "920713",
+    "code": "9207132001",
+    "name": "Kaprus",
+    "is_active": true
+  },
+  {
+    "id": "9207132002",
+    "district_id": "920713",
+    "code": "9207132002",
+    "name": "Yarmatum",
+    "is_active": true
+  },
+  {
+    "id": "9207132003",
+    "district_id": "920713",
+    "code": "9207132003",
+    "name": "Reyob",
+    "is_active": true
+  },
+  {
+    "id": "9207132004",
+    "district_id": "920713",
+    "code": "9207132004",
+    "name": "Siresi",
+    "is_active": true
+  },
+  {
+    "id": "9207132005",
+    "district_id": "920713",
+    "code": "9207132005",
+    "name": "Nuspairo",
+    "is_active": true
+  },
+  {
+    "id": "9208011001",
+    "district_id": "920801",
+    "code": "9208011001",
+    "name": "Kaimana Kota",
+    "is_active": true
+  },
+  {
+    "id": "9208011014",
+    "district_id": "920801",
+    "code": "9208011014",
+    "name": "Krooy",
+    "is_active": true
+  },
+  {
+    "id": "9208012002",
+    "district_id": "920801",
+    "code": "9208012002",
+    "name": "Marsi",
+    "is_active": true
+  },
+  {
+    "id": "9208012003",
+    "district_id": "920801",
+    "code": "9208012003",
+    "name": "Namatota",
+    "is_active": true
+  },
+  {
+    "id": "9208012004",
+    "district_id": "920801",
+    "code": "9208012004",
+    "name": "Lobo",
+    "is_active": true
+  },
+  {
+    "id": "9208012005",
+    "district_id": "920801",
+    "code": "9208012005",
+    "name": "Trikora",
+    "is_active": true
+  },
+  {
+    "id": "9208012006",
+    "district_id": "920801",
+    "code": "9208012006",
+    "name": "Tanggaromi",
+    "is_active": true
+  },
+  {
+    "id": "9208012007",
+    "district_id": "920801",
+    "code": "9208012007",
+    "name": "Sisir",
+    "is_active": true
+  },
+  {
+    "id": "9208012008",
+    "district_id": "920801",
+    "code": "9208012008",
+    "name": "Foroma Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9208012009",
+    "district_id": "920801",
+    "code": "9208012009",
+    "name": "Murano",
+    "is_active": true
+  },
+  {
+    "id": "9208012010",
+    "district_id": "920801",
+    "code": "9208012010",
+    "name": "Mai Mai",
+    "is_active": true
+  },
+  {
+    "id": "9208012011",
+    "district_id": "920801",
+    "code": "9208012011",
+    "name": "Lumira",
+    "is_active": true
+  },
+  {
+    "id": "9208012012",
+    "district_id": "920801",
+    "code": "9208012012",
+    "name": "Kamaka",
+    "is_active": true
+  },
+  {
+    "id": "9208012013",
+    "district_id": "920801",
+    "code": "9208012013",
+    "name": "Coa",
+    "is_active": true
+  },
+  {
+    "id": "9208012015",
+    "district_id": "920801",
+    "code": "9208012015",
+    "name": "Saria",
+    "is_active": true
+  },
+  {
+    "id": "9208012016",
+    "district_id": "920801",
+    "code": "9208012016",
+    "name": "Jarati",
+    "is_active": true
+  },
+  {
+    "id": "9208012017",
+    "district_id": "920801",
+    "code": "9208012017",
+    "name": "Sara",
+    "is_active": true
+  },
+  {
+    "id": "9208012018",
+    "district_id": "920801",
+    "code": "9208012018",
+    "name": "Werua",
+    "is_active": true
+  },
+  {
+    "id": "9208012019",
+    "district_id": "920801",
+    "code": "9208012019",
+    "name": "Oray",
+    "is_active": true
+  },
+  {
+    "id": "9208022001",
+    "district_id": "920802",
+    "code": "9208022001",
+    "name": "Kambala",
+    "is_active": true
+  },
+  {
+    "id": "9208022002",
+    "district_id": "920802",
+    "code": "9208022002",
+    "name": "Yarona",
+    "is_active": true
+  },
+  {
+    "id": "9208022003",
+    "district_id": "920802",
+    "code": "9208022003",
+    "name": "Edor",
+    "is_active": true
+  },
+  {
+    "id": "9208022004",
+    "district_id": "920802",
+    "code": "9208022004",
+    "name": "Tairi",
+    "is_active": true
+  },
+  {
+    "id": "9208022005",
+    "district_id": "920802",
+    "code": "9208022005",
+    "name": "Gaka",
+    "is_active": true
+  },
+  {
+    "id": "9208022006",
+    "district_id": "920802",
+    "code": "9208022006",
+    "name": "Guriasa",
+    "is_active": true
+  },
+  {
+    "id": "9208022007",
+    "district_id": "920802",
+    "code": "9208022007",
+    "name": "Adi Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9208022008",
+    "district_id": "920802",
+    "code": "9208022008",
+    "name": "Nusaulan",
+    "is_active": true
+  },
+  {
+    "id": "9208022009",
+    "district_id": "920802",
+    "code": "9208022009",
+    "name": "Esania",
+    "is_active": true
+  },
+  {
+    "id": "9208022010",
+    "district_id": "920802",
+    "code": "9208022010",
+    "name": "Hia",
+    "is_active": true
+  },
+  {
+    "id": "9208032001",
+    "district_id": "920803",
+    "code": "9208032001",
+    "name": "Furnusu",
+    "is_active": true
+  },
+  {
+    "id": "9208032002",
+    "district_id": "920803",
+    "code": "9208032002",
+    "name": "Feternu",
+    "is_active": true
+  },
+  {
+    "id": "9208032003",
+    "district_id": "920803",
+    "code": "9208032003",
+    "name": "Sawi",
+    "is_active": true
+  },
+  {
+    "id": "9208032004",
+    "district_id": "920803",
+    "code": "9208032004",
+    "name": "Tugarni",
+    "is_active": true
+  },
+  {
+    "id": "9208032010",
+    "district_id": "920803",
+    "code": "9208032010",
+    "name": "Sawatawera",
+    "is_active": true
+  },
+  {
+    "id": "9208032012",
+    "district_id": "920803",
+    "code": "9208032012",
+    "name": "Bofuwer",
+    "is_active": true
+  },
+  {
+    "id": "9208032013",
+    "district_id": "920803",
+    "code": "9208032013",
+    "name": "Warwarsi",
+    "is_active": true
+  },
+  {
+    "id": "9208032014",
+    "district_id": "920803",
+    "code": "9208032014",
+    "name": "Wanggita",
+    "is_active": true
+  },
+  {
+    "id": "9208032016",
+    "district_id": "920803",
+    "code": "9208032016",
+    "name": "Fudima",
+    "is_active": true
+  },
+  {
+    "id": "9208032017",
+    "district_id": "920803",
+    "code": "9208032017",
+    "name": "Weswasa",
+    "is_active": true
+  },
+  {
+    "id": "9208032018",
+    "district_id": "920803",
+    "code": "9208032018",
+    "name": "Borogerba",
+    "is_active": true
+  },
+  {
+    "id": "9208032019",
+    "district_id": "920803",
+    "code": "9208032019",
+    "name": "Afu Afu",
+    "is_active": true
+  },
+  {
+    "id": "9208032020",
+    "district_id": "920803",
+    "code": "9208032020",
+    "name": "Bayeda",
+    "is_active": true
+  },
+  {
+    "id": "9208032021",
+    "district_id": "920803",
+    "code": "9208032021",
+    "name": "Moyana",
+    "is_active": true
+  },
+  {
+    "id": "9208032022",
+    "district_id": "920803",
+    "code": "9208032022",
+    "name": "Kokoroba",
+    "is_active": true
+  },
+  {
+    "id": "9208032023",
+    "district_id": "920803",
+    "code": "9208032023",
+    "name": "Wainaga",
+    "is_active": true
+  },
+  {
+    "id": "9208032024",
+    "district_id": "920803",
+    "code": "9208032024",
+    "name": "Maskur",
+    "is_active": true
+  },
+  {
+    "id": "9208032025",
+    "district_id": "920803",
+    "code": "9208032025",
+    "name": "Kensi",
+    "is_active": true
+  },
+  {
+    "id": "9208032027",
+    "district_id": "920803",
+    "code": "9208032027",
+    "name": "Erigara",
+    "is_active": true
+  },
+  {
+    "id": "9208032028",
+    "district_id": "920803",
+    "code": "9208032028",
+    "name": "Pigo",
+    "is_active": true
+  },
+  {
+    "id": "9208032029",
+    "district_id": "920803",
+    "code": "9208032029",
+    "name": "Tugumawa",
+    "is_active": true
+  },
+  {
+    "id": "9208032030",
+    "district_id": "920803",
+    "code": "9208032030",
+    "name": "Tiwara",
+    "is_active": true
+  },
+  {
+    "id": "9208032031",
+    "district_id": "920803",
+    "code": "9208032031",
+    "name": "Gusi",
+    "is_active": true
+  },
+  {
+    "id": "9208032032",
+    "district_id": "920803",
+    "code": "9208032032",
+    "name": "Warua",
+    "is_active": true
+  },
+  {
+    "id": "9208042001",
+    "district_id": "920804",
+    "code": "9208042001",
+    "name": "Rurumo",
+    "is_active": true
+  },
+  {
+    "id": "9208042002",
+    "district_id": "920804",
+    "code": "9208042002",
+    "name": "Boiya",
+    "is_active": true
+  },
+  {
+    "id": "9208042003",
+    "district_id": "920804",
+    "code": "9208042003",
+    "name": "Nariki",
+    "is_active": true
+  },
+  {
+    "id": "9208042004",
+    "district_id": "920804",
+    "code": "9208042004",
+    "name": "Bamana",
+    "is_active": true
+  },
+  {
+    "id": "9208042005",
+    "district_id": "920804",
+    "code": "9208042005",
+    "name": "Siawatan",
+    "is_active": true
+  },
+  {
+    "id": "9208052001",
+    "district_id": "920805",
+    "code": "9208052001",
+    "name": "Rauna",
+    "is_active": true
+  },
+  {
+    "id": "9208052002",
+    "district_id": "920805",
+    "code": "9208052002",
+    "name": "Werafuta",
+    "is_active": true
+  },
+  {
+    "id": "9208052003",
+    "district_id": "920805",
+    "code": "9208052003",
+    "name": "Ubia Sermuku",
+    "is_active": true
+  },
+  {
+    "id": "9208052004",
+    "district_id": "920805",
+    "code": "9208052004",
+    "name": "Bahumia",
+    "is_active": true
+  },
+  {
+    "id": "9208052005",
+    "district_id": "920805",
+    "code": "9208052005",
+    "name": "Waho",
+    "is_active": true
+  },
+  {
+    "id": "9208052006",
+    "district_id": "920805",
+    "code": "9208052006",
+    "name": "Wamesa",
+    "is_active": true
+  },
+  {
+    "id": "9208052007",
+    "district_id": "920805",
+    "code": "9208052007",
+    "name": "Kooy",
+    "is_active": true
+  },
+  {
+    "id": "9208062001",
+    "district_id": "920806",
+    "code": "9208062001",
+    "name": "Jawera",
+    "is_active": true
+  },
+  {
+    "id": "9208062002",
+    "district_id": "920806",
+    "code": "9208062002",
+    "name": "Ruara",
+    "is_active": true
+  },
+  {
+    "id": "9208062003",
+    "district_id": "920806",
+    "code": "9208062003",
+    "name": "Wermenu",
+    "is_active": true
+  },
+  {
+    "id": "9208062004",
+    "district_id": "920806",
+    "code": "9208062004",
+    "name": "Egerwara",
+    "is_active": true
+  },
+  {
+    "id": "9208062005",
+    "district_id": "920806",
+    "code": "9208062005",
+    "name": "Kufuriyai",
+    "is_active": true
+  },
+  {
+    "id": "9208062006",
+    "district_id": "920806",
+    "code": "9208062006",
+    "name": "Manggera",
+    "is_active": true
+  },
+  {
+    "id": "9208062007",
+    "district_id": "920806",
+    "code": "9208062007",
+    "name": "Tanusan",
+    "is_active": true
+  },
+  {
+    "id": "9208062008",
+    "district_id": "920806",
+    "code": "9208062008",
+    "name": "Urisa",
+    "is_active": true
+  },
+  {
+    "id": "9208062009",
+    "district_id": "920806",
+    "code": "9208062009",
+    "name": "Waromi",
+    "is_active": true
+  },
+  {
+    "id": "9208062010",
+    "district_id": "920806",
+    "code": "9208062010",
+    "name": "Ukiara",
+    "is_active": true
+  },
+  {
+    "id": "9208062012",
+    "district_id": "920806",
+    "code": "9208062012",
+    "name": "Nagura",
+    "is_active": true
+  },
+  {
+    "id": "9208062013",
+    "district_id": "920806",
+    "code": "9208062013",
+    "name": "Inari",
+    "is_active": true
+  },
+  {
+    "id": "9208062014",
+    "district_id": "920806",
+    "code": "9208062014",
+    "name": "Wanoma",
+    "is_active": true
+  },
+  {
+    "id": "9208062015",
+    "district_id": "920806",
+    "code": "9208062015",
+    "name": "Sumun",
+    "is_active": true
+  },
+  {
+    "id": "9208062016",
+    "district_id": "920806",
+    "code": "9208062016",
+    "name": "Seraran",
+    "is_active": true
+  },
+  {
+    "id": "9208072001",
+    "district_id": "920807",
+    "code": "9208072001",
+    "name": "Ure",
+    "is_active": true
+  },
+  {
+    "id": "9208072002",
+    "district_id": "920807",
+    "code": "9208072002",
+    "name": "Wosokuno",
+    "is_active": true
+  },
+  {
+    "id": "9208072003",
+    "district_id": "920807",
+    "code": "9208072003",
+    "name": "Urubika",
+    "is_active": true
+  },
+  {
+    "id": "9208072004",
+    "district_id": "920807",
+    "code": "9208072004",
+    "name": "Wagoha",
+    "is_active": true
+  },
+  {
+    "id": "9208072005",
+    "district_id": "920807",
+    "code": "9208072005",
+    "name": "Hairapara",
+    "is_active": true
+  },
+  {
+    "id": "9208072006",
+    "district_id": "920807",
+    "code": "9208072006",
+    "name": "Omba Pamuku",
+    "is_active": true
+  },
+  {
+    "id": "9211012001",
+    "district_id": "921101",
+    "code": "9211012001",
+    "name": "Ransiki",
+    "is_active": true
+  },
+  {
+    "id": "9211012002",
+    "district_id": "921101",
+    "code": "9211012002",
+    "name": "Nuhuwei",
+    "is_active": true
+  },
+  {
+    "id": "9211012003",
+    "district_id": "921101",
+    "code": "9211012003",
+    "name": "Yamboi",
+    "is_active": true
+  },
+  {
+    "id": "9211012004",
+    "district_id": "921101",
+    "code": "9211012004",
+    "name": "Tobou",
+    "is_active": true
+  },
+  {
+    "id": "9211012005",
+    "district_id": "921101",
+    "code": "9211012005",
+    "name": "Sabri",
+    "is_active": true
+  },
+  {
+    "id": "9211012006",
+    "district_id": "921101",
+    "code": "9211012006",
+    "name": "Bamaha",
+    "is_active": true
+  },
+  {
+    "id": "9211012007",
+    "district_id": "921101",
+    "code": "9211012007",
+    "name": "Abreso",
+    "is_active": true
+  },
+  {
+    "id": "9211012008",
+    "district_id": "921101",
+    "code": "9211012008",
+    "name": "Hamawi",
+    "is_active": true
+  },
+  {
+    "id": "9211012009",
+    "district_id": "921101",
+    "code": "9211012009",
+    "name": "Kobrey",
+    "is_active": true
+  },
+  {
+    "id": "9211012010",
+    "district_id": "921101",
+    "code": "9211012010",
+    "name": "Wamcei",
+    "is_active": true
+  },
+  {
+    "id": "9211012011",
+    "district_id": "921101",
+    "code": "9211012011",
+    "name": "Hamor",
+    "is_active": true
+  },
+  {
+    "id": "9211012012",
+    "district_id": "921101",
+    "code": "9211012012",
+    "name": "Susmorof",
+    "is_active": true
+  },
+  {
+    "id": "9211012013",
+    "district_id": "921101",
+    "code": "9211012013",
+    "name": "Mambrema",
+    "is_active": true
+  },
+  {
+    "id": "9211022001",
+    "district_id": "921102",
+    "code": "9211022001",
+    "name": "Oransbari",
+    "is_active": true
+  },
+  {
+    "id": "9211022002",
+    "district_id": "921102",
+    "code": "9211022002",
+    "name": "Sidomulyo",
+    "is_active": true
+  },
+  {
+    "id": "9211022003",
+    "district_id": "921102",
+    "code": "9211022003",
+    "name": "Waroser",
+    "is_active": true
+  },
+  {
+    "id": "9211022004",
+    "district_id": "921102",
+    "code": "9211022004",
+    "name": "Margo Rukun",
+    "is_active": true
+  },
+  {
+    "id": "9211022005",
+    "district_id": "921102",
+    "code": "9211022005",
+    "name": "Muari",
+    "is_active": true
+  },
+  {
+    "id": "9211022006",
+    "district_id": "921102",
+    "code": "9211022006",
+    "name": "Watariri",
+    "is_active": true
+  },
+  {
+    "id": "9211022007",
+    "district_id": "921102",
+    "code": "9211022007",
+    "name": "Masabui",
+    "is_active": true
+  },
+  {
+    "id": "9211022008",
+    "district_id": "921102",
+    "code": "9211022008",
+    "name": "Warbiadi",
+    "is_active": true
+  },
+  {
+    "id": "9211022009",
+    "district_id": "921102",
+    "code": "9211022009",
+    "name": "Margomulyo",
+    "is_active": true
+  },
+  {
+    "id": "9211022010",
+    "district_id": "921102",
+    "code": "9211022010",
+    "name": "Warkwandi",
+    "is_active": true
+  },
+  {
+    "id": "9211022011",
+    "district_id": "921102",
+    "code": "9211022011",
+    "name": "Sindang Jaya",
+    "is_active": true
+  },
+  {
+    "id": "9211022012",
+    "district_id": "921102",
+    "code": "9211022012",
+    "name": "Wandoki",
+    "is_active": true
+  },
+  {
+    "id": "9211022013",
+    "district_id": "921102",
+    "code": "9211022013",
+    "name": "Akeju",
+    "is_active": true
+  },
+  {
+    "id": "9211022014",
+    "district_id": "921102",
+    "code": "9211022014",
+    "name": "Masabui II",
+    "is_active": true
+  },
+  {
+    "id": "9211032001",
+    "district_id": "921103",
+    "code": "9211032001",
+    "name": "Wama",
+    "is_active": true
+  },
+  {
+    "id": "9211032002",
+    "district_id": "921103",
+    "code": "9211032002",
+    "name": "Disi",
+    "is_active": true
+  },
+  {
+    "id": "9211032003",
+    "district_id": "921103",
+    "code": "9211032003",
+    "name": "Hiyou",
+    "is_active": true
+  },
+  {
+    "id": "9211032004",
+    "district_id": "921103",
+    "code": "9211032004",
+    "name": "Sesum",
+    "is_active": true
+  },
+  {
+    "id": "9211032005",
+    "district_id": "921103",
+    "code": "9211032005",
+    "name": "Benyas",
+    "is_active": true
+  },
+  {
+    "id": "9211032006",
+    "district_id": "921103",
+    "code": "9211032006",
+    "name": "Aryawenmoho",
+    "is_active": true
+  },
+  {
+    "id": "9211032007",
+    "district_id": "921103",
+    "code": "9211032007",
+    "name": "Neney",
+    "is_active": true
+  },
+  {
+    "id": "9211042001",
+    "district_id": "921104",
+    "code": "9211042001",
+    "name": "Isim",
+    "is_active": true
+  },
+  {
+    "id": "9211042002",
+    "district_id": "921104",
+    "code": "9211042002",
+    "name": "Duhugesa",
+    "is_active": true
+  },
+  {
+    "id": "9211042003",
+    "district_id": "921104",
+    "code": "9211042003",
+    "name": "Tubes",
+    "is_active": true
+  },
+  {
+    "id": "9211042004",
+    "district_id": "921104",
+    "code": "9211042004",
+    "name": "Umohousi",
+    "is_active": true
+  },
+  {
+    "id": "9211042005",
+    "district_id": "921104",
+    "code": "9211042005",
+    "name": "Tohosta",
+    "is_active": true
+  },
+  {
+    "id": "9211042006",
+    "district_id": "921104",
+    "code": "9211042006",
+    "name": "Hugomot",
+    "is_active": true
+  },
+  {
+    "id": "9211042007",
+    "district_id": "921104",
+    "code": "9211042007",
+    "name": "Dihisu",
+    "is_active": true
+  },
+  {
+    "id": "9211042008",
+    "district_id": "921104",
+    "code": "9211042008",
+    "name": "Inyuara",
+    "is_active": true
+  },
+  {
+    "id": "9211042009",
+    "district_id": "921104",
+    "code": "9211042009",
+    "name": "Desra",
+    "is_active": true
+  },
+  {
+    "id": "9211042010",
+    "district_id": "921104",
+    "code": "9211042010",
+    "name": "Mindermes",
+    "is_active": true
+  },
+  {
+    "id": "9211042011",
+    "district_id": "921104",
+    "code": "9211042011",
+    "name": "Sibjo",
+    "is_active": true
+  },
+  {
+    "id": "9211042012",
+    "district_id": "921104",
+    "code": "9211042012",
+    "name": "Dibera",
+    "is_active": true
+  },
+  {
+    "id": "9211052001",
+    "district_id": "921105",
+    "code": "9211052001",
+    "name": "Dembek",
+    "is_active": true
+  },
+  {
+    "id": "9211052002",
+    "district_id": "921105",
+    "code": "9211052002",
+    "name": "Nij",
+    "is_active": true
+  },
+  {
+    "id": "9211052003",
+    "district_id": "921105",
+    "code": "9211052003",
+    "name": "Siwi",
+    "is_active": true
+  },
+  {
+    "id": "9211052004",
+    "district_id": "921105",
+    "code": "9211052004",
+    "name": "Gaya Baru",
+    "is_active": true
+  },
+  {
+    "id": "9211052005",
+    "district_id": "921105",
+    "code": "9211052005",
+    "name": "Waren",
+    "is_active": true
+  },
+  {
+    "id": "9211052006",
+    "district_id": "921105",
+    "code": "9211052006",
+    "name": "Demini",
+    "is_active": true
+  },
+  {
+    "id": "9211052007",
+    "district_id": "921105",
+    "code": "9211052007",
+    "name": "Yekwandi",
+    "is_active": true
+  },
+  {
+    "id": "9211062001",
+    "district_id": "921106",
+    "code": "9211062001",
+    "name": "Yarmatum",
+    "is_active": true
+  },
+  {
+    "id": "9211062002",
+    "district_id": "921106",
+    "code": "9211062002",
+    "name": "Reyob",
+    "is_active": true
+  },
+  {
+    "id": "9211062003",
+    "district_id": "921106",
+    "code": "9211062003",
+    "name": "Kaprus",
+    "is_active": true
+  },
+  {
+    "id": "9211062004",
+    "district_id": "921106",
+    "code": "9211062004",
+    "name": "Seimeba",
+    "is_active": true
+  },
+  {
+    "id": "9212012001",
+    "district_id": "921201",
+    "code": "9212012001",
+    "name": "Iraiweri",
+    "is_active": true
+  },
+  {
+    "id": "9212012002",
+    "district_id": "921201",
+    "code": "9212012002",
+    "name": "Igembai",
+    "is_active": true
+  },
+  {
+    "id": "9212012003",
+    "district_id": "921201",
+    "code": "9212012003",
+    "name": "Imbai",
+    "is_active": true
+  },
+  {
+    "id": "9212012004",
+    "district_id": "921201",
+    "code": "9212012004",
+    "name": "Suteibey",
+    "is_active": true
+  },
+  {
+    "id": "9212012005",
+    "district_id": "921201",
+    "code": "9212012005",
+    "name": "Susi",
+    "is_active": true
+  },
+  {
+    "id": "9212012006",
+    "district_id": "921201",
+    "code": "9212012006",
+    "name": "Ullong",
+    "is_active": true
+  },
+  {
+    "id": "9212012007",
+    "district_id": "921201",
+    "code": "9212012007",
+    "name": "Mentubey",
+    "is_active": true
+  },
+  {
+    "id": "9212012008",
+    "district_id": "921201",
+    "code": "9212012008",
+    "name": "Ayaubey",
+    "is_active": true
+  },
+  {
+    "id": "9212012009",
+    "district_id": "921201",
+    "code": "9212012009",
+    "name": "Testega Pamaha",
+    "is_active": true
+  },
+  {
+    "id": "9212012010",
+    "district_id": "921201",
+    "code": "9212012010",
+    "name": "Pamaha",
+    "is_active": true
+  },
+  {
+    "id": "9212012011",
+    "district_id": "921201",
+    "code": "9212012011",
+    "name": "Uper",
+    "is_active": true
+  },
+  {
+    "id": "9212012012",
+    "district_id": "921201",
+    "code": "9212012012",
+    "name": "Hungku",
+    "is_active": true
+  },
+  {
+    "id": "9212012013",
+    "district_id": "921201",
+    "code": "9212012013",
+    "name": "Srubey",
+    "is_active": true
+  },
+  {
+    "id": "9212022001",
+    "district_id": "921202",
+    "code": "9212022001",
+    "name": "Sibiogud",
+    "is_active": true
+  },
+  {
+    "id": "9212022002",
+    "district_id": "921202",
+    "code": "9212022002",
+    "name": "Krobut",
+    "is_active": true
+  },
+  {
+    "id": "9212022003",
+    "district_id": "921202",
+    "code": "9212022003",
+    "name": "Tubyam",
+    "is_active": true
+  },
+  {
+    "id": "9212022004",
+    "district_id": "921202",
+    "code": "9212022004",
+    "name": "Sakumi",
+    "is_active": true
+  },
+  {
+    "id": "9212022005",
+    "district_id": "921202",
+    "code": "9212022005",
+    "name": "Tombrok",
+    "is_active": true
+  },
+  {
+    "id": "9212022006",
+    "district_id": "921202",
+    "code": "9212022006",
+    "name": "Sisrang",
+    "is_active": true
+  },
+  {
+    "id": "9212022007",
+    "district_id": "921202",
+    "code": "9212022007",
+    "name": "Ngisrow",
+    "is_active": true
+  },
+  {
+    "id": "9212022008",
+    "district_id": "921202",
+    "code": "9212022008",
+    "name": "Itkau",
+    "is_active": true
+  },
+  {
+    "id": "9212032001",
+    "district_id": "921203",
+    "code": "9212032001",
+    "name": "Inyebuow",
+    "is_active": true
+  },
+  {
+    "id": "9212032002",
+    "district_id": "921203",
+    "code": "9212032002",
+    "name": "Imbeisba",
+    "is_active": true
+  },
+  {
+    "id": "9212032003",
+    "district_id": "921203",
+    "code": "9212032003",
+    "name": "Usti",
+    "is_active": true
+  },
+  {
+    "id": "9212032004",
+    "district_id": "921203",
+    "code": "9212032004",
+    "name": "Memti",
+    "is_active": true
+  },
+  {
+    "id": "9212032005",
+    "district_id": "921203",
+    "code": "9212032005",
+    "name": "Koney",
+    "is_active": true
+  },
+  {
+    "id": "9212032006",
+    "district_id": "921203",
+    "code": "9212032006",
+    "name": "Membey",
+    "is_active": true
+  },
+  {
+    "id": "9212042001",
+    "district_id": "921204",
+    "code": "9212042001",
+    "name": "Sururey",
+    "is_active": true
+  },
+  {
+    "id": "9212042002",
+    "district_id": "921204",
+    "code": "9212042002",
+    "name": "Tuhubea",
+    "is_active": true
+  },
+  {
+    "id": "9212042003",
+    "district_id": "921204",
+    "code": "9212042003",
+    "name": "Sungedes",
+    "is_active": true
+  },
+  {
+    "id": "9212042004",
+    "district_id": "921204",
+    "code": "9212042004",
+    "name": "Inyaub",
+    "is_active": true
+  },
+  {
+    "id": "9212042005",
+    "district_id": "921204",
+    "code": "9212042005",
+    "name": "Saugemeba",
+    "is_active": true
+  },
+  {
+    "id": "9212042006",
+    "district_id": "921204",
+    "code": "9212042006",
+    "name": "Kobrey",
+    "is_active": true
+  },
+  {
+    "id": "9212042007",
+    "district_id": "921204",
+    "code": "9212042007",
+    "name": "Kopo",
+    "is_active": true
+  },
+  {
+    "id": "9212042008",
+    "district_id": "921204",
+    "code": "9212042008",
+    "name": "Dugahani",
+    "is_active": true
+  },
+  {
+    "id": "9212042009",
+    "district_id": "921204",
+    "code": "9212042009",
+    "name": "Tomstera",
+    "is_active": true
+  },
+  {
+    "id": "9212042010",
+    "district_id": "921204",
+    "code": "9212042010",
+    "name": "Kostera",
+    "is_active": true
+  },
+  {
+    "id": "9212042011",
+    "district_id": "921204",
+    "code": "9212042011",
+    "name": "Anuk",
+    "is_active": true
+  },
+  {
+    "id": "9212042012",
+    "district_id": "921204",
+    "code": "9212042012",
+    "name": "Menesrij",
+    "is_active": true
+  },
+  {
+    "id": "9212052001",
+    "district_id": "921205",
+    "code": "9212052001",
+    "name": "Iranmeba",
+    "is_active": true
+  },
+  {
+    "id": "9212052002",
+    "district_id": "921205",
+    "code": "9212052002",
+    "name": "Cirnohu",
+    "is_active": true
+  },
+  {
+    "id": "9212052003",
+    "district_id": "921205",
+    "code": "9212052003",
+    "name": "Dibetik",
+    "is_active": true
+  },
+  {
+    "id": "9212052004",
+    "district_id": "921205",
+    "code": "9212052004",
+    "name": "Danmou",
+    "is_active": true
+  },
+  {
+    "id": "9212052005",
+    "district_id": "921205",
+    "code": "9212052005",
+    "name": "Miseda",
+    "is_active": true
+  },
+  {
+    "id": "9212052006",
+    "district_id": "921205",
+    "code": "9212052006",
+    "name": "Sirgemeh",
+    "is_active": true
+  },
+  {
+    "id": "9212052007",
+    "district_id": "921205",
+    "code": "9212052007",
+    "name": "Sneremer",
+    "is_active": true
+  },
+  {
+    "id": "9212052008",
+    "district_id": "921205",
+    "code": "9212052008",
+    "name": "Kusmenau",
+    "is_active": true
+  },
+  {
+    "id": "9212052009",
+    "district_id": "921205",
+    "code": "9212052009",
+    "name": "Cigera",
+    "is_active": true
+  },
+  {
+    "id": "9212052010",
+    "district_id": "921205",
+    "code": "9212052010",
+    "name": "Tomstir",
+    "is_active": true
+  },
+  {
+    "id": "9212052011",
+    "district_id": "921205",
+    "code": "9212052011",
+    "name": "Gedeira",
+    "is_active": true
+  },
+  {
+    "id": "9212052012",
+    "district_id": "921205",
+    "code": "9212052012",
+    "name": "Demdamei",
+    "is_active": true
+  },
+  {
+    "id": "9212052013",
+    "district_id": "921205",
+    "code": "9212052013",
+    "name": "Dugrimog",
+    "is_active": true
+  },
+  {
+    "id": "9212052014",
+    "district_id": "921205",
+    "code": "9212052014",
+    "name": "Disra",
+    "is_active": true
+  },
+  {
+    "id": "9212062001",
+    "district_id": "921206",
+    "code": "9212062001",
+    "name": "Genyu",
+    "is_active": true
+  },
+  {
+    "id": "9212062002",
+    "district_id": "921206",
+    "code": "9212062002",
+    "name": "Ansum",
+    "is_active": true
+  },
+  {
+    "id": "9212062003",
+    "district_id": "921206",
+    "code": "9212062003",
+    "name": "Deurohu",
+    "is_active": true
+  },
+  {
+    "id": "9212062004",
+    "district_id": "921206",
+    "code": "9212062004",
+    "name": "Horeta",
+    "is_active": true
+  },
+  {
+    "id": "9212062005",
+    "district_id": "921206",
+    "code": "9212062005",
+    "name": "Ubeisa",
+    "is_active": true
+  },
+  {
+    "id": "9212062006",
+    "district_id": "921206",
+    "code": "9212062006",
+    "name": "Taige",
+    "is_active": true
+  },
+  {
+    "id": "9212062007",
+    "district_id": "921206",
+    "code": "9212062007",
+    "name": "Tridaga",
+    "is_active": true
+  },
+  {
+    "id": "9212062008",
+    "district_id": "921206",
+    "code": "9212062008",
+    "name": "Disura",
+    "is_active": true
+  },
+  {
+    "id": "9212062009",
+    "district_id": "921206",
+    "code": "9212062009",
+    "name": "Awigau",
+    "is_active": true
+  },
+  {
+    "id": "9212062010",
+    "district_id": "921206",
+    "code": "9212062010",
+    "name": "Siskedowo",
+    "is_active": true
+  },
+  {
+    "id": "9212062011",
+    "district_id": "921206",
+    "code": "9212062011",
+    "name": "Irbos",
+    "is_active": true
+  },
+  {
+    "id": "9212072001",
+    "district_id": "921207",
+    "code": "9212072001",
+    "name": "Catubouw",
+    "is_active": true
+  },
+  {
+    "id": "9212072002",
+    "district_id": "921207",
+    "code": "9212072002",
+    "name": "Bigwaimud",
+    "is_active": true
+  },
+  {
+    "id": "9212072003",
+    "district_id": "921207",
+    "code": "9212072003",
+    "name": "Mihou",
+    "is_active": true
+  },
+  {
+    "id": "9212072004",
+    "district_id": "921207",
+    "code": "9212072004",
+    "name": "Kaungwam",
+    "is_active": true
+  },
+  {
+    "id": "9212072005",
+    "district_id": "921207",
+    "code": "9212072005",
+    "name": "Aiga",
+    "is_active": true
+  },
+  {
+    "id": "9212072006",
+    "district_id": "921207",
+    "code": "9212072006",
+    "name": "Imandrigo",
+    "is_active": true
+  },
+  {
+    "id": "9212072007",
+    "district_id": "921207",
+    "code": "9212072007",
+    "name": "Unti",
+    "is_active": true
+  },
+  {
+    "id": "9212072008",
+    "district_id": "921207",
+    "code": "9212072008",
+    "name": "Ndabouw",
+    "is_active": true
+  },
+  {
+    "id": "9212072009",
+    "district_id": "921207",
+    "code": "9212072009",
+    "name": "Sugemeh",
+    "is_active": true
+  },
+  {
+    "id": "9212072010",
+    "district_id": "921207",
+    "code": "9212072010",
+    "name": "Manggesuk",
+    "is_active": true
+  },
+  {
+    "id": "9212072011",
+    "district_id": "921207",
+    "code": "9212072011",
+    "name": "Ijigreg",
+    "is_active": true
+  },
+  {
+    "id": "9212072012",
+    "district_id": "921207",
+    "code": "9212072012",
+    "name": "Jim",
+    "is_active": true
+  },
+  {
+    "id": "9212072013",
+    "district_id": "921207",
+    "code": "9212072013",
+    "name": "Slomiou",
+    "is_active": true
+  },
+  {
+    "id": "9212072014",
+    "district_id": "921207",
+    "code": "9212072014",
+    "name": "Binggrayud",
+    "is_active": true
+  },
+  {
+    "id": "9212072015",
+    "district_id": "921207",
+    "code": "9212072015",
+    "name": "Minmo",
+    "is_active": true
+  },
+  {
+    "id": "9212072016",
+    "district_id": "921207",
+    "code": "9212072016",
+    "name": "Mihij",
+    "is_active": true
+  },
+  {
+    "id": "9212072017",
+    "district_id": "921207",
+    "code": "9212072017",
+    "name": "Soudin",
+    "is_active": true
+  },
+  {
+    "id": "9212072018",
+    "district_id": "921207",
+    "code": "9212072018",
+    "name": "Timtouw",
+    "is_active": true
+  },
+  {
+    "id": "9212072019",
+    "district_id": "921207",
+    "code": "9212072019",
+    "name": "Idemai",
+    "is_active": true
+  },
+  {
+    "id": "9212072020",
+    "district_id": "921207",
+    "code": "9212072020",
+    "name": "Mieycomti",
+    "is_active": true
+  },
+  {
+    "id": "9212072021",
+    "district_id": "921207",
+    "code": "9212072021",
+    "name": "Coijut",
+    "is_active": true
+  },
+  {
+    "id": "9212082001",
+    "district_id": "921208",
+    "code": "9212082001",
+    "name": "Testega",
+    "is_active": true
+  },
+  {
+    "id": "9212082002",
+    "district_id": "921208",
+    "code": "9212082002",
+    "name": "Meidogda",
+    "is_active": true
+  },
+  {
+    "id": "9212082003",
+    "district_id": "921208",
+    "code": "9212082003",
+    "name": "Meifekeni",
+    "is_active": true
+  },
+  {
+    "id": "9212082004",
+    "district_id": "921208",
+    "code": "9212082004",
+    "name": "Demuora",
+    "is_active": true
+  },
+  {
+    "id": "9212082005",
+    "district_id": "921208",
+    "code": "9212082005",
+    "name": "Jigja",
+    "is_active": true
+  },
+  {
+    "id": "9212082006",
+    "district_id": "921208",
+    "code": "9212082006",
+    "name": "Meigehenawu",
+    "is_active": true
+  },
+  {
+    "id": "9212082007",
+    "district_id": "921208",
+    "code": "9212082007",
+    "name": "Morumfeyi",
+    "is_active": true
+  },
+  {
+    "id": "9212082008",
+    "district_id": "921208",
+    "code": "9212082008",
+    "name": "Iba",
+    "is_active": true
+  },
+  {
+    "id": "9212082009",
+    "district_id": "921208",
+    "code": "9212082009",
+    "name": "Meimersa",
+    "is_active": true
+  },
+  {
+    "id": "9212082010",
+    "district_id": "921208",
+    "code": "9212082010",
+    "name": "Meifowoska",
+    "is_active": true
+  },
+  {
+    "id": "9212082011",
+    "district_id": "921208",
+    "code": "9212082011",
+    "name": "Meijugjijigja",
+    "is_active": true
+  },
+  {
+    "id": "9212082012",
+    "district_id": "921208",
+    "code": "9212082012",
+    "name": "Meifokeda",
+    "is_active": true
+  },
+  {
+    "id": "9212082013",
+    "district_id": "921208",
+    "code": "9212082013",
+    "name": "Dumbrey",
+    "is_active": true
+  },
+  {
+    "id": "9212082014",
+    "district_id": "921208",
+    "code": "9212082014",
+    "name": "Meksi",
+    "is_active": true
+  },
+  {
+    "id": "9212082015",
+    "district_id": "921208",
+    "code": "9212082015",
+    "name": "Asai Dua",
+    "is_active": true
+  },
+  {
+    "id": "9212092001",
+    "district_id": "921209",
+    "code": "9212092001",
+    "name": "Minyambouw",
+    "is_active": true
+  },
+  {
+    "id": "9212092002",
+    "district_id": "921209",
+    "code": "9212092002",
+    "name": "Demaisi",
+    "is_active": true
+  },
+  {
+    "id": "9212092003",
+    "district_id": "921209",
+    "code": "9212092003",
+    "name": "Awaibehel",
+    "is_active": true
+  },
+  {
+    "id": "9212092004",
+    "district_id": "921209",
+    "code": "9212092004",
+    "name": "Indabri",
+    "is_active": true
+  },
+  {
+    "id": "9212092005",
+    "district_id": "921209",
+    "code": "9212092005",
+    "name": "Coisi",
+    "is_active": true
+  },
+  {
+    "id": "9212092006",
+    "district_id": "921209",
+    "code": "9212092006",
+    "name": "Imbenti",
+    "is_active": true
+  },
+  {
+    "id": "9212092007",
+    "district_id": "921209",
+    "code": "9212092007",
+    "name": "Sigim",
+    "is_active": true
+  },
+  {
+    "id": "9212092008",
+    "district_id": "921209",
+    "code": "9212092008",
+    "name": "Imbonggun",
+    "is_active": true
+  },
+  {
+    "id": "9212092009",
+    "district_id": "921209",
+    "code": "9212092009",
+    "name": "Aduer",
+    "is_active": true
+  },
+  {
+    "id": "9212092010",
+    "district_id": "921209",
+    "code": "9212092010",
+    "name": "Ugjeheg",
+    "is_active": true
+  },
+  {
+    "id": "9212092011",
+    "district_id": "921209",
+    "code": "9212092011",
+    "name": "Micadiwor",
+    "is_active": true
+  },
+  {
+    "id": "9212092012",
+    "district_id": "921209",
+    "code": "9212092012",
+    "name": "Ungga",
+    "is_active": true
+  },
+  {
+    "id": "9212092013",
+    "district_id": "921209",
+    "code": "9212092013",
+    "name": "Mitiede",
+    "is_active": true
+  },
+  {
+    "id": "9212092014",
+    "district_id": "921209",
+    "code": "9212092014",
+    "name": "Simerbei",
+    "is_active": true
+  },
+  {
+    "id": "9212092015",
+    "district_id": "921209",
+    "code": "9212092015",
+    "name": "Driye",
+    "is_active": true
+  },
+  {
+    "id": "9212092016",
+    "district_id": "921209",
+    "code": "9212092016",
+    "name": "Wamminda",
+    "is_active": true
+  },
+  {
+    "id": "9212092017",
+    "district_id": "921209",
+    "code": "9212092017",
+    "name": "Umpug",
+    "is_active": true
+  },
+  {
+    "id": "9212092018",
+    "district_id": "921209",
+    "code": "9212092018",
+    "name": "Handuk",
+    "is_active": true
+  },
+  {
+    "id": "9212092019",
+    "district_id": "921209",
+    "code": "9212092019",
+    "name": "Ninsimoi",
+    "is_active": true
+  },
+  {
+    "id": "9212092020",
+    "district_id": "921209",
+    "code": "9212092020",
+    "name": "Anggra",
+    "is_active": true
+  },
+  {
+    "id": "9212092021",
+    "district_id": "921209",
+    "code": "9212092021",
+    "name": "Inggramhim",
+    "is_active": true
+  },
+  {
+    "id": "9212092022",
+    "district_id": "921209",
+    "code": "9212092022",
+    "name": "Mbingma",
+    "is_active": true
+  },
+  {
+    "id": "9212092023",
+    "district_id": "921209",
+    "code": "9212092023",
+    "name": "Injuar",
+    "is_active": true
+  },
+  {
+    "id": "9212092024",
+    "district_id": "921209",
+    "code": "9212092024",
+    "name": "Apul",
+    "is_active": true
+  },
+  {
+    "id": "9212092025",
+    "district_id": "921209",
+    "code": "9212092025",
+    "name": "Memangker",
+    "is_active": true
+  },
+  {
+    "id": "9212092026",
+    "district_id": "921209",
+    "code": "9212092026",
+    "name": "Mainda",
+    "is_active": true
+  },
+  {
+    "id": "9212092027",
+    "district_id": "921209",
+    "code": "9212092027",
+    "name": "Imbrekti",
+    "is_active": true
+  },
+  {
+    "id": "9212092028",
+    "district_id": "921209",
+    "code": "9212092028",
+    "name": "Ipingosi",
+    "is_active": true
+  },
+  {
+    "id": "9212092029",
+    "district_id": "921209",
+    "code": "9212092029",
+    "name": "Pinyausi",
+    "is_active": true
+  },
+  {
+    "id": "9212092030",
+    "district_id": "921209",
+    "code": "9212092030",
+    "name": "Sinaltousi",
+    "is_active": true
+  },
+  {
+    "id": "9212092031",
+    "district_id": "921209",
+    "code": "9212092031",
+    "name": "Misangoisi",
+    "is_active": true
+  },
+  {
+    "id": "9212092032",
+    "district_id": "921209",
+    "code": "9212092032",
+    "name": "Smanggei",
+    "is_active": true
+  },
+  {
+    "id": "9212092033",
+    "district_id": "921209",
+    "code": "9212092033",
+    "name": "Nimbiau",
+    "is_active": true
+  },
+  {
+    "id": "9212092034",
+    "district_id": "921209",
+    "code": "9212092034",
+    "name": "Bingwoyut",
+    "is_active": true
+  },
+  {
+    "id": "9212092035",
+    "district_id": "921209",
+    "code": "9212092035",
+    "name": "Ayau",
+    "is_active": true
+  },
+  {
+    "id": "9212092036",
+    "district_id": "921209",
+    "code": "9212092036",
+    "name": "Andang",
+    "is_active": true
+  },
+  {
+    "id": "9212092039",
+    "district_id": "921209",
+    "code": "9212092039",
+    "name": "Miconti",
+    "is_active": true
+  },
+  {
+    "id": "9212102001",
+    "district_id": "921210",
+    "code": "9212102001",
+    "name": "Sopnyai",
+    "is_active": true
+  },
+  {
+    "id": "9212102002",
+    "district_id": "921210",
+    "code": "9212102002",
+    "name": "Ikimabou",
+    "is_active": true
+  },
+  {
+    "id": "9212102003",
+    "district_id": "921210",
+    "code": "9212102003",
+    "name": "Manggot",
+    "is_active": true
+  },
+  {
+    "id": "9212102004",
+    "district_id": "921210",
+    "code": "9212102004",
+    "name": "Kisap",
+    "is_active": true
+  },
+  {
+    "id": "9212102005",
+    "district_id": "921210",
+    "code": "9212102005",
+    "name": "Nungkimor",
+    "is_active": true
+  },
+  {
+    "id": "9212102006",
+    "district_id": "921210",
+    "code": "9212102006",
+    "name": "Cangoisi",
+    "is_active": true
+  },
+  {
+    "id": "9212102007",
+    "district_id": "921210",
+    "code": "9212102007",
+    "name": "Minyeimemud",
+    "is_active": true
+  },
+  {
+    "id": "9212102008",
+    "district_id": "921210",
+    "code": "9212102008",
+    "name": "Penibut",
+    "is_active": true
+  },
+  {
+    "id": "9212102009",
+    "district_id": "921210",
+    "code": "9212102009",
+    "name": "Demunti",
+    "is_active": true
+  },
+  {
+    "id": "9212102010",
+    "district_id": "921210",
+    "code": "9212102010",
+    "name": "Gueipimbai",
+    "is_active": true
+  },
+  {
+    "id": "9212102011",
+    "district_id": "921210",
+    "code": "9212102011",
+    "name": "Tigaucomti",
+    "is_active": true
+  },
+  {
+    "id": "9212102012",
+    "district_id": "921210",
+    "code": "9212102012",
+    "name": "Urwong",
+    "is_active": true
+  },
+  {
+    "id": "9212102013",
+    "district_id": "921210",
+    "code": "9212102013",
+    "name": "Aryon",
+    "is_active": true
+  },
+  {
+    "id": "9212102014",
+    "district_id": "921210",
+    "code": "9212102014",
+    "name": "Punggung",
+    "is_active": true
+  },
+  {
+    "id": "9212102015",
+    "district_id": "921210",
+    "code": "9212102015",
+    "name": "Humeisi",
+    "is_active": true
+  },
+  {
+    "id": "9212102016",
+    "district_id": "921210",
+    "code": "9212102016",
+    "name": "Haktiebou",
+    "is_active": true
+  },
+  {
+    "id": "9212102017",
+    "district_id": "921210",
+    "code": "9212102017",
+    "name": "Kwok Satu",
+    "is_active": true
+  },
+  {
+    "id": "9212102018",
+    "district_id": "921210",
+    "code": "9212102018",
+    "name": "Kwok Dua",
+    "is_active": true
+  },
+  {
+    "id": "9212102019",
+    "district_id": "921210",
+    "code": "9212102019",
+    "name": "Kwaiyehep",
+    "is_active": true
+  },
+  {
+    "id": "9212102020",
+    "district_id": "921210",
+    "code": "9212102020",
+    "name": "Mbegau",
+    "is_active": true
+  },
+  {
+    "id": "9212102021",
+    "district_id": "921210",
+    "code": "9212102021",
+    "name": "Ngimoubri",
+    "is_active": true
+  },
+  {
+    "id": "9212102022",
+    "district_id": "921210",
+    "code": "9212102022",
+    "name": "Liehak",
+    "is_active": true
+  },
+  {
+    "id": "9212102023",
+    "district_id": "921210",
+    "code": "9212102023",
+    "name": "Umcep",
+    "is_active": true
+  },
+  {
+    "id": "9212102024",
+    "district_id": "921210",
+    "code": "9212102024",
+    "name": "Tumbeibehei",
+    "is_active": true
+  },
+  {
+    "id": "9212102025",
+    "district_id": "921210",
+    "code": "9212102025",
+    "name": "Tingwoikiou",
+    "is_active": true
+  },
+  {
+    "id": "9212102026",
+    "district_id": "921210",
+    "code": "9212102026",
+    "name": "Guwei Uti",
+    "is_active": true
+  },
+  {
+    "id": "9212102027",
+    "district_id": "921210",
+    "code": "9212102027",
+    "name": "Ntap",
+    "is_active": true
+  },
+  {
+    "id": "9212102028",
+    "district_id": "921210",
+    "code": "9212102028",
+    "name": "Monut",
+    "is_active": true
+  },
+  {
+    "id": "9212102029",
+    "district_id": "921210",
+    "code": "9212102029",
+    "name": "Mbrande",
+    "is_active": true
+  }
+]

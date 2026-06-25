@@ -1,0 +1,5105 @@
+[
+  {
+    "id": "7501011001",
+    "district_id": "750101",
+    "code": "7501011001",
+    "name": "Kayubulan",
+    "is_active": true
+  },
+  {
+    "id": "7501011002",
+    "district_id": "750101",
+    "code": "7501011002",
+    "name": "Kayumerah",
+    "is_active": true
+  },
+  {
+    "id": "7501011003",
+    "district_id": "750101",
+    "code": "7501011003",
+    "name": "Hunggaluwa",
+    "is_active": true
+  },
+  {
+    "id": "7501011004",
+    "district_id": "750101",
+    "code": "7501011004",
+    "name": "Bolihuangga",
+    "is_active": true
+  },
+  {
+    "id": "7501011005",
+    "district_id": "750101",
+    "code": "7501011005",
+    "name": "Hepuhulawa",
+    "is_active": true
+  },
+  {
+    "id": "7501011006",
+    "district_id": "750101",
+    "code": "7501011006",
+    "name": "Hutuo",
+    "is_active": true
+  },
+  {
+    "id": "7501011007",
+    "district_id": "750101",
+    "code": "7501011007",
+    "name": "Dutulanaa",
+    "is_active": true
+  },
+  {
+    "id": "7501011008",
+    "district_id": "750101",
+    "code": "7501011008",
+    "name": "Tenilo",
+    "is_active": true
+  },
+  {
+    "id": "7501011009",
+    "district_id": "750101",
+    "code": "7501011009",
+    "name": "Biyonga",
+    "is_active": true
+  },
+  {
+    "id": "7501011010",
+    "district_id": "750101",
+    "code": "7501011010",
+    "name": "Bongohulawa",
+    "is_active": true
+  },
+  {
+    "id": "7501011011",
+    "district_id": "750101",
+    "code": "7501011011",
+    "name": "Bulota",
+    "is_active": true
+  },
+  {
+    "id": "7501011012",
+    "district_id": "750101",
+    "code": "7501011012",
+    "name": "Malahu",
+    "is_active": true
+  },
+  {
+    "id": "7501011013",
+    "district_id": "750101",
+    "code": "7501011013",
+    "name": "Tilihuwa",
+    "is_active": true
+  },
+  {
+    "id": "7501011014",
+    "district_id": "750101",
+    "code": "7501011014",
+    "name": "Polohungo",
+    "is_active": true
+  },
+  {
+    "id": "7501022011",
+    "district_id": "750102",
+    "code": "7501022011",
+    "name": "Bulila",
+    "is_active": true
+  },
+  {
+    "id": "7501022014",
+    "district_id": "750102",
+    "code": "7501022014",
+    "name": "Mongolato",
+    "is_active": true
+  },
+  {
+    "id": "7501022015",
+    "district_id": "750102",
+    "code": "7501022015",
+    "name": "Luhu",
+    "is_active": true
+  },
+  {
+    "id": "7501022016",
+    "district_id": "750102",
+    "code": "7501022016",
+    "name": "Hulawa",
+    "is_active": true
+  },
+  {
+    "id": "7501022017",
+    "district_id": "750102",
+    "code": "7501022017",
+    "name": "Pilohayanga",
+    "is_active": true
+  },
+  {
+    "id": "7501022018",
+    "district_id": "750102",
+    "code": "7501022018",
+    "name": "Dulamayo Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7501022019",
+    "district_id": "750102",
+    "code": "7501022019",
+    "name": "Dulamayo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501022020",
+    "district_id": "750102",
+    "code": "7501022020",
+    "name": "Dulohupa",
+    "is_active": true
+  },
+  {
+    "id": "7501022021",
+    "district_id": "750102",
+    "code": "7501022021",
+    "name": "Pilohayanga Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501032001",
+    "district_id": "750103",
+    "code": "7501032001",
+    "name": "Iluta",
+    "is_active": true
+  },
+  {
+    "id": "7501032002",
+    "district_id": "750103",
+    "code": "7501032002",
+    "name": "Bua",
+    "is_active": true
+  },
+  {
+    "id": "7501032003",
+    "district_id": "750103",
+    "code": "7501032003",
+    "name": "Huntu",
+    "is_active": true
+  },
+  {
+    "id": "7501032004",
+    "district_id": "750103",
+    "code": "7501032004",
+    "name": "Payunga",
+    "is_active": true
+  },
+  {
+    "id": "7501032012",
+    "district_id": "750103",
+    "code": "7501032012",
+    "name": "Barakati",
+    "is_active": true
+  },
+  {
+    "id": "7501032013",
+    "district_id": "750103",
+    "code": "7501032013",
+    "name": "Ilohungayo",
+    "is_active": true
+  },
+  {
+    "id": "7501032014",
+    "district_id": "750103",
+    "code": "7501032014",
+    "name": "Dunggala",
+    "is_active": true
+  },
+  {
+    "id": "7501032015",
+    "district_id": "750103",
+    "code": "7501032015",
+    "name": "Pilobuhuta",
+    "is_active": true
+  },
+  {
+    "id": "7501042001",
+    "district_id": "750104",
+    "code": "7501042001",
+    "name": "Isimu Utara",
+    "is_active": true
+  },
+  {
+    "id": "7501042002",
+    "district_id": "750104",
+    "code": "7501042002",
+    "name": "Isimu Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7501042003",
+    "district_id": "750104",
+    "code": "7501042003",
+    "name": "Datahu",
+    "is_active": true
+  },
+  {
+    "id": "7501042004",
+    "district_id": "750104",
+    "code": "7501042004",
+    "name": "Tolotio",
+    "is_active": true
+  },
+  {
+    "id": "7501042005",
+    "district_id": "750104",
+    "code": "7501042005",
+    "name": "Labanu",
+    "is_active": true
+  },
+  {
+    "id": "7501042006",
+    "district_id": "750104",
+    "code": "7501042006",
+    "name": "Reksonegoro",
+    "is_active": true
+  },
+  {
+    "id": "7501042007",
+    "district_id": "750104",
+    "code": "7501042007",
+    "name": "Buhu",
+    "is_active": true
+  },
+  {
+    "id": "7501042008",
+    "district_id": "750104",
+    "code": "7501042008",
+    "name": "Dunggala",
+    "is_active": true
+  },
+  {
+    "id": "7501042009",
+    "district_id": "750104",
+    "code": "7501042009",
+    "name": "Molowahu",
+    "is_active": true
+  },
+  {
+    "id": "7501042010",
+    "district_id": "750104",
+    "code": "7501042010",
+    "name": "Iloponu",
+    "is_active": true
+  },
+  {
+    "id": "7501042011",
+    "district_id": "750104",
+    "code": "7501042011",
+    "name": "Ilomata",
+    "is_active": true
+  },
+  {
+    "id": "7501042012",
+    "district_id": "750104",
+    "code": "7501042012",
+    "name": "Motilango",
+    "is_active": true
+  },
+  {
+    "id": "7501042013",
+    "district_id": "750104",
+    "code": "7501042013",
+    "name": "Isimu Raya",
+    "is_active": true
+  },
+  {
+    "id": "7501042014",
+    "district_id": "750104",
+    "code": "7501042014",
+    "name": "Balahu",
+    "is_active": true
+  },
+  {
+    "id": "7501042015",
+    "district_id": "750104",
+    "code": "7501042015",
+    "name": "Botumoputi",
+    "is_active": true
+  },
+  {
+    "id": "7501042016",
+    "district_id": "750104",
+    "code": "7501042016",
+    "name": "Ulobua",
+    "is_active": true
+  },
+  {
+    "id": "7501052004",
+    "district_id": "750105",
+    "code": "7501052004",
+    "name": "Tontayuo",
+    "is_active": true
+  },
+  {
+    "id": "7501052005",
+    "district_id": "750105",
+    "code": "7501052005",
+    "name": "Biluhu Timur",
+    "is_active": true
+  },
+  {
+    "id": "7501052006",
+    "district_id": "750105",
+    "code": "7501052006",
+    "name": "Kayubulan",
+    "is_active": true
+  },
+  {
+    "id": "7501052007",
+    "district_id": "750105",
+    "code": "7501052007",
+    "name": "Bongo",
+    "is_active": true
+  },
+  {
+    "id": "7501052008",
+    "district_id": "750105",
+    "code": "7501052008",
+    "name": "Lopo",
+    "is_active": true
+  },
+  {
+    "id": "7501052009",
+    "district_id": "750105",
+    "code": "7501052009",
+    "name": "Lamu",
+    "is_active": true
+  },
+  {
+    "id": "7501052012",
+    "district_id": "750105",
+    "code": "7501052012",
+    "name": "Olimoo'o",
+    "is_active": true
+  },
+  {
+    "id": "7501052014",
+    "district_id": "750105",
+    "code": "7501052014",
+    "name": "Buhudaa",
+    "is_active": true
+  },
+  {
+    "id": "7501052015",
+    "district_id": "750105",
+    "code": "7501052015",
+    "name": "Langgula",
+    "is_active": true
+  },
+  {
+    "id": "7501092001",
+    "district_id": "750109",
+    "code": "7501092001",
+    "name": "Sidomulyo",
+    "is_active": true
+  },
+  {
+    "id": "7501092004",
+    "district_id": "750109",
+    "code": "7501092004",
+    "name": "Parungi",
+    "is_active": true
+  },
+  {
+    "id": "7501092006",
+    "district_id": "750109",
+    "code": "7501092006",
+    "name": "Diloniyohu",
+    "is_active": true
+  },
+  {
+    "id": "7501092007",
+    "district_id": "750109",
+    "code": "7501092007",
+    "name": "Sidodadi",
+    "is_active": true
+  },
+  {
+    "id": "7501092010",
+    "district_id": "750109",
+    "code": "7501092010",
+    "name": "Potanga",
+    "is_active": true
+  },
+  {
+    "id": "7501092011",
+    "district_id": "750109",
+    "code": "7501092011",
+    "name": "Motoduto",
+    "is_active": true
+  },
+  {
+    "id": "7501092012",
+    "district_id": "750109",
+    "code": "7501092012",
+    "name": "Iloheluma",
+    "is_active": true
+  },
+  {
+    "id": "7501092014",
+    "district_id": "750109",
+    "code": "7501092014",
+    "name": "Monggolito",
+    "is_active": true
+  },
+  {
+    "id": "7501092015",
+    "district_id": "750109",
+    "code": "7501092015",
+    "name": "Bandung Rejo",
+    "is_active": true
+  },
+  {
+    "id": "7501092018",
+    "district_id": "750109",
+    "code": "7501092018",
+    "name": "Dulohupa",
+    "is_active": true
+  },
+  {
+    "id": "7501092019",
+    "district_id": "750109",
+    "code": "7501092019",
+    "name": "Sidomulya Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7501092020",
+    "district_id": "750109",
+    "code": "7501092020",
+    "name": "Bongongoayu",
+    "is_active": true
+  },
+  {
+    "id": "7501092021",
+    "district_id": "750109",
+    "code": "7501092021",
+    "name": "Tolite",
+    "is_active": true
+  },
+  {
+    "id": "7501102001",
+    "district_id": "750110",
+    "code": "7501102001",
+    "name": "Dulamayo Utara",
+    "is_active": true
+  },
+  {
+    "id": "7501102002",
+    "district_id": "750110",
+    "code": "7501102002",
+    "name": "Ulapato A",
+    "is_active": true
+  },
+  {
+    "id": "7501102003",
+    "district_id": "750110",
+    "code": "7501102003",
+    "name": "Ulapato B",
+    "is_active": true
+  },
+  {
+    "id": "7501102004",
+    "district_id": "750110",
+    "code": "7501102004",
+    "name": "Talumelito",
+    "is_active": true
+  },
+  {
+    "id": "7501102005",
+    "district_id": "750110",
+    "code": "7501102005",
+    "name": "Tuladenggi",
+    "is_active": true
+  },
+  {
+    "id": "7501102006",
+    "district_id": "750110",
+    "code": "7501102006",
+    "name": "Pantungo",
+    "is_active": true
+  },
+  {
+    "id": "7501102007",
+    "district_id": "750110",
+    "code": "7501102007",
+    "name": "Lupoyo",
+    "is_active": true
+  },
+  {
+    "id": "7501102008",
+    "district_id": "750110",
+    "code": "7501102008",
+    "name": "Pentadio Timur",
+    "is_active": true
+  },
+  {
+    "id": "7501102009",
+    "district_id": "750110",
+    "code": "7501102009",
+    "name": "Pentadio Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501102010",
+    "district_id": "750110",
+    "code": "7501102010",
+    "name": "Dumati",
+    "is_active": true
+  },
+  {
+    "id": "7501102011",
+    "district_id": "750110",
+    "code": "7501102011",
+    "name": "Modelidu",
+    "is_active": true
+  },
+  {
+    "id": "7501102012",
+    "district_id": "750110",
+    "code": "7501102012",
+    "name": "Tinelo",
+    "is_active": true
+  },
+  {
+    "id": "7501102013",
+    "district_id": "750110",
+    "code": "7501102013",
+    "name": "Timuato",
+    "is_active": true
+  },
+  {
+    "id": "7501102014",
+    "district_id": "750110",
+    "code": "7501102014",
+    "name": "Tapaluluo",
+    "is_active": true
+  },
+  {
+    "id": "7501102015",
+    "district_id": "750110",
+    "code": "7501102015",
+    "name": "Tonala",
+    "is_active": true
+  },
+  {
+    "id": "7501112001",
+    "district_id": "750111",
+    "code": "7501112001",
+    "name": "Dulamayo",
+    "is_active": true
+  },
+  {
+    "id": "7501112008",
+    "district_id": "750111",
+    "code": "7501112008",
+    "name": "Upomela",
+    "is_active": true
+  },
+  {
+    "id": "7501112009",
+    "district_id": "750111",
+    "code": "7501112009",
+    "name": "Tohupo",
+    "is_active": true
+  },
+  {
+    "id": "7501112010",
+    "district_id": "750111",
+    "code": "7501112010",
+    "name": "Molanihu",
+    "is_active": true
+  },
+  {
+    "id": "7501112011",
+    "district_id": "750111",
+    "code": "7501112011",
+    "name": "Molopatodu",
+    "is_active": true
+  },
+  {
+    "id": "7501112012",
+    "district_id": "750111",
+    "code": "7501112012",
+    "name": "Molas",
+    "is_active": true
+  },
+  {
+    "id": "7501112013",
+    "district_id": "750111",
+    "code": "7501112013",
+    "name": "Batulayar",
+    "is_active": true
+  },
+  {
+    "id": "7501112014",
+    "district_id": "750111",
+    "code": "7501112014",
+    "name": "Batuloreng",
+    "is_active": true
+  },
+  {
+    "id": "7501112015",
+    "district_id": "750111",
+    "code": "7501112015",
+    "name": "Bongohulawa",
+    "is_active": true
+  },
+  {
+    "id": "7501112016",
+    "district_id": "750111",
+    "code": "7501112016",
+    "name": "Otopade",
+    "is_active": true
+  },
+  {
+    "id": "7501112018",
+    "district_id": "750111",
+    "code": "7501112018",
+    "name": "Huntu Lo Hulawa",
+    "is_active": true
+  },
+  {
+    "id": "7501112022",
+    "district_id": "750111",
+    "code": "7501112022",
+    "name": "Owalanga",
+    "is_active": true
+  },
+  {
+    "id": "7501112023",
+    "district_id": "750111",
+    "code": "7501112023",
+    "name": "Liyodu",
+    "is_active": true
+  },
+  {
+    "id": "7501112024",
+    "district_id": "750111",
+    "code": "7501112024",
+    "name": "Liyoto",
+    "is_active": true
+  },
+  {
+    "id": "7501112025",
+    "district_id": "750111",
+    "code": "7501112025",
+    "name": "Kayumerah",
+    "is_active": true
+  },
+  {
+    "id": "7501132001",
+    "district_id": "750113",
+    "code": "7501132001",
+    "name": "Sukamakmur",
+    "is_active": true
+  },
+  {
+    "id": "7501132002",
+    "district_id": "750113",
+    "code": "7501132002",
+    "name": "Lakeya",
+    "is_active": true
+  },
+  {
+    "id": "7501132003",
+    "district_id": "750113",
+    "code": "7501132003",
+    "name": "Gandasari",
+    "is_active": true
+  },
+  {
+    "id": "7501132004",
+    "district_id": "750113",
+    "code": "7501132004",
+    "name": "Molohu",
+    "is_active": true
+  },
+  {
+    "id": "7501132007",
+    "district_id": "750113",
+    "code": "7501132007",
+    "name": "Polohungo",
+    "is_active": true
+  },
+  {
+    "id": "7501132008",
+    "district_id": "750113",
+    "code": "7501132008",
+    "name": "Bina Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7501132009",
+    "district_id": "750113",
+    "code": "7501132009",
+    "name": "Tamaila",
+    "is_active": true
+  },
+  {
+    "id": "7501132010",
+    "district_id": "750113",
+    "code": "7501132010",
+    "name": "Sidoarjo",
+    "is_active": true
+  },
+  {
+    "id": "7501132013",
+    "district_id": "750113",
+    "code": "7501132013",
+    "name": "Sukamakmur Utara",
+    "is_active": true
+  },
+  {
+    "id": "7501132014",
+    "district_id": "750113",
+    "code": "7501132014",
+    "name": "Margomulya",
+    "is_active": true
+  },
+  {
+    "id": "7501132015",
+    "district_id": "750113",
+    "code": "7501132015",
+    "name": "Makmur Abadi",
+    "is_active": true
+  },
+  {
+    "id": "7501132016",
+    "district_id": "750113",
+    "code": "7501132016",
+    "name": "Gandaria",
+    "is_active": true
+  },
+  {
+    "id": "7501132017",
+    "district_id": "750113",
+    "code": "7501132017",
+    "name": "Ombulo Tango",
+    "is_active": true
+  },
+  {
+    "id": "7501132018",
+    "district_id": "750113",
+    "code": "7501132018",
+    "name": "Tamaila Utara",
+    "is_active": true
+  },
+  {
+    "id": "7501132019",
+    "district_id": "750113",
+    "code": "7501132019",
+    "name": "Himalaya",
+    "is_active": true
+  },
+  {
+    "id": "7501142001",
+    "district_id": "750114",
+    "code": "7501142001",
+    "name": "Paris",
+    "is_active": true
+  },
+  {
+    "id": "7501142002",
+    "district_id": "750114",
+    "code": "7501142002",
+    "name": "Helumo",
+    "is_active": true
+  },
+  {
+    "id": "7501142003",
+    "district_id": "750114",
+    "code": "7501142003",
+    "name": "Pilomonu",
+    "is_active": true
+  },
+  {
+    "id": "7501142004",
+    "district_id": "750114",
+    "code": "7501142004",
+    "name": "Satria",
+    "is_active": true
+  },
+  {
+    "id": "7501142005",
+    "district_id": "750114",
+    "code": "7501142005",
+    "name": "Karyamukti",
+    "is_active": true
+  },
+  {
+    "id": "7501142006",
+    "district_id": "750114",
+    "code": "7501142006",
+    "name": "Talumopatu",
+    "is_active": true
+  },
+  {
+    "id": "7501142007",
+    "district_id": "750114",
+    "code": "7501142007",
+    "name": "Sidomukti",
+    "is_active": true
+  },
+  {
+    "id": "7501142008",
+    "district_id": "750114",
+    "code": "7501142008",
+    "name": "Payu",
+    "is_active": true
+  },
+  {
+    "id": "7501142009",
+    "district_id": "750114",
+    "code": "7501142009",
+    "name": "Sukamaju",
+    "is_active": true
+  },
+  {
+    "id": "7501142010",
+    "district_id": "750114",
+    "code": "7501142010",
+    "name": "Huyula",
+    "is_active": true
+  },
+  {
+    "id": "7501162001",
+    "district_id": "750116",
+    "code": "7501162001",
+    "name": "Pongongaila",
+    "is_active": true
+  },
+  {
+    "id": "7501162002",
+    "district_id": "750116",
+    "code": "7501162002",
+    "name": "Pulubala",
+    "is_active": true
+  },
+  {
+    "id": "7501162003",
+    "district_id": "750116",
+    "code": "7501162003",
+    "name": "Molamahu",
+    "is_active": true
+  },
+  {
+    "id": "7501162004",
+    "district_id": "750116",
+    "code": "7501162004",
+    "name": "Bakti",
+    "is_active": true
+  },
+  {
+    "id": "7501162005",
+    "district_id": "750116",
+    "code": "7501162005",
+    "name": "Tridharma",
+    "is_active": true
+  },
+  {
+    "id": "7501162006",
+    "district_id": "750116",
+    "code": "7501162006",
+    "name": "Molalahu",
+    "is_active": true
+  },
+  {
+    "id": "7501162007",
+    "district_id": "750116",
+    "code": "7501162007",
+    "name": "Mulyonegoro",
+    "is_active": true
+  },
+  {
+    "id": "7501162008",
+    "district_id": "750116",
+    "code": "7501162008",
+    "name": "Puncak",
+    "is_active": true
+  },
+  {
+    "id": "7501162009",
+    "district_id": "750116",
+    "code": "7501162009",
+    "name": "Toyidito",
+    "is_active": true
+  },
+  {
+    "id": "7501162010",
+    "district_id": "750116",
+    "code": "7501162010",
+    "name": "Ayumolingo",
+    "is_active": true
+  },
+  {
+    "id": "7501162011",
+    "district_id": "750116",
+    "code": "7501162011",
+    "name": "Bukit Aren",
+    "is_active": true
+  },
+  {
+    "id": "7501172001",
+    "district_id": "750117",
+    "code": "7501172001",
+    "name": "Pone",
+    "is_active": true
+  },
+  {
+    "id": "7501172002",
+    "district_id": "750117",
+    "code": "7501172002",
+    "name": "Huidu",
+    "is_active": true
+  },
+  {
+    "id": "7501172003",
+    "district_id": "750117",
+    "code": "7501172003",
+    "name": "Ombulo",
+    "is_active": true
+  },
+  {
+    "id": "7501172004",
+    "district_id": "750117",
+    "code": "7501172004",
+    "name": "Daenaa",
+    "is_active": true
+  },
+  {
+    "id": "7501172005",
+    "district_id": "750117",
+    "code": "7501172005",
+    "name": "Yosonegoro",
+    "is_active": true
+  },
+  {
+    "id": "7501172006",
+    "district_id": "750117",
+    "code": "7501172006",
+    "name": "Tunggulo",
+    "is_active": true
+  },
+  {
+    "id": "7501172007",
+    "district_id": "750117",
+    "code": "7501172007",
+    "name": "Hutabohu",
+    "is_active": true
+  },
+  {
+    "id": "7501172008",
+    "district_id": "750117",
+    "code": "7501172008",
+    "name": "Padengo",
+    "is_active": true
+  },
+  {
+    "id": "7501172009",
+    "district_id": "750117",
+    "code": "7501172009",
+    "name": "Haya-Haya",
+    "is_active": true
+  },
+  {
+    "id": "7501172010",
+    "district_id": "750117",
+    "code": "7501172010",
+    "name": "Huidu Utara",
+    "is_active": true
+  },
+  {
+    "id": "7501182001",
+    "district_id": "750118",
+    "code": "7501182001",
+    "name": "Tualango",
+    "is_active": true
+  },
+  {
+    "id": "7501182002",
+    "district_id": "750118",
+    "code": "7501182002",
+    "name": "Dulomo",
+    "is_active": true
+  },
+  {
+    "id": "7501182003",
+    "district_id": "750118",
+    "code": "7501182003",
+    "name": "Tilote",
+    "is_active": true
+  },
+  {
+    "id": "7501182004",
+    "district_id": "750118",
+    "code": "7501182004",
+    "name": "Tabumela",
+    "is_active": true
+  },
+  {
+    "id": "7501182005",
+    "district_id": "750118",
+    "code": "7501182005",
+    "name": "Ilotidea",
+    "is_active": true
+  },
+  {
+    "id": "7501182006",
+    "district_id": "750118",
+    "code": "7501182006",
+    "name": "Lauwonu",
+    "is_active": true
+  },
+  {
+    "id": "7501182007",
+    "district_id": "750118",
+    "code": "7501182007",
+    "name": "Tenggela",
+    "is_active": true
+  },
+  {
+    "id": "7501182008",
+    "district_id": "750118",
+    "code": "7501182008",
+    "name": "Tinelo",
+    "is_active": true
+  },
+  {
+    "id": "7501192001",
+    "district_id": "750119",
+    "code": "7501192001",
+    "name": "Tabongo Timur",
+    "is_active": true
+  },
+  {
+    "id": "7501192002",
+    "district_id": "750119",
+    "code": "7501192002",
+    "name": "Tabongo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501192003",
+    "district_id": "750119",
+    "code": "7501192003",
+    "name": "Limehe Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501192004",
+    "district_id": "750119",
+    "code": "7501192004",
+    "name": "Limehe Timur",
+    "is_active": true
+  },
+  {
+    "id": "7501192005",
+    "district_id": "750119",
+    "code": "7501192005",
+    "name": "Ilomangga",
+    "is_active": true
+  },
+  {
+    "id": "7501192006",
+    "district_id": "750119",
+    "code": "7501192006",
+    "name": "Motinelo",
+    "is_active": true
+  },
+  {
+    "id": "7501192007",
+    "district_id": "750119",
+    "code": "7501192007",
+    "name": "Moahudu",
+    "is_active": true
+  },
+  {
+    "id": "7501192008",
+    "district_id": "750119",
+    "code": "7501192008",
+    "name": "Teratai",
+    "is_active": true
+  },
+  {
+    "id": "7501192009",
+    "district_id": "750119",
+    "code": "7501192009",
+    "name": "Limehu",
+    "is_active": true
+  },
+  {
+    "id": "7501202001",
+    "district_id": "750120",
+    "code": "7501202001",
+    "name": "Biluhu Barat",
+    "is_active": true
+  },
+  {
+    "id": "7501202002",
+    "district_id": "750120",
+    "code": "7501202002",
+    "name": "Lobuto",
+    "is_active": true
+  },
+  {
+    "id": "7501202003",
+    "district_id": "750120",
+    "code": "7501202003",
+    "name": "Biluhu Tengah",
+    "is_active": true
+  },
+  {
+    "id": "7501202004",
+    "district_id": "750120",
+    "code": "7501202004",
+    "name": "Luluo",
+    "is_active": true
+  },
+  {
+    "id": "7501202005",
+    "district_id": "750120",
+    "code": "7501202005",
+    "name": "Huwongo",
+    "is_active": true
+  },
+  {
+    "id": "7501202006",
+    "district_id": "750120",
+    "code": "7501202006",
+    "name": "Lobuto Timur",
+    "is_active": true
+  },
+  {
+    "id": "7501202007",
+    "district_id": "750120",
+    "code": "7501202007",
+    "name": "Botubolu'o",
+    "is_active": true
+  },
+  {
+    "id": "7501202008",
+    "district_id": "750120",
+    "code": "7501202008",
+    "name": "Olimeyala",
+    "is_active": true
+  },
+  {
+    "id": "7501212001",
+    "district_id": "750121",
+    "code": "7501212001",
+    "name": "Bululi",
+    "is_active": true
+  },
+  {
+    "id": "7501212002",
+    "district_id": "750121",
+    "code": "7501212002",
+    "name": "Mohiyolo",
+    "is_active": true
+  },
+  {
+    "id": "7501212003",
+    "district_id": "750121",
+    "code": "7501212003",
+    "name": "Pangahu",
+    "is_active": true
+  },
+  {
+    "id": "7501212004",
+    "district_id": "750121",
+    "code": "7501212004",
+    "name": "Karya Indah",
+    "is_active": true
+  },
+  {
+    "id": "7501212005",
+    "district_id": "750121",
+    "code": "7501212005",
+    "name": "Prima",
+    "is_active": true
+  },
+  {
+    "id": "7501212006",
+    "district_id": "750121",
+    "code": "7501212006",
+    "name": "Tiohu",
+    "is_active": true
+  },
+  {
+    "id": "7501212007",
+    "district_id": "750121",
+    "code": "7501212007",
+    "name": "Olimohulo",
+    "is_active": true
+  },
+  {
+    "id": "7501212008",
+    "district_id": "750121",
+    "code": "7501212008",
+    "name": "Karya Baru",
+    "is_active": true
+  },
+  {
+    "id": "7501212009",
+    "district_id": "750121",
+    "code": "7501212009",
+    "name": "Bontula",
+    "is_active": true
+  },
+  {
+    "id": "7501212010",
+    "district_id": "750121",
+    "code": "7501212010",
+    "name": "Bihe",
+    "is_active": true
+  },
+  {
+    "id": "7501222001",
+    "district_id": "750122",
+    "code": "7501222001",
+    "name": "Hutadaa",
+    "is_active": true
+  },
+  {
+    "id": "7501222002",
+    "district_id": "750122",
+    "code": "7501222002",
+    "name": "Buhu",
+    "is_active": true
+  },
+  {
+    "id": "7501222003",
+    "district_id": "750122",
+    "code": "7501222003",
+    "name": "Luwoo",
+    "is_active": true
+  },
+  {
+    "id": "7501222004",
+    "district_id": "750122",
+    "code": "7501222004",
+    "name": "Bunggalo",
+    "is_active": true
+  },
+  {
+    "id": "7501222005",
+    "district_id": "750122",
+    "code": "7501222005",
+    "name": "Bulota",
+    "is_active": true
+  },
+  {
+    "id": "7501232001",
+    "district_id": "750123",
+    "code": "7501232001",
+    "name": "Totopo",
+    "is_active": true
+  },
+  {
+    "id": "7501232002",
+    "district_id": "750123",
+    "code": "7501232002",
+    "name": "Bilato",
+    "is_active": true
+  },
+  {
+    "id": "7501232003",
+    "district_id": "750123",
+    "code": "7501232003",
+    "name": "Ilomata",
+    "is_active": true
+  },
+  {
+    "id": "7501232004",
+    "district_id": "750123",
+    "code": "7501232004",
+    "name": "Taula'a",
+    "is_active": true
+  },
+  {
+    "id": "7501232005",
+    "district_id": "750123",
+    "code": "7501232005",
+    "name": "Juriya",
+    "is_active": true
+  },
+  {
+    "id": "7501232006",
+    "district_id": "750123",
+    "code": "7501232006",
+    "name": "Pelehu",
+    "is_active": true
+  },
+  {
+    "id": "7501232007",
+    "district_id": "750123",
+    "code": "7501232007",
+    "name": "Bumela",
+    "is_active": true
+  },
+  {
+    "id": "7501232008",
+    "district_id": "750123",
+    "code": "7501232008",
+    "name": "Lamahu",
+    "is_active": true
+  },
+  {
+    "id": "7501232009",
+    "district_id": "750123",
+    "code": "7501232009",
+    "name": "Musyawarah",
+    "is_active": true
+  },
+  {
+    "id": "7501232010",
+    "district_id": "750123",
+    "code": "7501232010",
+    "name": "Suka Damai",
+    "is_active": true
+  },
+  {
+    "id": "7501242001",
+    "district_id": "750124",
+    "code": "7501242001",
+    "name": "Pilolalenga",
+    "is_active": true
+  },
+  {
+    "id": "7501242002",
+    "district_id": "750124",
+    "code": "7501242002",
+    "name": "Kaliyoso",
+    "is_active": true
+  },
+  {
+    "id": "7501242003",
+    "district_id": "750124",
+    "code": "7501242003",
+    "name": "Dungaliyo",
+    "is_active": true
+  },
+  {
+    "id": "7501242004",
+    "district_id": "750124",
+    "code": "7501242004",
+    "name": "Ambara",
+    "is_active": true
+  },
+  {
+    "id": "7501242005",
+    "district_id": "750124",
+    "code": "7501242005",
+    "name": "Bongomeme",
+    "is_active": true
+  },
+  {
+    "id": "7501242006",
+    "district_id": "750124",
+    "code": "7501242006",
+    "name": "Duwanga",
+    "is_active": true
+  },
+  {
+    "id": "7501242007",
+    "district_id": "750124",
+    "code": "7501242007",
+    "name": "Ayuhula",
+    "is_active": true
+  },
+  {
+    "id": "7501242008",
+    "district_id": "750124",
+    "code": "7501242008",
+    "name": "Pangadaa",
+    "is_active": true
+  },
+  {
+    "id": "7501242009",
+    "district_id": "750124",
+    "code": "7501242009",
+    "name": "Botubulowe",
+    "is_active": true
+  },
+  {
+    "id": "7501242010",
+    "district_id": "750124",
+    "code": "7501242010",
+    "name": "Momala",
+    "is_active": true
+  },
+  {
+    "id": "7502012004",
+    "district_id": "750201",
+    "code": "7502012004",
+    "name": "Bongo Nol",
+    "is_active": true
+  },
+  {
+    "id": "7502012005",
+    "district_id": "750201",
+    "code": "7502012005",
+    "name": "Bongo IV",
+    "is_active": true
+  },
+  {
+    "id": "7502012006",
+    "district_id": "750201",
+    "code": "7502012006",
+    "name": "Molombulahe",
+    "is_active": true
+  },
+  {
+    "id": "7502012007",
+    "district_id": "750201",
+    "code": "7502012007",
+    "name": "Mutiara",
+    "is_active": true
+  },
+  {
+    "id": "7502012008",
+    "district_id": "750201",
+    "code": "7502012008",
+    "name": "Saripi",
+    "is_active": true
+  },
+  {
+    "id": "7502012009",
+    "district_id": "750201",
+    "code": "7502012009",
+    "name": "Wonggahu",
+    "is_active": true
+  },
+  {
+    "id": "7502012010",
+    "district_id": "750201",
+    "code": "7502012010",
+    "name": "Tangkobu",
+    "is_active": true
+  },
+  {
+    "id": "7502012011",
+    "district_id": "750201",
+    "code": "7502012011",
+    "name": "Bongo Tua",
+    "is_active": true
+  },
+  {
+    "id": "7502012012",
+    "district_id": "750201",
+    "code": "7502012012",
+    "name": "Kuala Lumpur",
+    "is_active": true
+  },
+  {
+    "id": "7502012013",
+    "district_id": "750201",
+    "code": "7502012013",
+    "name": "Mustika",
+    "is_active": true
+  },
+  {
+    "id": "7502012014",
+    "district_id": "750201",
+    "code": "7502012014",
+    "name": "Tenilo",
+    "is_active": true
+  },
+  {
+    "id": "7502012015",
+    "district_id": "750201",
+    "code": "7502012015",
+    "name": "Huwongo",
+    "is_active": true
+  },
+  {
+    "id": "7502012016",
+    "district_id": "750201",
+    "code": "7502012016",
+    "name": "Karya Murni",
+    "is_active": true
+  },
+  {
+    "id": "7502012019",
+    "district_id": "750201",
+    "code": "7502012019",
+    "name": "Girisa",
+    "is_active": true
+  },
+  {
+    "id": "7502012020",
+    "district_id": "750201",
+    "code": "7502012020",
+    "name": "Batu Kramat",
+    "is_active": true
+  },
+  {
+    "id": "7502012021",
+    "district_id": "750201",
+    "code": "7502012021",
+    "name": "Bualo",
+    "is_active": true
+  },
+  {
+    "id": "7502012022",
+    "district_id": "750201",
+    "code": "7502012022",
+    "name": "Sosial",
+    "is_active": true
+  },
+  {
+    "id": "7502012023",
+    "district_id": "750201",
+    "code": "7502012023",
+    "name": "Permata",
+    "is_active": true
+  },
+  {
+    "id": "7502012024",
+    "district_id": "750201",
+    "code": "7502012024",
+    "name": "Hulawa",
+    "is_active": true
+  },
+  {
+    "id": "7502012025",
+    "district_id": "750201",
+    "code": "7502012025",
+    "name": "Balate Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7502012026",
+    "district_id": "750201",
+    "code": "7502012026",
+    "name": "Rejonegoro",
+    "is_active": true
+  },
+  {
+    "id": "7502012027",
+    "district_id": "750201",
+    "code": "7502012027",
+    "name": "Diloato",
+    "is_active": true
+  },
+  {
+    "id": "7502022001",
+    "district_id": "750202",
+    "code": "7502022001",
+    "name": "Harapan",
+    "is_active": true
+  },
+  {
+    "id": "7502022002",
+    "district_id": "750202",
+    "code": "7502022002",
+    "name": "Bongo II",
+    "is_active": true
+  },
+  {
+    "id": "7502022003",
+    "district_id": "750202",
+    "code": "7502022003",
+    "name": "Bongo III",
+    "is_active": true
+  },
+  {
+    "id": "7502022004",
+    "district_id": "750202",
+    "code": "7502022004",
+    "name": "Mekarjaya",
+    "is_active": true
+  },
+  {
+    "id": "7502022005",
+    "district_id": "750202",
+    "code": "7502022005",
+    "name": "Sukamaju",
+    "is_active": true
+  },
+  {
+    "id": "7502022006",
+    "district_id": "750202",
+    "code": "7502022006",
+    "name": "Pangeya",
+    "is_active": true
+  },
+  {
+    "id": "7502022007",
+    "district_id": "750202",
+    "code": "7502022007",
+    "name": "Jatimulya",
+    "is_active": true
+  },
+  {
+    "id": "7502022008",
+    "district_id": "750202",
+    "code": "7502022008",
+    "name": "Suka Mulya",
+    "is_active": true
+  },
+  {
+    "id": "7502022009",
+    "district_id": "750202",
+    "code": "7502022009",
+    "name": "Sari Tani",
+    "is_active": true
+  },
+  {
+    "id": "7502022010",
+    "district_id": "750202",
+    "code": "7502022010",
+    "name": "Dimito",
+    "is_active": true
+  },
+  {
+    "id": "7502022011",
+    "district_id": "750202",
+    "code": "7502022011",
+    "name": "Tanjung Harapan",
+    "is_active": true
+  },
+  {
+    "id": "7502022012",
+    "district_id": "750202",
+    "code": "7502022012",
+    "name": "Raharja",
+    "is_active": true
+  },
+  {
+    "id": "7502022013",
+    "district_id": "750202",
+    "code": "7502022013",
+    "name": "Trirukun",
+    "is_active": true
+  },
+  {
+    "id": "7502022014",
+    "district_id": "750202",
+    "code": "7502022014",
+    "name": "Dulohupa",
+    "is_active": true
+  },
+  {
+    "id": "7502032001",
+    "district_id": "750203",
+    "code": "7502032001",
+    "name": "Dulupi",
+    "is_active": true
+  },
+  {
+    "id": "7502032002",
+    "district_id": "750203",
+    "code": "7502032002",
+    "name": "Tabongo",
+    "is_active": true
+  },
+  {
+    "id": "7502032003",
+    "district_id": "750203",
+    "code": "7502032003",
+    "name": "Kotaraja",
+    "is_active": true
+  },
+  {
+    "id": "7502032004",
+    "district_id": "750203",
+    "code": "7502032004",
+    "name": "Polohungo",
+    "is_active": true
+  },
+  {
+    "id": "7502032005",
+    "district_id": "750203",
+    "code": "7502032005",
+    "name": "Pangi",
+    "is_active": true
+  },
+  {
+    "id": "7502032006",
+    "district_id": "750203",
+    "code": "7502032006",
+    "name": "Tangga Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7502032007",
+    "district_id": "750203",
+    "code": "7502032007",
+    "name": "Tanah Putih",
+    "is_active": true
+  },
+  {
+    "id": "7502032008",
+    "district_id": "750203",
+    "code": "7502032008",
+    "name": "Tangga Barito",
+    "is_active": true
+  },
+  {
+    "id": "7502042001",
+    "district_id": "750204",
+    "code": "7502042001",
+    "name": "Limbato",
+    "is_active": true
+  },
+  {
+    "id": "7502042002",
+    "district_id": "750204",
+    "code": "7502042002",
+    "name": "Piloliyanga",
+    "is_active": true
+  },
+  {
+    "id": "7502042003",
+    "district_id": "750204",
+    "code": "7502042003",
+    "name": "Ayuhulalo",
+    "is_active": true
+  },
+  {
+    "id": "7502042004",
+    "district_id": "750204",
+    "code": "7502042004",
+    "name": "Hungayonaa",
+    "is_active": true
+  },
+  {
+    "id": "7502042005",
+    "district_id": "750204",
+    "code": "7502042005",
+    "name": "Modelomo",
+    "is_active": true
+  },
+  {
+    "id": "7502042006",
+    "district_id": "750204",
+    "code": "7502042006",
+    "name": "Pentadu Barat",
+    "is_active": true
+  },
+  {
+    "id": "7502042007",
+    "district_id": "750204",
+    "code": "7502042007",
+    "name": "Pentadu Timur",
+    "is_active": true
+  },
+  {
+    "id": "7502042008",
+    "district_id": "750204",
+    "code": "7502042008",
+    "name": "Bajo",
+    "is_active": true
+  },
+  {
+    "id": "7502042009",
+    "district_id": "750204",
+    "code": "7502042009",
+    "name": "Mohungo",
+    "is_active": true
+  },
+  {
+    "id": "7502042010",
+    "district_id": "750204",
+    "code": "7502042010",
+    "name": "Lahumbo",
+    "is_active": true
+  },
+  {
+    "id": "7502042011",
+    "district_id": "750204",
+    "code": "7502042011",
+    "name": "Lamu",
+    "is_active": true
+  },
+  {
+    "id": "7502042018",
+    "district_id": "750204",
+    "code": "7502042018",
+    "name": "Tenilo",
+    "is_active": true
+  },
+  {
+    "id": "7502052001",
+    "district_id": "750205",
+    "code": "7502052001",
+    "name": "Tabulo",
+    "is_active": true
+  },
+  {
+    "id": "7502052002",
+    "district_id": "750205",
+    "code": "7502052002",
+    "name": "Kaaruyan",
+    "is_active": true
+  },
+  {
+    "id": "7502052003",
+    "district_id": "750205",
+    "code": "7502052003",
+    "name": "Salilama",
+    "is_active": true
+  },
+  {
+    "id": "7502052004",
+    "district_id": "750205",
+    "code": "7502052004",
+    "name": "Bendungan",
+    "is_active": true
+  },
+  {
+    "id": "7502052005",
+    "district_id": "750205",
+    "code": "7502052005",
+    "name": "Mananggu",
+    "is_active": true
+  },
+  {
+    "id": "7502052006",
+    "district_id": "750205",
+    "code": "7502052006",
+    "name": "Buti",
+    "is_active": true
+  },
+  {
+    "id": "7502052007",
+    "district_id": "750205",
+    "code": "7502052007",
+    "name": "Pontolo",
+    "is_active": true
+  },
+  {
+    "id": "7502052008",
+    "district_id": "750205",
+    "code": "7502052008",
+    "name": "Kramat",
+    "is_active": true
+  },
+  {
+    "id": "7502052009",
+    "district_id": "750205",
+    "code": "7502052009",
+    "name": "Tabulo Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7502062001",
+    "district_id": "750206",
+    "code": "7502062001",
+    "name": "Tutulo",
+    "is_active": true
+  },
+  {
+    "id": "7502062002",
+    "district_id": "750206",
+    "code": "7502062002",
+    "name": "Hutamonu",
+    "is_active": true
+  },
+  {
+    "id": "7502062003",
+    "district_id": "750206",
+    "code": "7502062003",
+    "name": "Patoameme",
+    "is_active": true
+  },
+  {
+    "id": "7502062004",
+    "district_id": "750206",
+    "code": "7502062004",
+    "name": "Tapadaa",
+    "is_active": true
+  },
+  {
+    "id": "7502062005",
+    "district_id": "750206",
+    "code": "7502062005",
+    "name": "Potanga",
+    "is_active": true
+  },
+  {
+    "id": "7502062006",
+    "district_id": "750206",
+    "code": "7502062006",
+    "name": "Botumoito",
+    "is_active": true
+  },
+  {
+    "id": "7502062007",
+    "district_id": "750206",
+    "code": "7502062007",
+    "name": "Bolihutuo",
+    "is_active": true
+  },
+  {
+    "id": "7502062008",
+    "district_id": "750206",
+    "code": "7502062008",
+    "name": "Rumbia",
+    "is_active": true
+  },
+  {
+    "id": "7502062009",
+    "district_id": "750206",
+    "code": "7502062009",
+    "name": "Dulangeya",
+    "is_active": true
+  },
+  {
+    "id": "7502072001",
+    "district_id": "750207",
+    "code": "7502072001",
+    "name": "Bubaa",
+    "is_active": true
+  },
+  {
+    "id": "7502072002",
+    "district_id": "750207",
+    "code": "7502072002",
+    "name": "Lito",
+    "is_active": true
+  },
+  {
+    "id": "7502072003",
+    "district_id": "750207",
+    "code": "7502072003",
+    "name": "Limbatihu",
+    "is_active": true
+  },
+  {
+    "id": "7502072004",
+    "district_id": "750207",
+    "code": "7502072004",
+    "name": "Bukit Karya",
+    "is_active": true
+  },
+  {
+    "id": "7502072005",
+    "district_id": "750207",
+    "code": "7502072005",
+    "name": "Apitalawu",
+    "is_active": true
+  },
+  {
+    "id": "7502072006",
+    "district_id": "750207",
+    "code": "7502072006",
+    "name": "Bangga",
+    "is_active": true
+  },
+  {
+    "id": "7502072007",
+    "district_id": "750207",
+    "code": "7502072007",
+    "name": "Towayu",
+    "is_active": true
+  },
+  {
+    "id": "7502072008",
+    "district_id": "750207",
+    "code": "7502072008",
+    "name": "Olibu",
+    "is_active": true
+  },
+  {
+    "id": "7503012004",
+    "district_id": "750301",
+    "code": "7503012004",
+    "name": "Talumopatu",
+    "is_active": true
+  },
+  {
+    "id": "7503012005",
+    "district_id": "750301",
+    "code": "7503012005",
+    "name": "Talulobutu",
+    "is_active": true
+  },
+  {
+    "id": "7503012006",
+    "district_id": "750301",
+    "code": "7503012006",
+    "name": "Dunggala",
+    "is_active": true
+  },
+  {
+    "id": "7503012007",
+    "district_id": "750301",
+    "code": "7503012007",
+    "name": "Langge",
+    "is_active": true
+  },
+  {
+    "id": "7503012027",
+    "district_id": "750301",
+    "code": "7503012027",
+    "name": "Talulobutu Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7503012028",
+    "district_id": "750301",
+    "code": "7503012028",
+    "name": "Keramat",
+    "is_active": true
+  },
+  {
+    "id": "7503012029",
+    "district_id": "750301",
+    "code": "7503012029",
+    "name": "Meranti",
+    "is_active": true
+  },
+  {
+    "id": "7503021008",
+    "district_id": "750302",
+    "code": "7503021008",
+    "name": "Padengo",
+    "is_active": true
+  },
+  {
+    "id": "7503021009",
+    "district_id": "750302",
+    "code": "7503021009",
+    "name": "Olohuta",
+    "is_active": true
+  },
+  {
+    "id": "7503021010",
+    "district_id": "750302",
+    "code": "7503021010",
+    "name": "Tumbihe",
+    "is_active": true
+  },
+  {
+    "id": "7503021011",
+    "district_id": "750302",
+    "code": "7503021011",
+    "name": "Pauwo",
+    "is_active": true
+  },
+  {
+    "id": "7503021028",
+    "district_id": "750302",
+    "code": "7503021028",
+    "name": "Olohuta Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503022006",
+    "district_id": "750302",
+    "code": "7503022006",
+    "name": "Dutohe",
+    "is_active": true
+  },
+  {
+    "id": "7503022007",
+    "district_id": "750302",
+    "code": "7503022007",
+    "name": "Tanggilingo",
+    "is_active": true
+  },
+  {
+    "id": "7503022012",
+    "district_id": "750302",
+    "code": "7503022012",
+    "name": "Toto Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7503022013",
+    "district_id": "750302",
+    "code": "7503022013",
+    "name": "Poowo",
+    "is_active": true
+  },
+  {
+    "id": "7503022024",
+    "district_id": "750302",
+    "code": "7503022024",
+    "name": "Talango",
+    "is_active": true
+  },
+  {
+    "id": "7503022026",
+    "district_id": "750302",
+    "code": "7503022026",
+    "name": "Poowo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503022029",
+    "district_id": "750302",
+    "code": "7503022029",
+    "name": "Dutohe Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503032011",
+    "district_id": "750303",
+    "code": "7503032011",
+    "name": "Tingkohubu",
+    "is_active": true
+  },
+  {
+    "id": "7503032012",
+    "district_id": "750303",
+    "code": "7503032012",
+    "name": "Boludawa",
+    "is_active": true
+  },
+  {
+    "id": "7503032013",
+    "district_id": "750303",
+    "code": "7503032013",
+    "name": "Bube",
+    "is_active": true
+  },
+  {
+    "id": "7503032014",
+    "district_id": "750303",
+    "code": "7503032014",
+    "name": "Huluduotamo",
+    "is_active": true
+  },
+  {
+    "id": "7503032020",
+    "district_id": "750303",
+    "code": "7503032020",
+    "name": "Ulanta",
+    "is_active": true
+  },
+  {
+    "id": "7503032021",
+    "district_id": "750303",
+    "code": "7503032021",
+    "name": "Tinelo",
+    "is_active": true
+  },
+  {
+    "id": "7503032022",
+    "district_id": "750303",
+    "code": "7503032022",
+    "name": "Bubeya",
+    "is_active": true
+  },
+  {
+    "id": "7503032023",
+    "district_id": "750303",
+    "code": "7503032023",
+    "name": "Bube Baru",
+    "is_active": true
+  },
+  {
+    "id": "7503032027",
+    "district_id": "750303",
+    "code": "7503032027",
+    "name": "Tingkohubu Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503032028",
+    "district_id": "750303",
+    "code": "7503032028",
+    "name": "Helumo",
+    "is_active": true
+  },
+  {
+    "id": "7503042003",
+    "district_id": "750304",
+    "code": "7503042003",
+    "name": "Tamboo",
+    "is_active": true
+  },
+  {
+    "id": "7503042004",
+    "district_id": "750304",
+    "code": "7503042004",
+    "name": "Bilungala",
+    "is_active": true
+  },
+  {
+    "id": "7503042005",
+    "district_id": "750304",
+    "code": "7503042005",
+    "name": "Uabanga",
+    "is_active": true
+  },
+  {
+    "id": "7503042008",
+    "district_id": "750304",
+    "code": "7503042008",
+    "name": "Tolotio",
+    "is_active": true
+  },
+  {
+    "id": "7503042012",
+    "district_id": "750304",
+    "code": "7503042012",
+    "name": "Tongo",
+    "is_active": true
+  },
+  {
+    "id": "7503042025",
+    "district_id": "750304",
+    "code": "7503042025",
+    "name": "Bilungala Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503042026",
+    "district_id": "750304",
+    "code": "7503042026",
+    "name": "Tihu",
+    "is_active": true
+  },
+  {
+    "id": "7503042027",
+    "district_id": "750304",
+    "code": "7503042027",
+    "name": "Tunas Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7503042028",
+    "district_id": "750304",
+    "code": "7503042028",
+    "name": "Lembah Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503042029",
+    "district_id": "750304",
+    "code": "7503042029",
+    "name": "Batu Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503042031",
+    "district_id": "750304",
+    "code": "7503042031",
+    "name": "Ombulo Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503042032",
+    "district_id": "750304",
+    "code": "7503042032",
+    "name": "Kemiri",
+    "is_active": true
+  },
+  {
+    "id": "7503042033",
+    "district_id": "750304",
+    "code": "7503042033",
+    "name": "Pelita Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503052001",
+    "district_id": "750305",
+    "code": "7503052001",
+    "name": "Boidu",
+    "is_active": true
+  },
+  {
+    "id": "7503052002",
+    "district_id": "750305",
+    "code": "7503052002",
+    "name": "Bandungan",
+    "is_active": true
+  },
+  {
+    "id": "7503052003",
+    "district_id": "750305",
+    "code": "7503052003",
+    "name": "Tupa",
+    "is_active": true
+  },
+  {
+    "id": "7503052004",
+    "district_id": "750305",
+    "code": "7503052004",
+    "name": "Longalo",
+    "is_active": true
+  },
+  {
+    "id": "7503052009",
+    "district_id": "750305",
+    "code": "7503052009",
+    "name": "Tuloa",
+    "is_active": true
+  },
+  {
+    "id": "7503052010",
+    "district_id": "750305",
+    "code": "7503052010",
+    "name": "Kopi",
+    "is_active": true
+  },
+  {
+    "id": "7503052011",
+    "district_id": "750305",
+    "code": "7503052011",
+    "name": "Lomaya",
+    "is_active": true
+  },
+  {
+    "id": "7503052012",
+    "district_id": "750305",
+    "code": "7503052012",
+    "name": "Suka Damai",
+    "is_active": true
+  },
+  {
+    "id": "7503052015",
+    "district_id": "750305",
+    "code": "7503052015",
+    "name": "Bunuo",
+    "is_active": true
+  },
+  {
+    "id": "7503062001",
+    "district_id": "750306",
+    "code": "7503062001",
+    "name": "Bongoime",
+    "is_active": true
+  },
+  {
+    "id": "7503062002",
+    "district_id": "750306",
+    "code": "7503062002",
+    "name": "Bongopini",
+    "is_active": true
+  },
+  {
+    "id": "7503062003",
+    "district_id": "750306",
+    "code": "7503062003",
+    "name": "Toto Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503062004",
+    "district_id": "750306",
+    "code": "7503062004",
+    "name": "Moutong",
+    "is_active": true
+  },
+  {
+    "id": "7503062005",
+    "district_id": "750306",
+    "code": "7503062005",
+    "name": "Tunggulo",
+    "is_active": true
+  },
+  {
+    "id": "7503062006",
+    "district_id": "750306",
+    "code": "7503062006",
+    "name": "Lonuo",
+    "is_active": true
+  },
+  {
+    "id": "7503062007",
+    "district_id": "750306",
+    "code": "7503062007",
+    "name": "Tamboo",
+    "is_active": true
+  },
+  {
+    "id": "7503062008",
+    "district_id": "750306",
+    "code": "7503062008",
+    "name": "Iloheluma",
+    "is_active": true
+  },
+  {
+    "id": "7503062009",
+    "district_id": "750306",
+    "code": "7503062009",
+    "name": "Motilango",
+    "is_active": true
+  },
+  {
+    "id": "7503062010",
+    "district_id": "750306",
+    "code": "7503062010",
+    "name": "Butu",
+    "is_active": true
+  },
+  {
+    "id": "7503062011",
+    "district_id": "750306",
+    "code": "7503062011",
+    "name": "Permata",
+    "is_active": true
+  },
+  {
+    "id": "7503062012",
+    "district_id": "750306",
+    "code": "7503062012",
+    "name": "Tunggulo Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7503062013",
+    "district_id": "750306",
+    "code": "7503062013",
+    "name": "Bongohulawa",
+    "is_active": true
+  },
+  {
+    "id": "7503062014",
+    "district_id": "750306",
+    "code": "7503062014",
+    "name": "Berlian",
+    "is_active": true
+  },
+  {
+    "id": "7503072001",
+    "district_id": "750307",
+    "code": "7503072001",
+    "name": "Timbuolo",
+    "is_active": true
+  },
+  {
+    "id": "7503072002",
+    "district_id": "750307",
+    "code": "7503072002",
+    "name": "Panggulo",
+    "is_active": true
+  },
+  {
+    "id": "7503072003",
+    "district_id": "750307",
+    "code": "7503072003",
+    "name": "Luwohu",
+    "is_active": true
+  },
+  {
+    "id": "7503072004",
+    "district_id": "750307",
+    "code": "7503072004",
+    "name": "Buata",
+    "is_active": true
+  },
+  {
+    "id": "7503072005",
+    "district_id": "750307",
+    "code": "7503072005",
+    "name": "Timbuolo Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503072006",
+    "district_id": "750307",
+    "code": "7503072006",
+    "name": "Tanah Putih",
+    "is_active": true
+  },
+  {
+    "id": "7503072007",
+    "district_id": "750307",
+    "code": "7503072007",
+    "name": "Panggulo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503072008",
+    "district_id": "750307",
+    "code": "7503072008",
+    "name": "Timbuolo Tengah",
+    "is_active": true
+  },
+  {
+    "id": "7503072009",
+    "district_id": "750307",
+    "code": "7503072009",
+    "name": "Sukma",
+    "is_active": true
+  },
+  {
+    "id": "7503082001",
+    "district_id": "750308",
+    "code": "7503082001",
+    "name": "Huangobotu",
+    "is_active": true
+  },
+  {
+    "id": "7503082002",
+    "district_id": "750308",
+    "code": "7503082002",
+    "name": "Molutabu",
+    "is_active": true
+  },
+  {
+    "id": "7503082003",
+    "district_id": "750308",
+    "code": "7503082003",
+    "name": "Oluhuta",
+    "is_active": true
+  },
+  {
+    "id": "7503082004",
+    "district_id": "750308",
+    "code": "7503082004",
+    "name": "Olele",
+    "is_active": true
+  },
+  {
+    "id": "7503082005",
+    "district_id": "750308",
+    "code": "7503082005",
+    "name": "Botutonuo",
+    "is_active": true
+  },
+  {
+    "id": "7503082006",
+    "district_id": "750308",
+    "code": "7503082006",
+    "name": "Modelomo",
+    "is_active": true
+  },
+  {
+    "id": "7503082007",
+    "district_id": "750308",
+    "code": "7503082007",
+    "name": "Biluango",
+    "is_active": true
+  },
+  {
+    "id": "7503082008",
+    "district_id": "750308",
+    "code": "7503082008",
+    "name": "Botubarani",
+    "is_active": true
+  },
+  {
+    "id": "7503082009",
+    "district_id": "750308",
+    "code": "7503082009",
+    "name": "Bintalahe",
+    "is_active": true
+  },
+  {
+    "id": "7503092001",
+    "district_id": "750309",
+    "code": "7503092001",
+    "name": "Taludaa",
+    "is_active": true
+  },
+  {
+    "id": "7503092002",
+    "district_id": "750309",
+    "code": "7503092002",
+    "name": "Sogitia",
+    "is_active": true
+  },
+  {
+    "id": "7503092003",
+    "district_id": "750309",
+    "code": "7503092003",
+    "name": "Moodulio",
+    "is_active": true
+  },
+  {
+    "id": "7503092004",
+    "district_id": "750309",
+    "code": "7503092004",
+    "name": "Bilonlantunga",
+    "is_active": true
+  },
+  {
+    "id": "7503092005",
+    "district_id": "750309",
+    "code": "7503092005",
+    "name": "Inogaluma",
+    "is_active": true
+  },
+  {
+    "id": "7503092006",
+    "district_id": "750309",
+    "code": "7503092006",
+    "name": "Monano",
+    "is_active": true
+  },
+  {
+    "id": "7503092007",
+    "district_id": "750309",
+    "code": "7503092007",
+    "name": "Tumbuh Mekar",
+    "is_active": true
+  },
+  {
+    "id": "7503092008",
+    "district_id": "750309",
+    "code": "7503092008",
+    "name": "Molamahu",
+    "is_active": true
+  },
+  {
+    "id": "7503092009",
+    "district_id": "750309",
+    "code": "7503092009",
+    "name": "Masiaga",
+    "is_active": true
+  },
+  {
+    "id": "7503092010",
+    "district_id": "750309",
+    "code": "7503092010",
+    "name": "Ilohuuwa",
+    "is_active": true
+  },
+  {
+    "id": "7503092011",
+    "district_id": "750309",
+    "code": "7503092011",
+    "name": "Muara Bone",
+    "is_active": true
+  },
+  {
+    "id": "7503092012",
+    "district_id": "750309",
+    "code": "7503092012",
+    "name": "Cendana Putih",
+    "is_active": true
+  },
+  {
+    "id": "7503092013",
+    "district_id": "750309",
+    "code": "7503092013",
+    "name": "Waluhu",
+    "is_active": true
+  },
+  {
+    "id": "7503092014",
+    "district_id": "750309",
+    "code": "7503092014",
+    "name": "Permata",
+    "is_active": true
+  },
+  {
+    "id": "7503102001",
+    "district_id": "750310",
+    "code": "7503102001",
+    "name": "Inomata",
+    "is_active": true
+  },
+  {
+    "id": "7503102003",
+    "district_id": "750310",
+    "code": "7503102003",
+    "name": "Tumbulilato",
+    "is_active": true
+  },
+  {
+    "id": "7503102004",
+    "district_id": "750310",
+    "code": "7503102004",
+    "name": "Mootayu",
+    "is_active": true
+  },
+  {
+    "id": "7503102006",
+    "district_id": "750310",
+    "code": "7503102006",
+    "name": "Mootinelo",
+    "is_active": true
+  },
+  {
+    "id": "7503102009",
+    "district_id": "750310",
+    "code": "7503102009",
+    "name": "Pelita Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7503102010",
+    "district_id": "750310",
+    "code": "7503102010",
+    "name": "Moopiya",
+    "is_active": true
+  },
+  {
+    "id": "7503102011",
+    "district_id": "750310",
+    "code": "7503102011",
+    "name": "Alo",
+    "is_active": true
+  },
+  {
+    "id": "7503102012",
+    "district_id": "750310",
+    "code": "7503102012",
+    "name": "Laut Biru",
+    "is_active": true
+  },
+  {
+    "id": "7503102014",
+    "district_id": "750310",
+    "code": "7503102014",
+    "name": "Bunga",
+    "is_active": true
+  },
+  {
+    "id": "7503102015",
+    "district_id": "750310",
+    "code": "7503102015",
+    "name": "Mootawa",
+    "is_active": true
+  },
+  {
+    "id": "7503112001",
+    "district_id": "750311",
+    "code": "7503112001",
+    "name": "Tulabolo",
+    "is_active": true
+  },
+  {
+    "id": "7503112003",
+    "district_id": "750311",
+    "code": "7503112003",
+    "name": "Dumbaya Bulan",
+    "is_active": true
+  },
+  {
+    "id": "7503112004",
+    "district_id": "750311",
+    "code": "7503112004",
+    "name": "Tulabolo Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503112005",
+    "district_id": "750311",
+    "code": "7503112005",
+    "name": "Tilangobula",
+    "is_active": true
+  },
+  {
+    "id": "7503112007",
+    "district_id": "750311",
+    "code": "7503112007",
+    "name": "Poduwoma",
+    "is_active": true
+  },
+  {
+    "id": "7503112008",
+    "district_id": "750311",
+    "code": "7503112008",
+    "name": "Panggulo",
+    "is_active": true
+  },
+  {
+    "id": "7503112009",
+    "district_id": "750311",
+    "code": "7503112009",
+    "name": "Tulabolo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503112010",
+    "district_id": "750311",
+    "code": "7503112010",
+    "name": "Pangi",
+    "is_active": true
+  },
+  {
+    "id": "7503112011",
+    "district_id": "750311",
+    "code": "7503112011",
+    "name": "Tinemba",
+    "is_active": true
+  },
+  {
+    "id": "7503122001",
+    "district_id": "750312",
+    "code": "7503122001",
+    "name": "Bulontala",
+    "is_active": true
+  },
+  {
+    "id": "7503122002",
+    "district_id": "750312",
+    "code": "7503122002",
+    "name": "Libungo",
+    "is_active": true
+  },
+  {
+    "id": "7503122003",
+    "district_id": "750312",
+    "code": "7503122003",
+    "name": "Molintogupo",
+    "is_active": true
+  },
+  {
+    "id": "7503122004",
+    "district_id": "750312",
+    "code": "7503122004",
+    "name": "Bonedaa",
+    "is_active": true
+  },
+  {
+    "id": "7503122005",
+    "district_id": "750312",
+    "code": "7503122005",
+    "name": "Bondawuna",
+    "is_active": true
+  },
+  {
+    "id": "7503122006",
+    "district_id": "750312",
+    "code": "7503122006",
+    "name": "Bulontala Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503122007",
+    "district_id": "750312",
+    "code": "7503122007",
+    "name": "Pancuran",
+    "is_active": true
+  },
+  {
+    "id": "7503122008",
+    "district_id": "750312",
+    "code": "7503122008",
+    "name": "Bondaraya",
+    "is_active": true
+  },
+  {
+    "id": "7503132001",
+    "district_id": "750313",
+    "code": "7503132001",
+    "name": "Lompotoo",
+    "is_active": true
+  },
+  {
+    "id": "7503132002",
+    "district_id": "750313",
+    "code": "7503132002",
+    "name": "Lombongo",
+    "is_active": true
+  },
+  {
+    "id": "7503132003",
+    "district_id": "750313",
+    "code": "7503132003",
+    "name": "Duano",
+    "is_active": true
+  },
+  {
+    "id": "7503132004",
+    "district_id": "750313",
+    "code": "7503132004",
+    "name": "Tolomato",
+    "is_active": true
+  },
+  {
+    "id": "7503132005",
+    "district_id": "750313",
+    "code": "7503132005",
+    "name": "Alale",
+    "is_active": true
+  },
+  {
+    "id": "7503132006",
+    "district_id": "750313",
+    "code": "7503132006",
+    "name": "Tapadaa",
+    "is_active": true
+  },
+  {
+    "id": "7503142001",
+    "district_id": "750314",
+    "code": "7503142001",
+    "name": "Mongiilo",
+    "is_active": true
+  },
+  {
+    "id": "7503142002",
+    "district_id": "750314",
+    "code": "7503142002",
+    "name": "Owata",
+    "is_active": true
+  },
+  {
+    "id": "7503142003",
+    "district_id": "750314",
+    "code": "7503142003",
+    "name": "Mongiilo Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503142004",
+    "district_id": "750314",
+    "code": "7503142004",
+    "name": "Pilolaheya",
+    "is_active": true
+  },
+  {
+    "id": "7503142005",
+    "district_id": "750314",
+    "code": "7503142005",
+    "name": "Ilomata",
+    "is_active": true
+  },
+  {
+    "id": "7503142006",
+    "district_id": "750314",
+    "code": "7503142006",
+    "name": "Suka Makmur",
+    "is_active": true
+  },
+  {
+    "id": "7503152001",
+    "district_id": "750315",
+    "code": "7503152001",
+    "name": "Ayula Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7503152002",
+    "district_id": "750315",
+    "code": "7503152002",
+    "name": "Huntu Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503152003",
+    "district_id": "750315",
+    "code": "7503152003",
+    "name": "Ayula Utara",
+    "is_active": true
+  },
+  {
+    "id": "7503152004",
+    "district_id": "750315",
+    "code": "7503152004",
+    "name": "Huntu Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7503152006",
+    "district_id": "750315",
+    "code": "7503152006",
+    "name": "Ayula Tilango",
+    "is_active": true
+  },
+  {
+    "id": "7503152007",
+    "district_id": "750315",
+    "code": "7503152007",
+    "name": "Ayula Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503152008",
+    "district_id": "750315",
+    "code": "7503152008",
+    "name": "Lamahu",
+    "is_active": true
+  },
+  {
+    "id": "7503152009",
+    "district_id": "750315",
+    "code": "7503152009",
+    "name": "Tinelo Ayula",
+    "is_active": true
+  },
+  {
+    "id": "7503152010",
+    "district_id": "750315",
+    "code": "7503152010",
+    "name": "Sejahtera",
+    "is_active": true
+  },
+  {
+    "id": "7503152011",
+    "district_id": "750315",
+    "code": "7503152011",
+    "name": "Huntu Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503162001",
+    "district_id": "750316",
+    "code": "7503162001",
+    "name": "Bulotalangi",
+    "is_active": true
+  },
+  {
+    "id": "7503162002",
+    "district_id": "750316",
+    "code": "7503162002",
+    "name": "Toluwaya",
+    "is_active": true
+  },
+  {
+    "id": "7503162003",
+    "district_id": "750316",
+    "code": "7503162003",
+    "name": "Popodu",
+    "is_active": true
+  },
+  {
+    "id": "7503162004",
+    "district_id": "750316",
+    "code": "7503162004",
+    "name": "Bulotalangi Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503162005",
+    "district_id": "750316",
+    "code": "7503162005",
+    "name": "Bulotalangi Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503172001",
+    "district_id": "750317",
+    "code": "7503172001",
+    "name": "Mamungaa",
+    "is_active": true
+  },
+  {
+    "id": "7503172002",
+    "district_id": "750317",
+    "code": "7503172002",
+    "name": "Kaidundu Barat",
+    "is_active": true
+  },
+  {
+    "id": "7503172003",
+    "district_id": "750317",
+    "code": "7503172003",
+    "name": "Mopuya",
+    "is_active": true
+  },
+  {
+    "id": "7503172004",
+    "district_id": "750317",
+    "code": "7503172004",
+    "name": "Kaidundu",
+    "is_active": true
+  },
+  {
+    "id": "7503172005",
+    "district_id": "750317",
+    "code": "7503172005",
+    "name": "Bukit Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503172006",
+    "district_id": "750317",
+    "code": "7503172006",
+    "name": "Mamungaa Timur",
+    "is_active": true
+  },
+  {
+    "id": "7503172007",
+    "district_id": "750317",
+    "code": "7503172007",
+    "name": "Dunggilata",
+    "is_active": true
+  },
+  {
+    "id": "7503172008",
+    "district_id": "750317",
+    "code": "7503172008",
+    "name": "Pinomotiga",
+    "is_active": true
+  },
+  {
+    "id": "7503172009",
+    "district_id": "750317",
+    "code": "7503172009",
+    "name": "Patoa",
+    "is_active": true
+  },
+  {
+    "id": "7503182001",
+    "district_id": "750318",
+    "code": "7503182001",
+    "name": "Pinogu",
+    "is_active": true
+  },
+  {
+    "id": "7503182002",
+    "district_id": "750318",
+    "code": "7503182002",
+    "name": "Bangio",
+    "is_active": true
+  },
+  {
+    "id": "7503182003",
+    "district_id": "750318",
+    "code": "7503182003",
+    "name": "Dataran Hijau",
+    "is_active": true
+  },
+  {
+    "id": "7503182004",
+    "district_id": "750318",
+    "code": "7503182004",
+    "name": "Pinogu Permai",
+    "is_active": true
+  },
+  {
+    "id": "7503182005",
+    "district_id": "750318",
+    "code": "7503182005",
+    "name": "Tilonggibila",
+    "is_active": true
+  },
+  {
+    "id": "7504012003",
+    "district_id": "750401",
+    "code": "7504012003",
+    "name": "Torosiaje Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504012004",
+    "district_id": "750401",
+    "code": "7504012004",
+    "name": "Popayato",
+    "is_active": true
+  },
+  {
+    "id": "7504012008",
+    "district_id": "750401",
+    "code": "7504012008",
+    "name": "Telaga",
+    "is_active": true
+  },
+  {
+    "id": "7504012012",
+    "district_id": "750401",
+    "code": "7504012012",
+    "name": "Torosiaje",
+    "is_active": true
+  },
+  {
+    "id": "7504012015",
+    "district_id": "750401",
+    "code": "7504012015",
+    "name": "Bukit Tingki",
+    "is_active": true
+  },
+  {
+    "id": "7504012016",
+    "district_id": "750401",
+    "code": "7504012016",
+    "name": "Tunas Harapan",
+    "is_active": true
+  },
+  {
+    "id": "7504012017",
+    "district_id": "750401",
+    "code": "7504012017",
+    "name": "Trikora",
+    "is_active": true
+  },
+  {
+    "id": "7504012018",
+    "district_id": "750401",
+    "code": "7504012018",
+    "name": "Dambalo",
+    "is_active": true
+  },
+  {
+    "id": "7504012019",
+    "district_id": "750401",
+    "code": "7504012019",
+    "name": "Telaga Biru",
+    "is_active": true
+  },
+  {
+    "id": "7504012020",
+    "district_id": "750401",
+    "code": "7504012020",
+    "name": "Bumi Bahari",
+    "is_active": true
+  },
+  {
+    "id": "7504022001",
+    "district_id": "750402",
+    "code": "7504022001",
+    "name": "Lemito",
+    "is_active": true
+  },
+  {
+    "id": "7504022002",
+    "district_id": "750402",
+    "code": "7504022002",
+    "name": "Wonggarasi Barat",
+    "is_active": true
+  },
+  {
+    "id": "7504022004",
+    "district_id": "750402",
+    "code": "7504022004",
+    "name": "Lomuli",
+    "is_active": true
+  },
+  {
+    "id": "7504022008",
+    "district_id": "750402",
+    "code": "7504022008",
+    "name": "Lemito Utara",
+    "is_active": true
+  },
+  {
+    "id": "7504022009",
+    "district_id": "750402",
+    "code": "7504022009",
+    "name": "Kenari",
+    "is_active": true
+  },
+  {
+    "id": "7504022010",
+    "district_id": "750402",
+    "code": "7504022010",
+    "name": "Wonggarasi Tengah",
+    "is_active": true
+  },
+  {
+    "id": "7504022011",
+    "district_id": "750402",
+    "code": "7504022011",
+    "name": "Suka Damai",
+    "is_active": true
+  },
+  {
+    "id": "7504022012",
+    "district_id": "750402",
+    "code": "7504022012",
+    "name": "Babalonge",
+    "is_active": true
+  },
+  {
+    "id": "7504032001",
+    "district_id": "750403",
+    "code": "7504032001",
+    "name": "Motolohu",
+    "is_active": true
+  },
+  {
+    "id": "7504032002",
+    "district_id": "750403",
+    "code": "7504032002",
+    "name": "Imbodu",
+    "is_active": true
+  },
+  {
+    "id": "7504032003",
+    "district_id": "750403",
+    "code": "7504032003",
+    "name": "Manunggal Karya",
+    "is_active": true
+  },
+  {
+    "id": "7504032004",
+    "district_id": "750403",
+    "code": "7504032004",
+    "name": "Sidorukun",
+    "is_active": true
+  },
+  {
+    "id": "7504032008",
+    "district_id": "750403",
+    "code": "7504032008",
+    "name": "Sarimurni",
+    "is_active": true
+  },
+  {
+    "id": "7504032009",
+    "district_id": "750403",
+    "code": "7504032009",
+    "name": "Huyula",
+    "is_active": true
+  },
+  {
+    "id": "7504032012",
+    "district_id": "750403",
+    "code": "7504032012",
+    "name": "Omayuwa",
+    "is_active": true
+  },
+  {
+    "id": "7504032013",
+    "district_id": "750403",
+    "code": "7504032013",
+    "name": "Ayula",
+    "is_active": true
+  },
+  {
+    "id": "7504032014",
+    "district_id": "750403",
+    "code": "7504032014",
+    "name": "Patuhu",
+    "is_active": true
+  },
+  {
+    "id": "7504032015",
+    "district_id": "750403",
+    "code": "7504032015",
+    "name": "Banuroja",
+    "is_active": true
+  },
+  {
+    "id": "7504032016",
+    "district_id": "750403",
+    "code": "7504032016",
+    "name": "Pelambane",
+    "is_active": true
+  },
+  {
+    "id": "7504032017",
+    "district_id": "750403",
+    "code": "7504032017",
+    "name": "Motolohu Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7504032018",
+    "district_id": "750403",
+    "code": "7504032018",
+    "name": "Sidowonge",
+    "is_active": true
+  },
+  {
+    "id": "7504042003",
+    "district_id": "750404",
+    "code": "7504042003",
+    "name": "Marisa Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7504042004",
+    "district_id": "750404",
+    "code": "7504042004",
+    "name": "Marisa Utara",
+    "is_active": true
+  },
+  {
+    "id": "7504042007",
+    "district_id": "750404",
+    "code": "7504042007",
+    "name": "Teratai",
+    "is_active": true
+  },
+  {
+    "id": "7504042008",
+    "district_id": "750404",
+    "code": "7504042008",
+    "name": "Pohuwato",
+    "is_active": true
+  },
+  {
+    "id": "7504042015",
+    "district_id": "750404",
+    "code": "7504042015",
+    "name": "Botubilotahu",
+    "is_active": true
+  },
+  {
+    "id": "7504042016",
+    "district_id": "750404",
+    "code": "7504042016",
+    "name": "Palopo",
+    "is_active": true
+  },
+  {
+    "id": "7504042017",
+    "district_id": "750404",
+    "code": "7504042017",
+    "name": "Pohuwato Timur",
+    "is_active": true
+  },
+  {
+    "id": "7504042018",
+    "district_id": "750404",
+    "code": "7504042018",
+    "name": "Bulangita",
+    "is_active": true
+  },
+  {
+    "id": "7504051001",
+    "district_id": "750405",
+    "code": "7504051001",
+    "name": "Libuo",
+    "is_active": true
+  },
+  {
+    "id": "7504051002",
+    "district_id": "750405",
+    "code": "7504051002",
+    "name": "Pentadu",
+    "is_active": true
+  },
+  {
+    "id": "7504051003",
+    "district_id": "750405",
+    "code": "7504051003",
+    "name": "Siduan",
+    "is_active": true
+  },
+  {
+    "id": "7504052004",
+    "district_id": "750405",
+    "code": "7504052004",
+    "name": "Bunuyo",
+    "is_active": true
+  },
+  {
+    "id": "7504052005",
+    "district_id": "750405",
+    "code": "7504052005",
+    "name": "Sipayo",
+    "is_active": true
+  },
+  {
+    "id": "7504052006",
+    "district_id": "750405",
+    "code": "7504052006",
+    "name": "Soginti",
+    "is_active": true
+  },
+  {
+    "id": "7504052010",
+    "district_id": "750405",
+    "code": "7504052010",
+    "name": "Bumbulan",
+    "is_active": true
+  },
+  {
+    "id": "7504052012",
+    "district_id": "750405",
+    "code": "7504052012",
+    "name": "Maleo",
+    "is_active": true
+  },
+  {
+    "id": "7504052013",
+    "district_id": "750405",
+    "code": "7504052013",
+    "name": "Molamahu",
+    "is_active": true
+  },
+  {
+    "id": "7504052014",
+    "district_id": "750405",
+    "code": "7504052014",
+    "name": "Buhu Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504052015",
+    "district_id": "750405",
+    "code": "7504052015",
+    "name": "Kemiri",
+    "is_active": true
+  },
+  {
+    "id": "7504062001",
+    "district_id": "750406",
+    "code": "7504062001",
+    "name": "Iloheluma",
+    "is_active": true
+  },
+  {
+    "id": "7504062002",
+    "district_id": "750406",
+    "code": "7504062002",
+    "name": "Balayo",
+    "is_active": true
+  },
+  {
+    "id": "7504062003",
+    "district_id": "750406",
+    "code": "7504062003",
+    "name": "Suka Makmur",
+    "is_active": true
+  },
+  {
+    "id": "7504062004",
+    "district_id": "750406",
+    "code": "7504062004",
+    "name": "Manawa",
+    "is_active": true
+  },
+  {
+    "id": "7504062005",
+    "district_id": "750406",
+    "code": "7504062005",
+    "name": "Dulomo",
+    "is_active": true
+  },
+  {
+    "id": "7504062006",
+    "district_id": "750406",
+    "code": "7504062006",
+    "name": "Dudepo",
+    "is_active": true
+  },
+  {
+    "id": "7504072001",
+    "district_id": "750407",
+    "code": "7504072001",
+    "name": "Pancakarsa I",
+    "is_active": true
+  },
+  {
+    "id": "7504072002",
+    "district_id": "750407",
+    "code": "7504072002",
+    "name": "Pancakarsa II",
+    "is_active": true
+  },
+  {
+    "id": "7504072003",
+    "district_id": "750407",
+    "code": "7504072003",
+    "name": "Makarti Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504072004",
+    "district_id": "750407",
+    "code": "7504072004",
+    "name": "Kalimas",
+    "is_active": true
+  },
+  {
+    "id": "7504072005",
+    "district_id": "750407",
+    "code": "7504072005",
+    "name": "Malango",
+    "is_active": true
+  },
+  {
+    "id": "7504072006",
+    "district_id": "750407",
+    "code": "7504072006",
+    "name": "Puncak Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504072007",
+    "district_id": "750407",
+    "code": "7504072007",
+    "name": "Tirto Asri",
+    "is_active": true
+  },
+  {
+    "id": "7504082001",
+    "district_id": "750408",
+    "code": "7504082001",
+    "name": "Popaya",
+    "is_active": true
+  },
+  {
+    "id": "7504082002",
+    "district_id": "750408",
+    "code": "7504082002",
+    "name": "Karya Baru",
+    "is_active": true
+  },
+  {
+    "id": "7504082003",
+    "district_id": "750408",
+    "code": "7504082003",
+    "name": "Karangetang",
+    "is_active": true
+  },
+  {
+    "id": "7504082004",
+    "district_id": "750408",
+    "code": "7504082004",
+    "name": "Padengo",
+    "is_active": true
+  },
+  {
+    "id": "7504082005",
+    "district_id": "750408",
+    "code": "7504082005",
+    "name": "Hutamoputi",
+    "is_active": true
+  },
+  {
+    "id": "7504092001",
+    "district_id": "750409",
+    "code": "7504092001",
+    "name": "Hulawa",
+    "is_active": true
+  },
+  {
+    "id": "7504092002",
+    "district_id": "750409",
+    "code": "7504092002",
+    "name": "Karya Indah",
+    "is_active": true
+  },
+  {
+    "id": "7504092003",
+    "district_id": "750409",
+    "code": "7504092003",
+    "name": "Taluduyunu",
+    "is_active": true
+  },
+  {
+    "id": "7504092004",
+    "district_id": "750409",
+    "code": "7504092004",
+    "name": "Buntulia Utara",
+    "is_active": true
+  },
+  {
+    "id": "7504092005",
+    "district_id": "750409",
+    "code": "7504092005",
+    "name": "Buntulia Tengah",
+    "is_active": true
+  },
+  {
+    "id": "7504092006",
+    "district_id": "750409",
+    "code": "7504092006",
+    "name": "Taluduyunu Utara",
+    "is_active": true
+  },
+  {
+    "id": "7504092007",
+    "district_id": "750409",
+    "code": "7504092007",
+    "name": "Sipatana",
+    "is_active": true
+  },
+  {
+    "id": "7504102001",
+    "district_id": "750410",
+    "code": "7504102001",
+    "name": "Bulili",
+    "is_active": true
+  },
+  {
+    "id": "7504102002",
+    "district_id": "750410",
+    "code": "7504102002",
+    "name": "Buntulia Barat",
+    "is_active": true
+  },
+  {
+    "id": "7504102003",
+    "district_id": "750410",
+    "code": "7504102003",
+    "name": "Buntulia Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7504102004",
+    "district_id": "750410",
+    "code": "7504102004",
+    "name": "Duhiadaa",
+    "is_active": true
+  },
+  {
+    "id": "7504102005",
+    "district_id": "750410",
+    "code": "7504102005",
+    "name": "Mekar Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504102006",
+    "district_id": "750410",
+    "code": "7504102006",
+    "name": "Buntulia Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504102007",
+    "district_id": "750410",
+    "code": "7504102007",
+    "name": "Padengo",
+    "is_active": true
+  },
+  {
+    "id": "7504102008",
+    "district_id": "750410",
+    "code": "7504102008",
+    "name": "Mootilango",
+    "is_active": true
+  },
+  {
+    "id": "7504112001",
+    "district_id": "750411",
+    "code": "7504112001",
+    "name": "Wonggarasi Timur",
+    "is_active": true
+  },
+  {
+    "id": "7504112002",
+    "district_id": "750411",
+    "code": "7504112002",
+    "name": "Bukit Harapan",
+    "is_active": true
+  },
+  {
+    "id": "7504112003",
+    "district_id": "750411",
+    "code": "7504112003",
+    "name": "Bohusami",
+    "is_active": true
+  },
+  {
+    "id": "7504112004",
+    "district_id": "750411",
+    "code": "7504112004",
+    "name": "Lembah Permai",
+    "is_active": true
+  },
+  {
+    "id": "7504112005",
+    "district_id": "750411",
+    "code": "7504112005",
+    "name": "Limbula",
+    "is_active": true
+  },
+  {
+    "id": "7504112006",
+    "district_id": "750411",
+    "code": "7504112006",
+    "name": "Yipilo",
+    "is_active": true
+  },
+  {
+    "id": "7504112007",
+    "district_id": "750411",
+    "code": "7504112007",
+    "name": "Tuweya",
+    "is_active": true
+  },
+  {
+    "id": "7504122001",
+    "district_id": "750412",
+    "code": "7504122001",
+    "name": "Milangodaa",
+    "is_active": true
+  },
+  {
+    "id": "7504122002",
+    "district_id": "750412",
+    "code": "7504122002",
+    "name": "Londoun",
+    "is_active": true
+  },
+  {
+    "id": "7504122003",
+    "district_id": "750412",
+    "code": "7504122003",
+    "name": "Marisa",
+    "is_active": true
+  },
+  {
+    "id": "7504122004",
+    "district_id": "750412",
+    "code": "7504122004",
+    "name": "Tahele",
+    "is_active": true
+  },
+  {
+    "id": "7504122005",
+    "district_id": "750412",
+    "code": "7504122005",
+    "name": "Bunto",
+    "is_active": true
+  },
+  {
+    "id": "7504122006",
+    "district_id": "750412",
+    "code": "7504122006",
+    "name": "Maleo",
+    "is_active": true
+  },
+  {
+    "id": "7504122007",
+    "district_id": "750412",
+    "code": "7504122007",
+    "name": "Kelapa Lima",
+    "is_active": true
+  },
+  {
+    "id": "7504132001",
+    "district_id": "750413",
+    "code": "7504132001",
+    "name": "Dudewulo",
+    "is_active": true
+  },
+  {
+    "id": "7504132002",
+    "district_id": "750413",
+    "code": "7504132002",
+    "name": "Tunas Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7504132003",
+    "district_id": "750413",
+    "code": "7504132003",
+    "name": "Padengo",
+    "is_active": true
+  },
+  {
+    "id": "7504132004",
+    "district_id": "750413",
+    "code": "7504132004",
+    "name": "Molosipat",
+    "is_active": true
+  },
+  {
+    "id": "7504132005",
+    "district_id": "750413",
+    "code": "7504132005",
+    "name": "Butungale",
+    "is_active": true
+  },
+  {
+    "id": "7504132006",
+    "district_id": "750413",
+    "code": "7504132006",
+    "name": "Persatuan",
+    "is_active": true
+  },
+  {
+    "id": "7504132007",
+    "district_id": "750413",
+    "code": "7504132007",
+    "name": "Molosipat Utara",
+    "is_active": true
+  },
+  {
+    "id": "7505012003",
+    "district_id": "750501",
+    "code": "7505012003",
+    "name": "Imana",
+    "is_active": true
+  },
+  {
+    "id": "7505012004",
+    "district_id": "750501",
+    "code": "7505012004",
+    "name": "Bintana",
+    "is_active": true
+  },
+  {
+    "id": "7505012005",
+    "district_id": "750501",
+    "code": "7505012005",
+    "name": "Buata",
+    "is_active": true
+  },
+  {
+    "id": "7505012006",
+    "district_id": "750501",
+    "code": "7505012006",
+    "name": "Pinontoyonga",
+    "is_active": true
+  },
+  {
+    "id": "7505012007",
+    "district_id": "750501",
+    "code": "7505012007",
+    "name": "Monggupo",
+    "is_active": true
+  },
+  {
+    "id": "7505012008",
+    "district_id": "750501",
+    "code": "7505012008",
+    "name": "Kotajin",
+    "is_active": true
+  },
+  {
+    "id": "7505012011",
+    "district_id": "750501",
+    "code": "7505012011",
+    "name": "Ilomata",
+    "is_active": true
+  },
+  {
+    "id": "7505012013",
+    "district_id": "750501",
+    "code": "7505012013",
+    "name": "Iloheluma",
+    "is_active": true
+  },
+  {
+    "id": "7505012014",
+    "district_id": "750501",
+    "code": "7505012014",
+    "name": "Wapalo",
+    "is_active": true
+  },
+  {
+    "id": "7505012015",
+    "district_id": "750501",
+    "code": "7505012015",
+    "name": "Posono",
+    "is_active": true
+  },
+  {
+    "id": "7505012016",
+    "district_id": "750501",
+    "code": "7505012016",
+    "name": "Sigaso",
+    "is_active": true
+  },
+  {
+    "id": "7505012017",
+    "district_id": "750501",
+    "code": "7505012017",
+    "name": "Tombulilato",
+    "is_active": true
+  },
+  {
+    "id": "7505012018",
+    "district_id": "750501",
+    "code": "7505012018",
+    "name": "Kotajin Utara",
+    "is_active": true
+  },
+  {
+    "id": "7505012019",
+    "district_id": "750501",
+    "code": "7505012019",
+    "name": "Oluhuta",
+    "is_active": true
+  },
+  {
+    "id": "7505022001",
+    "district_id": "750502",
+    "code": "7505022001",
+    "name": "Pontolo",
+    "is_active": true
+  },
+  {
+    "id": "7505022002",
+    "district_id": "750502",
+    "code": "7505022002",
+    "name": "Molingkapoto",
+    "is_active": true
+  },
+  {
+    "id": "7505022003",
+    "district_id": "750502",
+    "code": "7505022003",
+    "name": "Leboto",
+    "is_active": true
+  },
+  {
+    "id": "7505022004",
+    "district_id": "750502",
+    "code": "7505022004",
+    "name": "Posso",
+    "is_active": true
+  },
+  {
+    "id": "7505022005",
+    "district_id": "750502",
+    "code": "7505022005",
+    "name": "Titidu",
+    "is_active": true
+  },
+  {
+    "id": "7505022006",
+    "district_id": "750502",
+    "code": "7505022006",
+    "name": "Moluo",
+    "is_active": true
+  },
+  {
+    "id": "7505022010",
+    "district_id": "750502",
+    "code": "7505022010",
+    "name": "Mootinelo",
+    "is_active": true
+  },
+  {
+    "id": "7505022011",
+    "district_id": "750502",
+    "code": "7505022011",
+    "name": "Bualemo",
+    "is_active": true
+  },
+  {
+    "id": "7505022013",
+    "district_id": "750502",
+    "code": "7505022013",
+    "name": "Bulalo",
+    "is_active": true
+  },
+  {
+    "id": "7505022017",
+    "district_id": "750502",
+    "code": "7505022017",
+    "name": "Katialada",
+    "is_active": true
+  },
+  {
+    "id": "7505022019",
+    "district_id": "750502",
+    "code": "7505022019",
+    "name": "Ombulodata",
+    "is_active": true
+  },
+  {
+    "id": "7505022021",
+    "district_id": "750502",
+    "code": "7505022021",
+    "name": "Alata Karya",
+    "is_active": true
+  },
+  {
+    "id": "7505022023",
+    "district_id": "750502",
+    "code": "7505022023",
+    "name": "Cisadane",
+    "is_active": true
+  },
+  {
+    "id": "7505022024",
+    "district_id": "750502",
+    "code": "7505022024",
+    "name": "Botuwombato",
+    "is_active": true
+  },
+  {
+    "id": "7505022025",
+    "district_id": "750502",
+    "code": "7505022025",
+    "name": "Botungobungo",
+    "is_active": true
+  },
+  {
+    "id": "7505022026",
+    "district_id": "750502",
+    "code": "7505022026",
+    "name": "Molingkapoto Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7505022030",
+    "district_id": "750502",
+    "code": "7505022030",
+    "name": "Pontolo Atas",
+    "is_active": true
+  },
+  {
+    "id": "7505022032",
+    "district_id": "750502",
+    "code": "7505022032",
+    "name": "Masuru",
+    "is_active": true
+  },
+  {
+    "id": "7505032001",
+    "district_id": "750503",
+    "code": "7505032001",
+    "name": "Ilangata",
+    "is_active": true
+  },
+  {
+    "id": "7505032002",
+    "district_id": "750503",
+    "code": "7505032002",
+    "name": "Tolongio",
+    "is_active": true
+  },
+  {
+    "id": "7505032006",
+    "district_id": "750503",
+    "code": "7505032006",
+    "name": "Tolango",
+    "is_active": true
+  },
+  {
+    "id": "7505032007",
+    "district_id": "750503",
+    "code": "7505032007",
+    "name": "Popalo",
+    "is_active": true
+  },
+  {
+    "id": "7505032008",
+    "district_id": "750503",
+    "code": "7505032008",
+    "name": "Dudepo",
+    "is_active": true
+  },
+  {
+    "id": "7505032009",
+    "district_id": "750503",
+    "code": "7505032009",
+    "name": "Mootilango",
+    "is_active": true
+  },
+  {
+    "id": "7505032011",
+    "district_id": "750503",
+    "code": "7505032011",
+    "name": "Langge",
+    "is_active": true
+  },
+  {
+    "id": "7505032012",
+    "district_id": "750503",
+    "code": "7505032012",
+    "name": "Tutuwoto",
+    "is_active": true
+  },
+  {
+    "id": "7505032013",
+    "district_id": "750503",
+    "code": "7505032013",
+    "name": "Hiyalooile",
+    "is_active": true
+  },
+  {
+    "id": "7505032014",
+    "district_id": "750503",
+    "code": "7505032014",
+    "name": "Ibarat",
+    "is_active": true
+  },
+  {
+    "id": "7505032017",
+    "district_id": "750503",
+    "code": "7505032017",
+    "name": "Iloheluma",
+    "is_active": true
+  },
+  {
+    "id": "7505032021",
+    "district_id": "750503",
+    "code": "7505032021",
+    "name": "Ilodulunga",
+    "is_active": true
+  },
+  {
+    "id": "7505032023",
+    "district_id": "750503",
+    "code": "7505032023",
+    "name": "Putiana",
+    "is_active": true
+  },
+  {
+    "id": "7505032024",
+    "district_id": "750503",
+    "code": "7505032024",
+    "name": "Helumo",
+    "is_active": true
+  },
+  {
+    "id": "7505032025",
+    "district_id": "750503",
+    "code": "7505032025",
+    "name": "Datahu",
+    "is_active": true
+  },
+  {
+    "id": "7505042001",
+    "district_id": "750504",
+    "code": "7505042001",
+    "name": "Bulontiyo Timur",
+    "is_active": true
+  },
+  {
+    "id": "7505042002",
+    "district_id": "750504",
+    "code": "7505042002",
+    "name": "Bulontiyo Barat",
+    "is_active": true
+  },
+  {
+    "id": "7505042007",
+    "district_id": "750504",
+    "code": "7505042007",
+    "name": "Buloila",
+    "is_active": true
+  },
+  {
+    "id": "7505042009",
+    "district_id": "750504",
+    "code": "7505042009",
+    "name": "Kasia",
+    "is_active": true
+  },
+  {
+    "id": "7505042010",
+    "district_id": "750504",
+    "code": "7505042010",
+    "name": "Kikia",
+    "is_active": true
+  },
+  {
+    "id": "7505042012",
+    "district_id": "750504",
+    "code": "7505042012",
+    "name": "Tumba",
+    "is_active": true
+  },
+  {
+    "id": "7505042013",
+    "district_id": "750504",
+    "code": "7505042013",
+    "name": "Mebongo",
+    "is_active": true
+  },
+  {
+    "id": "7505042014",
+    "district_id": "750504",
+    "code": "7505042014",
+    "name": "Lelato",
+    "is_active": true
+  },
+  {
+    "id": "7505042016",
+    "district_id": "750504",
+    "code": "7505042016",
+    "name": "Pulohenti",
+    "is_active": true
+  },
+  {
+    "id": "7505042019",
+    "district_id": "750504",
+    "code": "7505042019",
+    "name": "Puncak Mandiri",
+    "is_active": true
+  },
+  {
+    "id": "7505042020",
+    "district_id": "750504",
+    "code": "7505042020",
+    "name": "Hutakalo",
+    "is_active": true
+  },
+  {
+    "id": "7505052001",
+    "district_id": "750505",
+    "code": "7505052001",
+    "name": "Tolinggula Tengah",
+    "is_active": true
+  },
+  {
+    "id": "7505052002",
+    "district_id": "750505",
+    "code": "7505052002",
+    "name": "Tolinggula Pantai",
+    "is_active": true
+  },
+  {
+    "id": "7505052003",
+    "district_id": "750505",
+    "code": "7505052003",
+    "name": "Tolinggula Ulu",
+    "is_active": true
+  },
+  {
+    "id": "7505052006",
+    "district_id": "750505",
+    "code": "7505052006",
+    "name": "Limbato",
+    "is_active": true
+  },
+  {
+    "id": "7505052007",
+    "district_id": "750505",
+    "code": "7505052007",
+    "name": "Papualangi",
+    "is_active": true
+  },
+  {
+    "id": "7505052008",
+    "district_id": "750505",
+    "code": "7505052008",
+    "name": "Molangga",
+    "is_active": true
+  },
+  {
+    "id": "7505052011",
+    "district_id": "750505",
+    "code": "7505052011",
+    "name": "Cempaka Putih",
+    "is_active": true
+  },
+  {
+    "id": "7505052014",
+    "district_id": "750505",
+    "code": "7505052014",
+    "name": "Tolite Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7505052017",
+    "district_id": "750505",
+    "code": "7505052017",
+    "name": "Ilomangga",
+    "is_active": true
+  },
+  {
+    "id": "7505052018",
+    "district_id": "750505",
+    "code": "7505052018",
+    "name": "Ilotunggula",
+    "is_active": true
+  },
+  {
+    "id": "7505062001",
+    "district_id": "750506",
+    "code": "7505062001",
+    "name": "Gentuma",
+    "is_active": true
+  },
+  {
+    "id": "7505062002",
+    "district_id": "750506",
+    "code": "7505062002",
+    "name": "Dumolodo",
+    "is_active": true
+  },
+  {
+    "id": "7505062003",
+    "district_id": "750506",
+    "code": "7505062003",
+    "name": "Molonggota",
+    "is_active": true
+  },
+  {
+    "id": "7505062004",
+    "district_id": "750506",
+    "code": "7505062004",
+    "name": "Ipilo",
+    "is_active": true
+  },
+  {
+    "id": "7505062005",
+    "district_id": "750506",
+    "code": "7505062005",
+    "name": "Langke",
+    "is_active": true
+  },
+  {
+    "id": "7505062006",
+    "district_id": "750506",
+    "code": "7505062006",
+    "name": "Pasalae",
+    "is_active": true
+  },
+  {
+    "id": "7505062007",
+    "district_id": "750506",
+    "code": "7505062007",
+    "name": "Nanati Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7505062008",
+    "district_id": "750506",
+    "code": "7505062008",
+    "name": "Ketapang",
+    "is_active": true
+  },
+  {
+    "id": "7505062009",
+    "district_id": "750506",
+    "code": "7505062009",
+    "name": "Motomingo",
+    "is_active": true
+  },
+  {
+    "id": "7505062010",
+    "district_id": "750506",
+    "code": "7505062010",
+    "name": "Durian",
+    "is_active": true
+  },
+  {
+    "id": "7505062011",
+    "district_id": "750506",
+    "code": "7505062011",
+    "name": "Bohusami",
+    "is_active": true
+  },
+  {
+    "id": "7505072001",
+    "district_id": "750507",
+    "code": "7505072001",
+    "name": "Dambalo",
+    "is_active": true
+  },
+  {
+    "id": "7505072002",
+    "district_id": "750507",
+    "code": "7505072002",
+    "name": "Milango",
+    "is_active": true
+  },
+  {
+    "id": "7505072003",
+    "district_id": "750507",
+    "code": "7505072003",
+    "name": "Jembatan Merah",
+    "is_active": true
+  },
+  {
+    "id": "7505072004",
+    "district_id": "750507",
+    "code": "7505072004",
+    "name": "Bubode",
+    "is_active": true
+  },
+  {
+    "id": "7505072005",
+    "district_id": "750507",
+    "code": "7505072005",
+    "name": "Leyao",
+    "is_active": true
+  },
+  {
+    "id": "7505072006",
+    "district_id": "750507",
+    "code": "7505072006",
+    "name": "Molantadu",
+    "is_active": true
+  },
+  {
+    "id": "7505072007",
+    "district_id": "750507",
+    "code": "7505072007",
+    "name": "Huidu Melito",
+    "is_active": true
+  },
+  {
+    "id": "7505072008",
+    "district_id": "750507",
+    "code": "7505072008",
+    "name": "Bulango Raya",
+    "is_active": true
+  },
+  {
+    "id": "7505072009",
+    "district_id": "750507",
+    "code": "7505072009",
+    "name": "Tanjung Karang",
+    "is_active": true
+  },
+  {
+    "id": "7505072010",
+    "district_id": "750507",
+    "code": "7505072010",
+    "name": "Mutiara Laut",
+    "is_active": true
+  },
+  {
+    "id": "7505082001",
+    "district_id": "750508",
+    "code": "7505082001",
+    "name": "Ponelo",
+    "is_active": true
+  },
+  {
+    "id": "7505082002",
+    "district_id": "750508",
+    "code": "7505082002",
+    "name": "Malambe",
+    "is_active": true
+  },
+  {
+    "id": "7505082003",
+    "district_id": "750508",
+    "code": "7505082003",
+    "name": "Otiola",
+    "is_active": true
+  },
+  {
+    "id": "7505082004",
+    "district_id": "750508",
+    "code": "7505082004",
+    "name": "Tihengo",
+    "is_active": true
+  },
+  {
+    "id": "7505092001",
+    "district_id": "750509",
+    "code": "7505092001",
+    "name": "Monano",
+    "is_active": true
+  },
+  {
+    "id": "7505092002",
+    "district_id": "750509",
+    "code": "7505092002",
+    "name": "Tudi",
+    "is_active": true
+  },
+  {
+    "id": "7505092003",
+    "district_id": "750509",
+    "code": "7505092003",
+    "name": "Monas",
+    "is_active": true
+  },
+  {
+    "id": "7505092004",
+    "district_id": "750509",
+    "code": "7505092004",
+    "name": "Dunu",
+    "is_active": true
+  },
+  {
+    "id": "7505092005",
+    "district_id": "750509",
+    "code": "7505092005",
+    "name": "Garapia",
+    "is_active": true
+  },
+  {
+    "id": "7505092006",
+    "district_id": "750509",
+    "code": "7505092006",
+    "name": "Sogu",
+    "is_active": true
+  },
+  {
+    "id": "7505092007",
+    "district_id": "750509",
+    "code": "7505092007",
+    "name": "Pilohulata",
+    "is_active": true
+  },
+  {
+    "id": "7505092008",
+    "district_id": "750509",
+    "code": "7505092008",
+    "name": "Mokonowu",
+    "is_active": true
+  },
+  {
+    "id": "7505092009",
+    "district_id": "750509",
+    "code": "7505092009",
+    "name": "Tolitehuyu",
+    "is_active": true
+  },
+  {
+    "id": "7505092010",
+    "district_id": "750509",
+    "code": "7505092010",
+    "name": "Zuriyati",
+    "is_active": true
+  },
+  {
+    "id": "7505102001",
+    "district_id": "750510",
+    "code": "7505102001",
+    "name": "Biau",
+    "is_active": true
+  },
+  {
+    "id": "7505102002",
+    "district_id": "750510",
+    "code": "7505102002",
+    "name": "Omuto",
+    "is_active": true
+  },
+  {
+    "id": "7505102003",
+    "district_id": "750510",
+    "code": "7505102003",
+    "name": "Luhuto",
+    "is_active": true
+  },
+  {
+    "id": "7505102004",
+    "district_id": "750510",
+    "code": "7505102004",
+    "name": "Windu",
+    "is_active": true
+  },
+  {
+    "id": "7505102005",
+    "district_id": "750510",
+    "code": "7505102005",
+    "name": "Topi",
+    "is_active": true
+  },
+  {
+    "id": "7505102006",
+    "district_id": "750510",
+    "code": "7505102006",
+    "name": "Sembihingan",
+    "is_active": true
+  },
+  {
+    "id": "7505102007",
+    "district_id": "750510",
+    "code": "7505102007",
+    "name": "Didingga",
+    "is_active": true
+  },
+  {
+    "id": "7505102008",
+    "district_id": "750510",
+    "code": "7505102008",
+    "name": "Bualo",
+    "is_active": true
+  },
+  {
+    "id": "7505102009",
+    "district_id": "750510",
+    "code": "7505102009",
+    "name": "Potanga",
+    "is_active": true
+  },
+  {
+    "id": "7505102010",
+    "district_id": "750510",
+    "code": "7505102010",
+    "name": "Bohulo",
+    "is_active": true
+  },
+  {
+    "id": "7505112001",
+    "district_id": "750511",
+    "code": "7505112001",
+    "name": "Deme i",
+    "is_active": true
+  },
+  {
+    "id": "7505112002",
+    "district_id": "750511",
+    "code": "7505112002",
+    "name": "Buluwatu",
+    "is_active": true
+  },
+  {
+    "id": "7505112003",
+    "district_id": "750511",
+    "code": "7505112003",
+    "name": "Dulukapa",
+    "is_active": true
+  },
+  {
+    "id": "7505112004",
+    "district_id": "750511",
+    "code": "7505112004",
+    "name": "Deme II",
+    "is_active": true
+  },
+  {
+    "id": "7505112005",
+    "district_id": "750511",
+    "code": "7505112005",
+    "name": "Buladu",
+    "is_active": true
+  },
+  {
+    "id": "7505112006",
+    "district_id": "750511",
+    "code": "7505112006",
+    "name": "Hulawa",
+    "is_active": true
+  },
+  {
+    "id": "7505112007",
+    "district_id": "750511",
+    "code": "7505112007",
+    "name": "Wubudu",
+    "is_active": true
+  },
+  {
+    "id": "7505112008",
+    "district_id": "750511",
+    "code": "7505112008",
+    "name": "Bubalango",
+    "is_active": true
+  },
+  {
+    "id": "7505112009",
+    "district_id": "750511",
+    "code": "7505112009",
+    "name": "Motihelumo",
+    "is_active": true
+  },
+  {
+    "id": "7505112010",
+    "district_id": "750511",
+    "code": "7505112010",
+    "name": "Koluwoka",
+    "is_active": true
+  },
+  {
+    "id": "7571011001",
+    "district_id": "757101",
+    "code": "7571011001",
+    "name": "Dembe I",
+    "is_active": true
+  },
+  {
+    "id": "7571011002",
+    "district_id": "757101",
+    "code": "7571011002",
+    "name": "Lekobalo",
+    "is_active": true
+  },
+  {
+    "id": "7571011003",
+    "district_id": "757101",
+    "code": "7571011003",
+    "name": "Pilolodaa",
+    "is_active": true
+  },
+  {
+    "id": "7571011004",
+    "district_id": "757101",
+    "code": "7571011004",
+    "name": "Buliide",
+    "is_active": true
+  },
+  {
+    "id": "7571011005",
+    "district_id": "757101",
+    "code": "7571011005",
+    "name": "Tenilo",
+    "is_active": true
+  },
+  {
+    "id": "7571011006",
+    "district_id": "757101",
+    "code": "7571011006",
+    "name": "Molosipat W",
+    "is_active": true
+  },
+  {
+    "id": "7571011008",
+    "district_id": "757101",
+    "code": "7571011008",
+    "name": "Buladu",
+    "is_active": true
+  },
+  {
+    "id": "7571021010",
+    "district_id": "757102",
+    "code": "7571021010",
+    "name": "Biawao",
+    "is_active": true
+  },
+  {
+    "id": "7571021012",
+    "district_id": "757102",
+    "code": "7571021012",
+    "name": "Biawu",
+    "is_active": true
+  },
+  {
+    "id": "7571021013",
+    "district_id": "757102",
+    "code": "7571021013",
+    "name": "Limba B",
+    "is_active": true
+  },
+  {
+    "id": "7571021019",
+    "district_id": "757102",
+    "code": "7571021019",
+    "name": "Limba U I",
+    "is_active": true
+  },
+  {
+    "id": "7571021020",
+    "district_id": "757102",
+    "code": "7571021020",
+    "name": "Limba U II",
+    "is_active": true
+  },
+  {
+    "id": "7571031003",
+    "district_id": "757103",
+    "code": "7571031003",
+    "name": "Dembe II",
+    "is_active": true
+  },
+  {
+    "id": "7571031004",
+    "district_id": "757103",
+    "code": "7571031004",
+    "name": "Wongkaditi Timur",
+    "is_active": true
+  },
+  {
+    "id": "7571031005",
+    "district_id": "757103",
+    "code": "7571031005",
+    "name": "Wongkaditi Barat",
+    "is_active": true
+  },
+  {
+    "id": "7571031010",
+    "district_id": "757103",
+    "code": "7571031010",
+    "name": "Dulomo Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7571031014",
+    "district_id": "757103",
+    "code": "7571031014",
+    "name": "Dulomo Utara",
+    "is_active": true
+  },
+  {
+    "id": "7571031015",
+    "district_id": "757103",
+    "code": "7571031015",
+    "name": "Dembe Jaya",
+    "is_active": true
+  },
+  {
+    "id": "7571041001",
+    "district_id": "757104",
+    "code": "7571041001",
+    "name": "Huangobotu",
+    "is_active": true
+  },
+  {
+    "id": "7571041002",
+    "district_id": "757104",
+    "code": "7571041002",
+    "name": "Libuo",
+    "is_active": true
+  },
+  {
+    "id": "7571041003",
+    "district_id": "757104",
+    "code": "7571041003",
+    "name": "Tomulabutao",
+    "is_active": true
+  },
+  {
+    "id": "7571041004",
+    "district_id": "757104",
+    "code": "7571041004",
+    "name": "Tuladenggi",
+    "is_active": true
+  },
+  {
+    "id": "7571041005",
+    "district_id": "757104",
+    "code": "7571041005",
+    "name": "Tomulabutao Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7571051003",
+    "district_id": "757105",
+    "code": "7571051003",
+    "name": "Heledulaa Utara",
+    "is_active": true
+  },
+  {
+    "id": "7571051004",
+    "district_id": "757105",
+    "code": "7571051004",
+    "name": "Heledulaa Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7571051005",
+    "district_id": "757105",
+    "code": "7571051005",
+    "name": "Ipilo",
+    "is_active": true
+  },
+  {
+    "id": "7571051008",
+    "district_id": "757105",
+    "code": "7571051008",
+    "name": "Moodu",
+    "is_active": true
+  },
+  {
+    "id": "7571051009",
+    "district_id": "757105",
+    "code": "7571051009",
+    "name": "Padebuolo",
+    "is_active": true
+  },
+  {
+    "id": "7571051011",
+    "district_id": "757105",
+    "code": "7571051011",
+    "name": "Tamalate",
+    "is_active": true
+  },
+  {
+    "id": "7571061001",
+    "district_id": "757106",
+    "code": "7571061001",
+    "name": "Wumialo",
+    "is_active": true
+  },
+  {
+    "id": "7571061002",
+    "district_id": "757106",
+    "code": "7571061002",
+    "name": "Dulalowo",
+    "is_active": true
+  },
+  {
+    "id": "7571061003",
+    "district_id": "757106",
+    "code": "7571061003",
+    "name": "Liluwo",
+    "is_active": true
+  },
+  {
+    "id": "7571061004",
+    "district_id": "757106",
+    "code": "7571061004",
+    "name": "Pulubala",
+    "is_active": true
+  },
+  {
+    "id": "7571061005",
+    "district_id": "757106",
+    "code": "7571061005",
+    "name": "Paguyaman",
+    "is_active": true
+  },
+  {
+    "id": "7571061006",
+    "district_id": "757106",
+    "code": "7571061006",
+    "name": "Dulalowo Timur",
+    "is_active": true
+  },
+  {
+    "id": "7571071001",
+    "district_id": "757107",
+    "code": "7571071001",
+    "name": "Tanggikiki",
+    "is_active": true
+  },
+  {
+    "id": "7571071002",
+    "district_id": "757107",
+    "code": "7571071002",
+    "name": "Tapa",
+    "is_active": true
+  },
+  {
+    "id": "7571071003",
+    "district_id": "757107",
+    "code": "7571071003",
+    "name": "Bulotadaa Barat",
+    "is_active": true
+  },
+  {
+    "id": "7571071004",
+    "district_id": "757107",
+    "code": "7571071004",
+    "name": "Bulotadaa Timur",
+    "is_active": true
+  },
+  {
+    "id": "7571071005",
+    "district_id": "757107",
+    "code": "7571071005",
+    "name": "Molosipat U",
+    "is_active": true
+  },
+  {
+    "id": "7571081001",
+    "district_id": "757108",
+    "code": "7571081001",
+    "name": "Leato Utara",
+    "is_active": true
+  },
+  {
+    "id": "7571081002",
+    "district_id": "757108",
+    "code": "7571081002",
+    "name": "Leato Selatan",
+    "is_active": true
+  },
+  {
+    "id": "7571081003",
+    "district_id": "757108",
+    "code": "7571081003",
+    "name": "Talumolo",
+    "is_active": true
+  },
+  {
+    "id": "7571081004",
+    "district_id": "757108",
+    "code": "7571081004",
+    "name": "Botu",
+    "is_active": true
+  },
+  {
+    "id": "7571081005",
+    "district_id": "757108",
+    "code": "7571081005",
+    "name": "Bugis",
+    "is_active": true
+  },
+  {
+    "id": "7571091001",
+    "district_id": "757109",
+    "code": "7571091001",
+    "name": "Tanjung Kramat",
+    "is_active": true
+  },
+  {
+    "id": "7571091002",
+    "district_id": "757109",
+    "code": "7571091002",
+    "name": "Pohe",
+    "is_active": true
+  },
+  {
+    "id": "7571091003",
+    "district_id": "757109",
+    "code": "7571091003",
+    "name": "Tenda",
+    "is_active": true
+  },
+  {
+    "id": "7571091004",
+    "district_id": "757109",
+    "code": "7571091004",
+    "name": "Donggala",
+    "is_active": true
+  },
+  {
+    "id": "7571091005",
+    "district_id": "757109",
+    "code": "7571091005",
+    "name": "Siendeng",
+    "is_active": true
+  }
+]

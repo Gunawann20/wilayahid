@@ -1,0 +1,5014 @@
+[
+  {
+    "id": "5101011006",
+    "district_id": "510101",
+    "code": "5101011006",
+    "name": "Baler Bale Agung",
+    "is_active": true
+  },
+  {
+    "id": "5101011008",
+    "district_id": "510101",
+    "code": "5101011008",
+    "name": "Banjar Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5101011013",
+    "district_id": "510101",
+    "code": "5101011013",
+    "name": "Lelateng",
+    "is_active": true
+  },
+  {
+    "id": "5101011014",
+    "district_id": "510101",
+    "code": "5101011014",
+    "name": "Loloan Barat",
+    "is_active": true
+  },
+  {
+    "id": "5101012001",
+    "district_id": "510101",
+    "code": "5101012001",
+    "name": "Cupel",
+    "is_active": true
+  },
+  {
+    "id": "5101012002",
+    "district_id": "510101",
+    "code": "5101012002",
+    "name": "Baluk",
+    "is_active": true
+  },
+  {
+    "id": "5101012003",
+    "district_id": "510101",
+    "code": "5101012003",
+    "name": "Banyubiru",
+    "is_active": true
+  },
+  {
+    "id": "5101012004",
+    "district_id": "510101",
+    "code": "5101012004",
+    "name": "Kaliakah",
+    "is_active": true
+  },
+  {
+    "id": "5101012005",
+    "district_id": "510101",
+    "code": "5101012005",
+    "name": "Berangbang",
+    "is_active": true
+  },
+  {
+    "id": "5101012009",
+    "district_id": "510101",
+    "code": "5101012009",
+    "name": "Tegal Badeng Timur",
+    "is_active": true
+  },
+  {
+    "id": "5101012010",
+    "district_id": "510101",
+    "code": "5101012010",
+    "name": "Tegal Badeng Barat",
+    "is_active": true
+  },
+  {
+    "id": "5101012011",
+    "district_id": "510101",
+    "code": "5101012011",
+    "name": "Pengambengan",
+    "is_active": true
+  },
+  {
+    "id": "5101021006",
+    "district_id": "510102",
+    "code": "5101021006",
+    "name": "Tegalcangkring",
+    "is_active": true
+  },
+  {
+    "id": "5101022001",
+    "district_id": "510102",
+    "code": "5101022001",
+    "name": "Mendoyo Dauh Tukad",
+    "is_active": true
+  },
+  {
+    "id": "5101022002",
+    "district_id": "510102",
+    "code": "5101022002",
+    "name": "Pohsanten",
+    "is_active": true
+  },
+  {
+    "id": "5101022003",
+    "district_id": "510102",
+    "code": "5101022003",
+    "name": "Mendoyo Dangin Tukad",
+    "is_active": true
+  },
+  {
+    "id": "5101022004",
+    "district_id": "510102",
+    "code": "5101022004",
+    "name": "Pergung",
+    "is_active": true
+  },
+  {
+    "id": "5101022005",
+    "district_id": "510102",
+    "code": "5101022005",
+    "name": "Delodberawah",
+    "is_active": true
+  },
+  {
+    "id": "5101022007",
+    "district_id": "510102",
+    "code": "5101022007",
+    "name": "Penyaringan",
+    "is_active": true
+  },
+  {
+    "id": "5101022008",
+    "district_id": "510102",
+    "code": "5101022008",
+    "name": "Yehembang",
+    "is_active": true
+  },
+  {
+    "id": "5101022009",
+    "district_id": "510102",
+    "code": "5101022009",
+    "name": "Yeh Sumbul",
+    "is_active": true
+  },
+  {
+    "id": "5101022010",
+    "district_id": "510102",
+    "code": "5101022010",
+    "name": "Yehembang Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5101022011",
+    "district_id": "510102",
+    "code": "5101022011",
+    "name": "Yehembang Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5101032001",
+    "district_id": "510103",
+    "code": "5101032001",
+    "name": "Medewi",
+    "is_active": true
+  },
+  {
+    "id": "5101032002",
+    "district_id": "510103",
+    "code": "5101032002",
+    "name": "Pulukan",
+    "is_active": true
+  },
+  {
+    "id": "5101032003",
+    "district_id": "510103",
+    "code": "5101032003",
+    "name": "Asahduren",
+    "is_active": true
+  },
+  {
+    "id": "5101032004",
+    "district_id": "510103",
+    "code": "5101032004",
+    "name": "Pekutatan",
+    "is_active": true
+  },
+  {
+    "id": "5101032005",
+    "district_id": "510103",
+    "code": "5101032005",
+    "name": "Pangyangan",
+    "is_active": true
+  },
+  {
+    "id": "5101032006",
+    "district_id": "510103",
+    "code": "5101032006",
+    "name": "Gumbrih",
+    "is_active": true
+  },
+  {
+    "id": "5101032007",
+    "district_id": "510103",
+    "code": "5101032007",
+    "name": "Manggissari",
+    "is_active": true
+  },
+  {
+    "id": "5101032008",
+    "district_id": "510103",
+    "code": "5101032008",
+    "name": "Pengeragoan",
+    "is_active": true
+  },
+  {
+    "id": "5101041001",
+    "district_id": "510104",
+    "code": "5101041001",
+    "name": "Gilimanuk",
+    "is_active": true
+  },
+  {
+    "id": "5101042002",
+    "district_id": "510104",
+    "code": "5101042002",
+    "name": "Melaya",
+    "is_active": true
+  },
+  {
+    "id": "5101042003",
+    "district_id": "510104",
+    "code": "5101042003",
+    "name": "Belimbingsari",
+    "is_active": true
+  },
+  {
+    "id": "5101042004",
+    "district_id": "510104",
+    "code": "5101042004",
+    "name": "Ekasari",
+    "is_active": true
+  },
+  {
+    "id": "5101042005",
+    "district_id": "510104",
+    "code": "5101042005",
+    "name": "Nusasari",
+    "is_active": true
+  },
+  {
+    "id": "5101042006",
+    "district_id": "510104",
+    "code": "5101042006",
+    "name": "Warnasari",
+    "is_active": true
+  },
+  {
+    "id": "5101042007",
+    "district_id": "510104",
+    "code": "5101042007",
+    "name": "Candikusuma",
+    "is_active": true
+  },
+  {
+    "id": "5101042008",
+    "district_id": "510104",
+    "code": "5101042008",
+    "name": "Tuwed",
+    "is_active": true
+  },
+  {
+    "id": "5101042009",
+    "district_id": "510104",
+    "code": "5101042009",
+    "name": "Tukadaya",
+    "is_active": true
+  },
+  {
+    "id": "5101042010",
+    "district_id": "510104",
+    "code": "5101042010",
+    "name": "Manistutu",
+    "is_active": true
+  },
+  {
+    "id": "5101051001",
+    "district_id": "510105",
+    "code": "5101051001",
+    "name": "Pendem",
+    "is_active": true
+  },
+  {
+    "id": "5101051003",
+    "district_id": "510105",
+    "code": "5101051003",
+    "name": "Loloan Timur",
+    "is_active": true
+  },
+  {
+    "id": "5101051005",
+    "district_id": "510105",
+    "code": "5101051005",
+    "name": "Dauhwaru",
+    "is_active": true
+  },
+  {
+    "id": "5101051009",
+    "district_id": "510105",
+    "code": "5101051009",
+    "name": "Sangkaragung",
+    "is_active": true
+  },
+  {
+    "id": "5101052002",
+    "district_id": "510105",
+    "code": "5101052002",
+    "name": "Perancak",
+    "is_active": true
+  },
+  {
+    "id": "5101052004",
+    "district_id": "510105",
+    "code": "5101052004",
+    "name": "Batu Agung",
+    "is_active": true
+  },
+  {
+    "id": "5101052006",
+    "district_id": "510105",
+    "code": "5101052006",
+    "name": "Budeng",
+    "is_active": true
+  },
+  {
+    "id": "5101052007",
+    "district_id": "510105",
+    "code": "5101052007",
+    "name": "Air Kuning",
+    "is_active": true
+  },
+  {
+    "id": "5101052008",
+    "district_id": "510105",
+    "code": "5101052008",
+    "name": "Yehkuning",
+    "is_active": true
+  },
+  {
+    "id": "5101052010",
+    "district_id": "510105",
+    "code": "5101052010",
+    "name": "Dangintukadaya",
+    "is_active": true
+  },
+  {
+    "id": "5102012001",
+    "district_id": "510201",
+    "code": "5102012001",
+    "name": "Bajera",
+    "is_active": true
+  },
+  {
+    "id": "5102012002",
+    "district_id": "510201",
+    "code": "5102012002",
+    "name": "Wanagiri",
+    "is_active": true
+  },
+  {
+    "id": "5102012003",
+    "district_id": "510201",
+    "code": "5102012003",
+    "name": "Pupuan Sawah",
+    "is_active": true
+  },
+  {
+    "id": "5102012004",
+    "district_id": "510201",
+    "code": "5102012004",
+    "name": "Berembeng",
+    "is_active": true
+  },
+  {
+    "id": "5102012005",
+    "district_id": "510201",
+    "code": "5102012005",
+    "name": "Selemadeg",
+    "is_active": true
+  },
+  {
+    "id": "5102012006",
+    "district_id": "510201",
+    "code": "5102012006",
+    "name": "Serampingan",
+    "is_active": true
+  },
+  {
+    "id": "5102012007",
+    "district_id": "510201",
+    "code": "5102012007",
+    "name": "Antap",
+    "is_active": true
+  },
+  {
+    "id": "5102012008",
+    "district_id": "510201",
+    "code": "5102012008",
+    "name": "Wanagiri Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5102012009",
+    "district_id": "510201",
+    "code": "5102012009",
+    "name": "Manikyang",
+    "is_active": true
+  },
+  {
+    "id": "5102012010",
+    "district_id": "510201",
+    "code": "5102012010",
+    "name": "Bajera Utara",
+    "is_active": true
+  },
+  {
+    "id": "5102022001",
+    "district_id": "510202",
+    "code": "5102022001",
+    "name": "Gunung Salak",
+    "is_active": true
+  },
+  {
+    "id": "5102022002",
+    "district_id": "510202",
+    "code": "5102022002",
+    "name": "Gadungan",
+    "is_active": true
+  },
+  {
+    "id": "5102022003",
+    "district_id": "510202",
+    "code": "5102022003",
+    "name": "Bantas",
+    "is_active": true
+  },
+  {
+    "id": "5102022004",
+    "district_id": "510202",
+    "code": "5102022004",
+    "name": "Mambang",
+    "is_active": true
+  },
+  {
+    "id": "5102022005",
+    "district_id": "510202",
+    "code": "5102022005",
+    "name": "Megati",
+    "is_active": true
+  },
+  {
+    "id": "5102022006",
+    "district_id": "510202",
+    "code": "5102022006",
+    "name": "Tangguntiti",
+    "is_active": true
+  },
+  {
+    "id": "5102022007",
+    "district_id": "510202",
+    "code": "5102022007",
+    "name": "Beraban",
+    "is_active": true
+  },
+  {
+    "id": "5102022008",
+    "district_id": "510202",
+    "code": "5102022008",
+    "name": "Tegal Mengkeb",
+    "is_active": true
+  },
+  {
+    "id": "5102022009",
+    "district_id": "510202",
+    "code": "5102022009",
+    "name": "Dalang",
+    "is_active": true
+  },
+  {
+    "id": "5102022010",
+    "district_id": "510202",
+    "code": "5102022010",
+    "name": "Gadungsari",
+    "is_active": true
+  },
+  {
+    "id": "5102032001",
+    "district_id": "510203",
+    "code": "5102032001",
+    "name": "Mundeh",
+    "is_active": true
+  },
+  {
+    "id": "5102032002",
+    "district_id": "510203",
+    "code": "5102032002",
+    "name": "Mundeh Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5102032003",
+    "district_id": "510203",
+    "code": "5102032003",
+    "name": "Lalanglinggah",
+    "is_active": true
+  },
+  {
+    "id": "5102032004",
+    "district_id": "510203",
+    "code": "5102032004",
+    "name": "Antosari",
+    "is_active": true
+  },
+  {
+    "id": "5102032005",
+    "district_id": "510203",
+    "code": "5102032005",
+    "name": "Lumbung",
+    "is_active": true
+  },
+  {
+    "id": "5102032006",
+    "district_id": "510203",
+    "code": "5102032006",
+    "name": "Lumbung Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5102032007",
+    "district_id": "510203",
+    "code": "5102032007",
+    "name": "Tiying Gading",
+    "is_active": true
+  },
+  {
+    "id": "5102032008",
+    "district_id": "510203",
+    "code": "5102032008",
+    "name": "Mundeh Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5102032009",
+    "district_id": "510203",
+    "code": "5102032009",
+    "name": "Angkah",
+    "is_active": true
+  },
+  {
+    "id": "5102032010",
+    "district_id": "510203",
+    "code": "5102032010",
+    "name": "Selabih",
+    "is_active": true
+  },
+  {
+    "id": "5102032011",
+    "district_id": "510203",
+    "code": "5102032011",
+    "name": "Bengkel Sari",
+    "is_active": true
+  },
+  {
+    "id": "5102042001",
+    "district_id": "510204",
+    "code": "5102042001",
+    "name": "Tibubiu",
+    "is_active": true
+  },
+  {
+    "id": "5102042002",
+    "district_id": "510204",
+    "code": "5102042002",
+    "name": "Kelating",
+    "is_active": true
+  },
+  {
+    "id": "5102042003",
+    "district_id": "510204",
+    "code": "5102042003",
+    "name": "Penarukan",
+    "is_active": true
+  },
+  {
+    "id": "5102042004",
+    "district_id": "510204",
+    "code": "5102042004",
+    "name": "Belumbang",
+    "is_active": true
+  },
+  {
+    "id": "5102042005",
+    "district_id": "510204",
+    "code": "5102042005",
+    "name": "Tista",
+    "is_active": true
+  },
+  {
+    "id": "5102042006",
+    "district_id": "510204",
+    "code": "5102042006",
+    "name": "Kerambitan",
+    "is_active": true
+  },
+  {
+    "id": "5102042007",
+    "district_id": "510204",
+    "code": "5102042007",
+    "name": "Pangkung Karung",
+    "is_active": true
+  },
+  {
+    "id": "5102042008",
+    "district_id": "510204",
+    "code": "5102042008",
+    "name": "Samsam",
+    "is_active": true
+  },
+  {
+    "id": "5102042009",
+    "district_id": "510204",
+    "code": "5102042009",
+    "name": "Kukuh",
+    "is_active": true
+  },
+  {
+    "id": "5102042010",
+    "district_id": "510204",
+    "code": "5102042010",
+    "name": "Baturiti",
+    "is_active": true
+  },
+  {
+    "id": "5102042011",
+    "district_id": "510204",
+    "code": "5102042011",
+    "name": "Meliling",
+    "is_active": true
+  },
+  {
+    "id": "5102042012",
+    "district_id": "510204",
+    "code": "5102042012",
+    "name": "Sembung Gede",
+    "is_active": true
+  },
+  {
+    "id": "5102042013",
+    "district_id": "510204",
+    "code": "5102042013",
+    "name": "Batuaji",
+    "is_active": true
+  },
+  {
+    "id": "5102042014",
+    "district_id": "510204",
+    "code": "5102042014",
+    "name": "Kesiut",
+    "is_active": true
+  },
+  {
+    "id": "5102042015",
+    "district_id": "510204",
+    "code": "5102042015",
+    "name": "Timpag",
+    "is_active": true
+  },
+  {
+    "id": "5102052001",
+    "district_id": "510205",
+    "code": "5102052001",
+    "name": "Sudimara",
+    "is_active": true
+  },
+  {
+    "id": "5102052002",
+    "district_id": "510205",
+    "code": "5102052002",
+    "name": "Gubug",
+    "is_active": true
+  },
+  {
+    "id": "5102052003",
+    "district_id": "510205",
+    "code": "5102052003",
+    "name": "Bongan",
+    "is_active": true
+  },
+  {
+    "id": "5102052004",
+    "district_id": "510205",
+    "code": "5102052004",
+    "name": "Delod Peken",
+    "is_active": true
+  },
+  {
+    "id": "5102052005",
+    "district_id": "510205",
+    "code": "5102052005",
+    "name": "Dauh Peken",
+    "is_active": true
+  },
+  {
+    "id": "5102052006",
+    "district_id": "510205",
+    "code": "5102052006",
+    "name": "Dajan Peken",
+    "is_active": true
+  },
+  {
+    "id": "5102052007",
+    "district_id": "510205",
+    "code": "5102052007",
+    "name": "Denbantas",
+    "is_active": true
+  },
+  {
+    "id": "5102052008",
+    "district_id": "510205",
+    "code": "5102052008",
+    "name": "Subamia",
+    "is_active": true
+  },
+  {
+    "id": "5102052009",
+    "district_id": "510205",
+    "code": "5102052009",
+    "name": "Wanasari",
+    "is_active": true
+  },
+  {
+    "id": "5102052010",
+    "district_id": "510205",
+    "code": "5102052010",
+    "name": "Tunjuk",
+    "is_active": true
+  },
+  {
+    "id": "5102052011",
+    "district_id": "510205",
+    "code": "5102052011",
+    "name": "Buahan",
+    "is_active": true
+  },
+  {
+    "id": "5102052012",
+    "district_id": "510205",
+    "code": "5102052012",
+    "name": "Sesandan",
+    "is_active": true
+  },
+  {
+    "id": "5102062001",
+    "district_id": "510206",
+    "code": "5102062001",
+    "name": "Bengkel",
+    "is_active": true
+  },
+  {
+    "id": "5102062002",
+    "district_id": "510206",
+    "code": "5102062002",
+    "name": "Pangkung Tibah",
+    "is_active": true
+  },
+  {
+    "id": "5102062003",
+    "district_id": "510206",
+    "code": "5102062003",
+    "name": "Belalang",
+    "is_active": true
+  },
+  {
+    "id": "5102062004",
+    "district_id": "510206",
+    "code": "5102062004",
+    "name": "Beraban",
+    "is_active": true
+  },
+  {
+    "id": "5102062005",
+    "district_id": "510206",
+    "code": "5102062005",
+    "name": "Buwit",
+    "is_active": true
+  },
+  {
+    "id": "5102062006",
+    "district_id": "510206",
+    "code": "5102062006",
+    "name": "Cepaka",
+    "is_active": true
+  },
+  {
+    "id": "5102062007",
+    "district_id": "510206",
+    "code": "5102062007",
+    "name": "Kaba-kaba",
+    "is_active": true
+  },
+  {
+    "id": "5102062008",
+    "district_id": "510206",
+    "code": "5102062008",
+    "name": "Nyambu",
+    "is_active": true
+  },
+  {
+    "id": "5102062009",
+    "district_id": "510206",
+    "code": "5102062009",
+    "name": "Pandak Bandung",
+    "is_active": true
+  },
+  {
+    "id": "5102062010",
+    "district_id": "510206",
+    "code": "5102062010",
+    "name": "Pandak Gede",
+    "is_active": true
+  },
+  {
+    "id": "5102062011",
+    "district_id": "510206",
+    "code": "5102062011",
+    "name": "Nyitdah",
+    "is_active": true
+  },
+  {
+    "id": "5102062012",
+    "district_id": "510206",
+    "code": "5102062012",
+    "name": "Pejaten",
+    "is_active": true
+  },
+  {
+    "id": "5102062013",
+    "district_id": "510206",
+    "code": "5102062013",
+    "name": "Kediri",
+    "is_active": true
+  },
+  {
+    "id": "5102062014",
+    "district_id": "510206",
+    "code": "5102062014",
+    "name": "Abian Tuwung",
+    "is_active": true
+  },
+  {
+    "id": "5102062015",
+    "district_id": "510206",
+    "code": "5102062015",
+    "name": "Banjar Anyar",
+    "is_active": true
+  },
+  {
+    "id": "5102072001",
+    "district_id": "510207",
+    "code": "5102072001",
+    "name": "Kukuh",
+    "is_active": true
+  },
+  {
+    "id": "5102072002",
+    "district_id": "510207",
+    "code": "5102072002",
+    "name": "Beringkit Belayu",
+    "is_active": true
+  },
+  {
+    "id": "5102072003",
+    "district_id": "510207",
+    "code": "5102072003",
+    "name": "Peken Belayu",
+    "is_active": true
+  },
+  {
+    "id": "5102072004",
+    "district_id": "510207",
+    "code": "5102072004",
+    "name": "Batannyuh",
+    "is_active": true
+  },
+  {
+    "id": "5102072005",
+    "district_id": "510207",
+    "code": "5102072005",
+    "name": "Tegaljadi",
+    "is_active": true
+  },
+  {
+    "id": "5102072006",
+    "district_id": "510207",
+    "code": "5102072006",
+    "name": "Kuwum",
+    "is_active": true
+  },
+  {
+    "id": "5102072007",
+    "district_id": "510207",
+    "code": "5102072007",
+    "name": "Selanbawak",
+    "is_active": true
+  },
+  {
+    "id": "5102072008",
+    "district_id": "510207",
+    "code": "5102072008",
+    "name": "Marga",
+    "is_active": true
+  },
+  {
+    "id": "5102072009",
+    "district_id": "510207",
+    "code": "5102072009",
+    "name": "Petiga",
+    "is_active": true
+  },
+  {
+    "id": "5102072010",
+    "district_id": "510207",
+    "code": "5102072010",
+    "name": "Cau Belayu",
+    "is_active": true
+  },
+  {
+    "id": "5102072011",
+    "district_id": "510207",
+    "code": "5102072011",
+    "name": "Tua",
+    "is_active": true
+  },
+  {
+    "id": "5102072012",
+    "district_id": "510207",
+    "code": "5102072012",
+    "name": "Payangan",
+    "is_active": true
+  },
+  {
+    "id": "5102072013",
+    "district_id": "510207",
+    "code": "5102072013",
+    "name": "Marga Dajan Puri",
+    "is_active": true
+  },
+  {
+    "id": "5102072014",
+    "district_id": "510207",
+    "code": "5102072014",
+    "name": "Marga Dauh Puri",
+    "is_active": true
+  },
+  {
+    "id": "5102072015",
+    "district_id": "510207",
+    "code": "5102072015",
+    "name": "Geluntung",
+    "is_active": true
+  },
+  {
+    "id": "5102072016",
+    "district_id": "510207",
+    "code": "5102072016",
+    "name": "Baru",
+    "is_active": true
+  },
+  {
+    "id": "5102082001",
+    "district_id": "510208",
+    "code": "5102082001",
+    "name": "Rejasa",
+    "is_active": true
+  },
+  {
+    "id": "5102082002",
+    "district_id": "510208",
+    "code": "5102082002",
+    "name": "Jegu",
+    "is_active": true
+  },
+  {
+    "id": "5102082003",
+    "district_id": "510208",
+    "code": "5102082003",
+    "name": "Riang Gede",
+    "is_active": true
+  },
+  {
+    "id": "5102082004",
+    "district_id": "510208",
+    "code": "5102082004",
+    "name": "Buruan",
+    "is_active": true
+  },
+  {
+    "id": "5102082005",
+    "district_id": "510208",
+    "code": "5102082005",
+    "name": "Biaung",
+    "is_active": true
+  },
+  {
+    "id": "5102082006",
+    "district_id": "510208",
+    "code": "5102082006",
+    "name": "Pitra",
+    "is_active": true
+  },
+  {
+    "id": "5102082007",
+    "district_id": "510208",
+    "code": "5102082007",
+    "name": "Penatahan",
+    "is_active": true
+  },
+  {
+    "id": "5102082008",
+    "district_id": "510208",
+    "code": "5102082008",
+    "name": "Tengkudak",
+    "is_active": true
+  },
+  {
+    "id": "5102082009",
+    "district_id": "510208",
+    "code": "5102082009",
+    "name": "Mengesta",
+    "is_active": true
+  },
+  {
+    "id": "5102082010",
+    "district_id": "510208",
+    "code": "5102082010",
+    "name": "Penebel",
+    "is_active": true
+  },
+  {
+    "id": "5102082011",
+    "district_id": "510208",
+    "code": "5102082011",
+    "name": "Babahan",
+    "is_active": true
+  },
+  {
+    "id": "5102082012",
+    "district_id": "510208",
+    "code": "5102082012",
+    "name": "Senganan",
+    "is_active": true
+  },
+  {
+    "id": "5102082013",
+    "district_id": "510208",
+    "code": "5102082013",
+    "name": "Jatiluwih",
+    "is_active": true
+  },
+  {
+    "id": "5102082014",
+    "district_id": "510208",
+    "code": "5102082014",
+    "name": "Wongaya Gede",
+    "is_active": true
+  },
+  {
+    "id": "5102082015",
+    "district_id": "510208",
+    "code": "5102082015",
+    "name": "Tajen",
+    "is_active": true
+  },
+  {
+    "id": "5102082016",
+    "district_id": "510208",
+    "code": "5102082016",
+    "name": "Tegallinggah",
+    "is_active": true
+  },
+  {
+    "id": "5102082017",
+    "district_id": "510208",
+    "code": "5102082017",
+    "name": "Pesagi",
+    "is_active": true
+  },
+  {
+    "id": "5102082018",
+    "district_id": "510208",
+    "code": "5102082018",
+    "name": "Sangketan",
+    "is_active": true
+  },
+  {
+    "id": "5102092001",
+    "district_id": "510209",
+    "code": "5102092001",
+    "name": "Perean",
+    "is_active": true
+  },
+  {
+    "id": "5102092002",
+    "district_id": "510209",
+    "code": "5102092002",
+    "name": "Luwus",
+    "is_active": true
+  },
+  {
+    "id": "5102092003",
+    "district_id": "510209",
+    "code": "5102092003",
+    "name": "Apuan",
+    "is_active": true
+  },
+  {
+    "id": "5102092004",
+    "district_id": "510209",
+    "code": "5102092004",
+    "name": "Angseri",
+    "is_active": true
+  },
+  {
+    "id": "5102092005",
+    "district_id": "510209",
+    "code": "5102092005",
+    "name": "Bangli",
+    "is_active": true
+  },
+  {
+    "id": "5102092006",
+    "district_id": "510209",
+    "code": "5102092006",
+    "name": "Baturiti",
+    "is_active": true
+  },
+  {
+    "id": "5102092007",
+    "district_id": "510209",
+    "code": "5102092007",
+    "name": "Antapan",
+    "is_active": true
+  },
+  {
+    "id": "5102092008",
+    "district_id": "510209",
+    "code": "5102092008",
+    "name": "Candikuning",
+    "is_active": true
+  },
+  {
+    "id": "5102092009",
+    "district_id": "510209",
+    "code": "5102092009",
+    "name": "Mekarsari",
+    "is_active": true
+  },
+  {
+    "id": "5102092010",
+    "district_id": "510209",
+    "code": "5102092010",
+    "name": "Batunya",
+    "is_active": true
+  },
+  {
+    "id": "5102092011",
+    "district_id": "510209",
+    "code": "5102092011",
+    "name": "Perean Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5102092012",
+    "district_id": "510209",
+    "code": "5102092012",
+    "name": "Perean Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5102102001",
+    "district_id": "510210",
+    "code": "5102102001",
+    "name": "Belimbing",
+    "is_active": true
+  },
+  {
+    "id": "5102102002",
+    "district_id": "510210",
+    "code": "5102102002",
+    "name": "Sanda",
+    "is_active": true
+  },
+  {
+    "id": "5102102003",
+    "district_id": "510210",
+    "code": "5102102003",
+    "name": "Batungsel",
+    "is_active": true
+  },
+  {
+    "id": "5102102004",
+    "district_id": "510210",
+    "code": "5102102004",
+    "name": "Kebon Padangan",
+    "is_active": true
+  },
+  {
+    "id": "5102102005",
+    "district_id": "510210",
+    "code": "5102102005",
+    "name": "Munduktemu",
+    "is_active": true
+  },
+  {
+    "id": "5102102006",
+    "district_id": "510210",
+    "code": "5102102006",
+    "name": "Pujungan",
+    "is_active": true
+  },
+  {
+    "id": "5102102007",
+    "district_id": "510210",
+    "code": "5102102007",
+    "name": "Pupuan",
+    "is_active": true
+  },
+  {
+    "id": "5102102008",
+    "district_id": "510210",
+    "code": "5102102008",
+    "name": "Bantiran",
+    "is_active": true
+  },
+  {
+    "id": "5102102009",
+    "district_id": "510210",
+    "code": "5102102009",
+    "name": "Padangan",
+    "is_active": true
+  },
+  {
+    "id": "5102102010",
+    "district_id": "510210",
+    "code": "5102102010",
+    "name": "Jelijih Punggang",
+    "is_active": true
+  },
+  {
+    "id": "5102102011",
+    "district_id": "510210",
+    "code": "5102102011",
+    "name": "Belatungan",
+    "is_active": true
+  },
+  {
+    "id": "5102102012",
+    "district_id": "510210",
+    "code": "5102102012",
+    "name": "Pajahan",
+    "is_active": true
+  },
+  {
+    "id": "5102102013",
+    "district_id": "510210",
+    "code": "5102102013",
+    "name": "Karyasari",
+    "is_active": true
+  },
+  {
+    "id": "5102102014",
+    "district_id": "510210",
+    "code": "5102102014",
+    "name": "Sai",
+    "is_active": true
+  },
+  {
+    "id": "5103011001",
+    "district_id": "510301",
+    "code": "5103011001",
+    "name": "Tuban",
+    "is_active": true
+  },
+  {
+    "id": "5103011002",
+    "district_id": "510301",
+    "code": "5103011002",
+    "name": "Kuta",
+    "is_active": true
+  },
+  {
+    "id": "5103011003",
+    "district_id": "510301",
+    "code": "5103011003",
+    "name": "Kedonganan",
+    "is_active": true
+  },
+  {
+    "id": "5103011004",
+    "district_id": "510301",
+    "code": "5103011004",
+    "name": "Legian",
+    "is_active": true
+  },
+  {
+    "id": "5103011005",
+    "district_id": "510301",
+    "code": "5103011005",
+    "name": "Seminyak",
+    "is_active": true
+  },
+  {
+    "id": "5103021004",
+    "district_id": "510302",
+    "code": "5103021004",
+    "name": "Kapal",
+    "is_active": true
+  },
+  {
+    "id": "5103021005",
+    "district_id": "510302",
+    "code": "5103021005",
+    "name": "Sempidi",
+    "is_active": true
+  },
+  {
+    "id": "5103021014",
+    "district_id": "510302",
+    "code": "5103021014",
+    "name": "Abianbase",
+    "is_active": true
+  },
+  {
+    "id": "5103021015",
+    "district_id": "510302",
+    "code": "5103021015",
+    "name": "Sading",
+    "is_active": true
+  },
+  {
+    "id": "5103021016",
+    "district_id": "510302",
+    "code": "5103021016",
+    "name": "Lukluk",
+    "is_active": true
+  },
+  {
+    "id": "5103022001",
+    "district_id": "510302",
+    "code": "5103022001",
+    "name": "Munggu",
+    "is_active": true
+  },
+  {
+    "id": "5103022002",
+    "district_id": "510302",
+    "code": "5103022002",
+    "name": "Buduk",
+    "is_active": true
+  },
+  {
+    "id": "5103022003",
+    "district_id": "510302",
+    "code": "5103022003",
+    "name": "Mengwitani",
+    "is_active": true
+  },
+  {
+    "id": "5103022006",
+    "district_id": "510302",
+    "code": "5103022006",
+    "name": "Penarungan",
+    "is_active": true
+  },
+  {
+    "id": "5103022007",
+    "district_id": "510302",
+    "code": "5103022007",
+    "name": "Sembung",
+    "is_active": true
+  },
+  {
+    "id": "5103022008",
+    "district_id": "510302",
+    "code": "5103022008",
+    "name": "Baha",
+    "is_active": true
+  },
+  {
+    "id": "5103022009",
+    "district_id": "510302",
+    "code": "5103022009",
+    "name": "Mengwi",
+    "is_active": true
+  },
+  {
+    "id": "5103022010",
+    "district_id": "510302",
+    "code": "5103022010",
+    "name": "Kekeran",
+    "is_active": true
+  },
+  {
+    "id": "5103022011",
+    "district_id": "510302",
+    "code": "5103022011",
+    "name": "Sobangan",
+    "is_active": true
+  },
+  {
+    "id": "5103022012",
+    "district_id": "510302",
+    "code": "5103022012",
+    "name": "Gulingan",
+    "is_active": true
+  },
+  {
+    "id": "5103022013",
+    "district_id": "510302",
+    "code": "5103022013",
+    "name": "Werdi Bhuwana",
+    "is_active": true
+  },
+  {
+    "id": "5103022017",
+    "district_id": "510302",
+    "code": "5103022017",
+    "name": "Cemagi",
+    "is_active": true
+  },
+  {
+    "id": "5103022018",
+    "district_id": "510302",
+    "code": "5103022018",
+    "name": "Pererenan",
+    "is_active": true
+  },
+  {
+    "id": "5103022019",
+    "district_id": "510302",
+    "code": "5103022019",
+    "name": "Tumbakbayuh",
+    "is_active": true
+  },
+  {
+    "id": "5103022020",
+    "district_id": "510302",
+    "code": "5103022020",
+    "name": "Kuwum",
+    "is_active": true
+  },
+  {
+    "id": "5103032001",
+    "district_id": "510303",
+    "code": "5103032001",
+    "name": "Darmasaba",
+    "is_active": true
+  },
+  {
+    "id": "5103032002",
+    "district_id": "510303",
+    "code": "5103032002",
+    "name": "Sibangkaja",
+    "is_active": true
+  },
+  {
+    "id": "5103032003",
+    "district_id": "510303",
+    "code": "5103032003",
+    "name": "Sibanggede",
+    "is_active": true
+  },
+  {
+    "id": "5103032004",
+    "district_id": "510303",
+    "code": "5103032004",
+    "name": "Jagapati",
+    "is_active": true
+  },
+  {
+    "id": "5103032005",
+    "district_id": "510303",
+    "code": "5103032005",
+    "name": "Angantaka",
+    "is_active": true
+  },
+  {
+    "id": "5103032006",
+    "district_id": "510303",
+    "code": "5103032006",
+    "name": "Sedang",
+    "is_active": true
+  },
+  {
+    "id": "5103032007",
+    "district_id": "510303",
+    "code": "5103032007",
+    "name": "Mambal",
+    "is_active": true
+  },
+  {
+    "id": "5103032008",
+    "district_id": "510303",
+    "code": "5103032008",
+    "name": "Abiansemal",
+    "is_active": true
+  },
+  {
+    "id": "5103032009",
+    "district_id": "510303",
+    "code": "5103032009",
+    "name": "Bongkasa",
+    "is_active": true
+  },
+  {
+    "id": "5103032010",
+    "district_id": "510303",
+    "code": "5103032010",
+    "name": "Taman",
+    "is_active": true
+  },
+  {
+    "id": "5103032011",
+    "district_id": "510303",
+    "code": "5103032011",
+    "name": "Blahkiuh",
+    "is_active": true
+  },
+  {
+    "id": "5103032012",
+    "district_id": "510303",
+    "code": "5103032012",
+    "name": "Ayunan",
+    "is_active": true
+  },
+  {
+    "id": "5103032013",
+    "district_id": "510303",
+    "code": "5103032013",
+    "name": "Sangeh",
+    "is_active": true
+  },
+  {
+    "id": "5103032014",
+    "district_id": "510303",
+    "code": "5103032014",
+    "name": "Punggul",
+    "is_active": true
+  },
+  {
+    "id": "5103032015",
+    "district_id": "510303",
+    "code": "5103032015",
+    "name": "Mekar Bhuwana",
+    "is_active": true
+  },
+  {
+    "id": "5103032016",
+    "district_id": "510303",
+    "code": "5103032016",
+    "name": "Abiansemal Dauh Yeh Cani",
+    "is_active": true
+  },
+  {
+    "id": "5103032017",
+    "district_id": "510303",
+    "code": "5103032017",
+    "name": "Selat",
+    "is_active": true
+  },
+  {
+    "id": "5103032018",
+    "district_id": "510303",
+    "code": "5103032018",
+    "name": "Bongkasa Pertiwi",
+    "is_active": true
+  },
+  {
+    "id": "5103042001",
+    "district_id": "510304",
+    "code": "5103042001",
+    "name": "Carangsari",
+    "is_active": true
+  },
+  {
+    "id": "5103042002",
+    "district_id": "510304",
+    "code": "5103042002",
+    "name": "Petang",
+    "is_active": true
+  },
+  {
+    "id": "5103042003",
+    "district_id": "510304",
+    "code": "5103042003",
+    "name": "Belok/Sidan",
+    "is_active": true
+  },
+  {
+    "id": "5103042004",
+    "district_id": "510304",
+    "code": "5103042004",
+    "name": "Pelaga",
+    "is_active": true
+  },
+  {
+    "id": "5103042005",
+    "district_id": "510304",
+    "code": "5103042005",
+    "name": "Getasan",
+    "is_active": true
+  },
+  {
+    "id": "5103042006",
+    "district_id": "510304",
+    "code": "5103042006",
+    "name": "Pangsan",
+    "is_active": true
+  },
+  {
+    "id": "5103042007",
+    "district_id": "510304",
+    "code": "5103042007",
+    "name": "Sulangai",
+    "is_active": true
+  },
+  {
+    "id": "5103051004",
+    "district_id": "510305",
+    "code": "5103051004",
+    "name": "Benoa",
+    "is_active": true
+  },
+  {
+    "id": "5103051005",
+    "district_id": "510305",
+    "code": "5103051005",
+    "name": "Tanjung Benoa",
+    "is_active": true
+  },
+  {
+    "id": "5103051006",
+    "district_id": "510305",
+    "code": "5103051006",
+    "name": "Jimbaran",
+    "is_active": true
+  },
+  {
+    "id": "5103052001",
+    "district_id": "510305",
+    "code": "5103052001",
+    "name": "Pecatu",
+    "is_active": true
+  },
+  {
+    "id": "5103052002",
+    "district_id": "510305",
+    "code": "5103052002",
+    "name": "Ungasan",
+    "is_active": true
+  },
+  {
+    "id": "5103052003",
+    "district_id": "510305",
+    "code": "5103052003",
+    "name": "Kutuh",
+    "is_active": true
+  },
+  {
+    "id": "5103061001",
+    "district_id": "510306",
+    "code": "5103061001",
+    "name": "Kerobokan Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5103061002",
+    "district_id": "510306",
+    "code": "5103061002",
+    "name": "Kerobokan",
+    "is_active": true
+  },
+  {
+    "id": "5103061003",
+    "district_id": "510306",
+    "code": "5103061003",
+    "name": "Kerobokan Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5103062004",
+    "district_id": "510306",
+    "code": "5103062004",
+    "name": "Tibubeneng",
+    "is_active": true
+  },
+  {
+    "id": "5103062005",
+    "district_id": "510306",
+    "code": "5103062005",
+    "name": "Canggu",
+    "is_active": true
+  },
+  {
+    "id": "5103062006",
+    "district_id": "510306",
+    "code": "5103062006",
+    "name": "Dalung",
+    "is_active": true
+  },
+  {
+    "id": "5104012001",
+    "district_id": "510401",
+    "code": "5104012001",
+    "name": "Batubulan",
+    "is_active": true
+  },
+  {
+    "id": "5104012002",
+    "district_id": "510401",
+    "code": "5104012002",
+    "name": "Ketewel",
+    "is_active": true
+  },
+  {
+    "id": "5104012003",
+    "district_id": "510401",
+    "code": "5104012003",
+    "name": "Guwang",
+    "is_active": true
+  },
+  {
+    "id": "5104012004",
+    "district_id": "510401",
+    "code": "5104012004",
+    "name": "Sukawati",
+    "is_active": true
+  },
+  {
+    "id": "5104012005",
+    "district_id": "510401",
+    "code": "5104012005",
+    "name": "Celuk",
+    "is_active": true
+  },
+  {
+    "id": "5104012006",
+    "district_id": "510401",
+    "code": "5104012006",
+    "name": "Singapadu",
+    "is_active": true
+  },
+  {
+    "id": "5104012007",
+    "district_id": "510401",
+    "code": "5104012007",
+    "name": "Batuan",
+    "is_active": true
+  },
+  {
+    "id": "5104012008",
+    "district_id": "510401",
+    "code": "5104012008",
+    "name": "Kemenuh",
+    "is_active": true
+  },
+  {
+    "id": "5104012009",
+    "district_id": "510401",
+    "code": "5104012009",
+    "name": "Batubulan Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5104012010",
+    "district_id": "510401",
+    "code": "5104012010",
+    "name": "Singapadu Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5104012011",
+    "district_id": "510401",
+    "code": "5104012011",
+    "name": "Singapadu Kaler",
+    "is_active": true
+  },
+  {
+    "id": "5104012012",
+    "district_id": "510401",
+    "code": "5104012012",
+    "name": "Batuan Kaler",
+    "is_active": true
+  },
+  {
+    "id": "5104022001",
+    "district_id": "510402",
+    "code": "5104022001",
+    "name": "Saba",
+    "is_active": true
+  },
+  {
+    "id": "5104022002",
+    "district_id": "510402",
+    "code": "5104022002",
+    "name": "Pering",
+    "is_active": true
+  },
+  {
+    "id": "5104022003",
+    "district_id": "510402",
+    "code": "5104022003",
+    "name": "Keramas",
+    "is_active": true
+  },
+  {
+    "id": "5104022004",
+    "district_id": "510402",
+    "code": "5104022004",
+    "name": "Belega",
+    "is_active": true
+  },
+  {
+    "id": "5104022005",
+    "district_id": "510402",
+    "code": "5104022005",
+    "name": "Blahbatuh",
+    "is_active": true
+  },
+  {
+    "id": "5104022006",
+    "district_id": "510402",
+    "code": "5104022006",
+    "name": "Buruan",
+    "is_active": true
+  },
+  {
+    "id": "5104022007",
+    "district_id": "510402",
+    "code": "5104022007",
+    "name": "Bedulu",
+    "is_active": true
+  },
+  {
+    "id": "5104022008",
+    "district_id": "510402",
+    "code": "5104022008",
+    "name": "Medahan",
+    "is_active": true
+  },
+  {
+    "id": "5104022009",
+    "district_id": "510402",
+    "code": "5104022009",
+    "name": "Bona",
+    "is_active": true
+  },
+  {
+    "id": "5104031003",
+    "district_id": "510403",
+    "code": "5104031003",
+    "name": "Samplangan",
+    "is_active": true
+  },
+  {
+    "id": "5104031005",
+    "district_id": "510403",
+    "code": "5104031005",
+    "name": "Abianbase",
+    "is_active": true
+  },
+  {
+    "id": "5104031006",
+    "district_id": "510403",
+    "code": "5104031006",
+    "name": "Gianyar",
+    "is_active": true
+  },
+  {
+    "id": "5104031007",
+    "district_id": "510403",
+    "code": "5104031007",
+    "name": "Bitera",
+    "is_active": true
+  },
+  {
+    "id": "5104031008",
+    "district_id": "510403",
+    "code": "5104031008",
+    "name": "Beng",
+    "is_active": true
+  },
+  {
+    "id": "5104032001",
+    "district_id": "510403",
+    "code": "5104032001",
+    "name": "Tulikup",
+    "is_active": true
+  },
+  {
+    "id": "5104032002",
+    "district_id": "510403",
+    "code": "5104032002",
+    "name": "Sidan",
+    "is_active": true
+  },
+  {
+    "id": "5104032004",
+    "district_id": "510403",
+    "code": "5104032004",
+    "name": "Lebih",
+    "is_active": true
+  },
+  {
+    "id": "5104032009",
+    "district_id": "510403",
+    "code": "5104032009",
+    "name": "Bakbakan",
+    "is_active": true
+  },
+  {
+    "id": "5104032010",
+    "district_id": "510403",
+    "code": "5104032010",
+    "name": "Siangan",
+    "is_active": true
+  },
+  {
+    "id": "5104032011",
+    "district_id": "510403",
+    "code": "5104032011",
+    "name": "Suwat",
+    "is_active": true
+  },
+  {
+    "id": "5104032012",
+    "district_id": "510403",
+    "code": "5104032012",
+    "name": "Petak",
+    "is_active": true
+  },
+  {
+    "id": "5104032013",
+    "district_id": "510403",
+    "code": "5104032013",
+    "name": "Serongga",
+    "is_active": true
+  },
+  {
+    "id": "5104032014",
+    "district_id": "510403",
+    "code": "5104032014",
+    "name": "Petak Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5104032015",
+    "district_id": "510403",
+    "code": "5104032015",
+    "name": "Temesi",
+    "is_active": true
+  },
+  {
+    "id": "5104032016",
+    "district_id": "510403",
+    "code": "5104032016",
+    "name": "Sumita",
+    "is_active": true
+  },
+  {
+    "id": "5104032017",
+    "district_id": "510403",
+    "code": "5104032017",
+    "name": "Tegal Tugu",
+    "is_active": true
+  },
+  {
+    "id": "5104042001",
+    "district_id": "510404",
+    "code": "5104042001",
+    "name": "Pejeng",
+    "is_active": true
+  },
+  {
+    "id": "5104042002",
+    "district_id": "510404",
+    "code": "5104042002",
+    "name": "Sanding",
+    "is_active": true
+  },
+  {
+    "id": "5104042003",
+    "district_id": "510404",
+    "code": "5104042003",
+    "name": "Tampaksiring",
+    "is_active": true
+  },
+  {
+    "id": "5104042004",
+    "district_id": "510404",
+    "code": "5104042004",
+    "name": "Manukaya",
+    "is_active": true
+  },
+  {
+    "id": "5104042005",
+    "district_id": "510404",
+    "code": "5104042005",
+    "name": "Pejeng Kawan",
+    "is_active": true
+  },
+  {
+    "id": "5104042006",
+    "district_id": "510404",
+    "code": "5104042006",
+    "name": "Pejeng Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5104042007",
+    "district_id": "510404",
+    "code": "5104042007",
+    "name": "Pejeng Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5104042008",
+    "district_id": "510404",
+    "code": "5104042008",
+    "name": "Pejeng Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5104051005",
+    "district_id": "510405",
+    "code": "5104051005",
+    "name": "Ubud",
+    "is_active": true
+  },
+  {
+    "id": "5104052001",
+    "district_id": "510405",
+    "code": "5104052001",
+    "name": "Lodtunduh",
+    "is_active": true
+  },
+  {
+    "id": "5104052002",
+    "district_id": "510405",
+    "code": "5104052002",
+    "name": "Mas",
+    "is_active": true
+  },
+  {
+    "id": "5104052003",
+    "district_id": "510405",
+    "code": "5104052003",
+    "name": "Singakerta",
+    "is_active": true
+  },
+  {
+    "id": "5104052004",
+    "district_id": "510405",
+    "code": "5104052004",
+    "name": "Kedewatan",
+    "is_active": true
+  },
+  {
+    "id": "5104052006",
+    "district_id": "510405",
+    "code": "5104052006",
+    "name": "Peliatan",
+    "is_active": true
+  },
+  {
+    "id": "5104052007",
+    "district_id": "510405",
+    "code": "5104052007",
+    "name": "Petulu",
+    "is_active": true
+  },
+  {
+    "id": "5104052008",
+    "district_id": "510405",
+    "code": "5104052008",
+    "name": "Sayan",
+    "is_active": true
+  },
+  {
+    "id": "5104062001",
+    "district_id": "510406",
+    "code": "5104062001",
+    "name": "Keliki",
+    "is_active": true
+  },
+  {
+    "id": "5104062002",
+    "district_id": "510406",
+    "code": "5104062002",
+    "name": "Tegallalang",
+    "is_active": true
+  },
+  {
+    "id": "5104062003",
+    "district_id": "510406",
+    "code": "5104062003",
+    "name": "Kenderan",
+    "is_active": true
+  },
+  {
+    "id": "5104062004",
+    "district_id": "510406",
+    "code": "5104062004",
+    "name": "Kedisan",
+    "is_active": true
+  },
+  {
+    "id": "5104062005",
+    "district_id": "510406",
+    "code": "5104062005",
+    "name": "Pupuan",
+    "is_active": true
+  },
+  {
+    "id": "5104062006",
+    "district_id": "510406",
+    "code": "5104062006",
+    "name": "Sebatu",
+    "is_active": true
+  },
+  {
+    "id": "5104062007",
+    "district_id": "510406",
+    "code": "5104062007",
+    "name": "Taro",
+    "is_active": true
+  },
+  {
+    "id": "5104072001",
+    "district_id": "510407",
+    "code": "5104072001",
+    "name": "Melinggih",
+    "is_active": true
+  },
+  {
+    "id": "5104072002",
+    "district_id": "510407",
+    "code": "5104072002",
+    "name": "Kelusa",
+    "is_active": true
+  },
+  {
+    "id": "5104072003",
+    "district_id": "510407",
+    "code": "5104072003",
+    "name": "Bukian",
+    "is_active": true
+  },
+  {
+    "id": "5104072004",
+    "district_id": "510407",
+    "code": "5104072004",
+    "name": "Puhu",
+    "is_active": true
+  },
+  {
+    "id": "5104072005",
+    "district_id": "510407",
+    "code": "5104072005",
+    "name": "Buahan",
+    "is_active": true
+  },
+  {
+    "id": "5104072006",
+    "district_id": "510407",
+    "code": "5104072006",
+    "name": "Kerta",
+    "is_active": true
+  },
+  {
+    "id": "5104072007",
+    "district_id": "510407",
+    "code": "5104072007",
+    "name": "Melinggih Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5104072008",
+    "district_id": "510407",
+    "code": "5104072008",
+    "name": "Buahan Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5104072009",
+    "district_id": "510407",
+    "code": "5104072009",
+    "name": "Bresela",
+    "is_active": true
+  },
+  {
+    "id": "5105012001",
+    "district_id": "510501",
+    "code": "5105012001",
+    "name": "Sakti",
+    "is_active": true
+  },
+  {
+    "id": "5105012002",
+    "district_id": "510501",
+    "code": "5105012002",
+    "name": "Batumadeg",
+    "is_active": true
+  },
+  {
+    "id": "5105012003",
+    "district_id": "510501",
+    "code": "5105012003",
+    "name": "Klumpu",
+    "is_active": true
+  },
+  {
+    "id": "5105012004",
+    "district_id": "510501",
+    "code": "5105012004",
+    "name": "Batukandik",
+    "is_active": true
+  },
+  {
+    "id": "5105012005",
+    "district_id": "510501",
+    "code": "5105012005",
+    "name": "Sekartaji",
+    "is_active": true
+  },
+  {
+    "id": "5105012006",
+    "district_id": "510501",
+    "code": "5105012006",
+    "name": "Tanglad",
+    "is_active": true
+  },
+  {
+    "id": "5105012007",
+    "district_id": "510501",
+    "code": "5105012007",
+    "name": "Suana",
+    "is_active": true
+  },
+  {
+    "id": "5105012008",
+    "district_id": "510501",
+    "code": "5105012008",
+    "name": "Batununggul",
+    "is_active": true
+  },
+  {
+    "id": "5105012009",
+    "district_id": "510501",
+    "code": "5105012009",
+    "name": "Kutampi",
+    "is_active": true
+  },
+  {
+    "id": "5105012010",
+    "district_id": "510501",
+    "code": "5105012010",
+    "name": "Ped",
+    "is_active": true
+  },
+  {
+    "id": "5105012011",
+    "district_id": "510501",
+    "code": "5105012011",
+    "name": "Kampung Toyapakeh",
+    "is_active": true
+  },
+  {
+    "id": "5105012012",
+    "district_id": "510501",
+    "code": "5105012012",
+    "name": "Lembongan",
+    "is_active": true
+  },
+  {
+    "id": "5105012013",
+    "district_id": "510501",
+    "code": "5105012013",
+    "name": "Jungutbatu",
+    "is_active": true
+  },
+  {
+    "id": "5105012014",
+    "district_id": "510501",
+    "code": "5105012014",
+    "name": "Pejukutan",
+    "is_active": true
+  },
+  {
+    "id": "5105012015",
+    "district_id": "510501",
+    "code": "5105012015",
+    "name": "Kutampi Kaler",
+    "is_active": true
+  },
+  {
+    "id": "5105012016",
+    "district_id": "510501",
+    "code": "5105012016",
+    "name": "Bunga Mekar",
+    "is_active": true
+  },
+  {
+    "id": "5105022001",
+    "district_id": "510502",
+    "code": "5105022001",
+    "name": "Negari",
+    "is_active": true
+  },
+  {
+    "id": "5105022002",
+    "district_id": "510502",
+    "code": "5105022002",
+    "name": "Takmung",
+    "is_active": true
+  },
+  {
+    "id": "5105022003",
+    "district_id": "510502",
+    "code": "5105022003",
+    "name": "Banjarangkan",
+    "is_active": true
+  },
+  {
+    "id": "5105022004",
+    "district_id": "510502",
+    "code": "5105022004",
+    "name": "Tusan",
+    "is_active": true
+  },
+  {
+    "id": "5105022005",
+    "district_id": "510502",
+    "code": "5105022005",
+    "name": "Bakas",
+    "is_active": true
+  },
+  {
+    "id": "5105022006",
+    "district_id": "510502",
+    "code": "5105022006",
+    "name": "Getakan",
+    "is_active": true
+  },
+  {
+    "id": "5105022007",
+    "district_id": "510502",
+    "code": "5105022007",
+    "name": "Tihingan",
+    "is_active": true
+  },
+  {
+    "id": "5105022008",
+    "district_id": "510502",
+    "code": "5105022008",
+    "name": "Aan",
+    "is_active": true
+  },
+  {
+    "id": "5105022009",
+    "district_id": "510502",
+    "code": "5105022009",
+    "name": "Nyalian",
+    "is_active": true
+  },
+  {
+    "id": "5105022010",
+    "district_id": "510502",
+    "code": "5105022010",
+    "name": "Bungbungan",
+    "is_active": true
+  },
+  {
+    "id": "5105022011",
+    "district_id": "510502",
+    "code": "5105022011",
+    "name": "Timuhun",
+    "is_active": true
+  },
+  {
+    "id": "5105022012",
+    "district_id": "510502",
+    "code": "5105022012",
+    "name": "Nyanglan",
+    "is_active": true
+  },
+  {
+    "id": "5105022013",
+    "district_id": "510502",
+    "code": "5105022013",
+    "name": "Tohpati",
+    "is_active": true
+  },
+  {
+    "id": "5105031008",
+    "district_id": "510503",
+    "code": "5105031008",
+    "name": "Semarapura Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5105031009",
+    "district_id": "510503",
+    "code": "5105031009",
+    "name": "Semarapura Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5105031010",
+    "district_id": "510503",
+    "code": "5105031010",
+    "name": "Semarapura Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5105031011",
+    "district_id": "510503",
+    "code": "5105031011",
+    "name": "Semarapura Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5105031012",
+    "district_id": "510503",
+    "code": "5105031012",
+    "name": "Semarapura Klod Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5105031013",
+    "district_id": "510503",
+    "code": "5105031013",
+    "name": "Semarapura Klod",
+    "is_active": true
+  },
+  {
+    "id": "5105032001",
+    "district_id": "510503",
+    "code": "5105032001",
+    "name": "Satra",
+    "is_active": true
+  },
+  {
+    "id": "5105032002",
+    "district_id": "510503",
+    "code": "5105032002",
+    "name": "Tojan",
+    "is_active": true
+  },
+  {
+    "id": "5105032003",
+    "district_id": "510503",
+    "code": "5105032003",
+    "name": "Gelgel",
+    "is_active": true
+  },
+  {
+    "id": "5105032004",
+    "district_id": "510503",
+    "code": "5105032004",
+    "name": "Kampung Gelgel",
+    "is_active": true
+  },
+  {
+    "id": "5105032005",
+    "district_id": "510503",
+    "code": "5105032005",
+    "name": "Jumpai",
+    "is_active": true
+  },
+  {
+    "id": "5105032006",
+    "district_id": "510503",
+    "code": "5105032006",
+    "name": "Tangkas",
+    "is_active": true
+  },
+  {
+    "id": "5105032007",
+    "district_id": "510503",
+    "code": "5105032007",
+    "name": "Kamasan",
+    "is_active": true
+  },
+  {
+    "id": "5105032014",
+    "district_id": "510503",
+    "code": "5105032014",
+    "name": "Akah",
+    "is_active": true
+  },
+  {
+    "id": "5105032015",
+    "district_id": "510503",
+    "code": "5105032015",
+    "name": "Manduang",
+    "is_active": true
+  },
+  {
+    "id": "5105032016",
+    "district_id": "510503",
+    "code": "5105032016",
+    "name": "Selat",
+    "is_active": true
+  },
+  {
+    "id": "5105032017",
+    "district_id": "510503",
+    "code": "5105032017",
+    "name": "Tegak",
+    "is_active": true
+  },
+  {
+    "id": "5105032018",
+    "district_id": "510503",
+    "code": "5105032018",
+    "name": "Selisihan",
+    "is_active": true
+  },
+  {
+    "id": "5105042001",
+    "district_id": "510504",
+    "code": "5105042001",
+    "name": "Paksebali",
+    "is_active": true
+  },
+  {
+    "id": "5105042002",
+    "district_id": "510504",
+    "code": "5105042002",
+    "name": "Sampalan Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5105042003",
+    "district_id": "510504",
+    "code": "5105042003",
+    "name": "Sampalan Klod",
+    "is_active": true
+  },
+  {
+    "id": "5105042004",
+    "district_id": "510504",
+    "code": "5105042004",
+    "name": "Sulang",
+    "is_active": true
+  },
+  {
+    "id": "5105042005",
+    "district_id": "510504",
+    "code": "5105042005",
+    "name": "Gunaksa",
+    "is_active": true
+  },
+  {
+    "id": "5105042006",
+    "district_id": "510504",
+    "code": "5105042006",
+    "name": "Kusamba",
+    "is_active": true
+  },
+  {
+    "id": "5105042007",
+    "district_id": "510504",
+    "code": "5105042007",
+    "name": "Kampung Kusamba",
+    "is_active": true
+  },
+  {
+    "id": "5105042008",
+    "district_id": "510504",
+    "code": "5105042008",
+    "name": "Pesinggahan",
+    "is_active": true
+  },
+  {
+    "id": "5105042009",
+    "district_id": "510504",
+    "code": "5105042009",
+    "name": "Dawan Klod",
+    "is_active": true
+  },
+  {
+    "id": "5105042010",
+    "district_id": "510504",
+    "code": "5105042010",
+    "name": "Pikat",
+    "is_active": true
+  },
+  {
+    "id": "5105042011",
+    "district_id": "510504",
+    "code": "5105042011",
+    "name": "Dawan Kaler",
+    "is_active": true
+  },
+  {
+    "id": "5105042012",
+    "district_id": "510504",
+    "code": "5105042012",
+    "name": "Besan",
+    "is_active": true
+  },
+  {
+    "id": "5106012001",
+    "district_id": "510601",
+    "code": "5106012001",
+    "name": "Apuan",
+    "is_active": true
+  },
+  {
+    "id": "5106012002",
+    "district_id": "510601",
+    "code": "5106012002",
+    "name": "Demulih",
+    "is_active": true
+  },
+  {
+    "id": "5106012003",
+    "district_id": "510601",
+    "code": "5106012003",
+    "name": "Abuan",
+    "is_active": true
+  },
+  {
+    "id": "5106012004",
+    "district_id": "510601",
+    "code": "5106012004",
+    "name": "Susut",
+    "is_active": true
+  },
+  {
+    "id": "5106012005",
+    "district_id": "510601",
+    "code": "5106012005",
+    "name": "Sulahan",
+    "is_active": true
+  },
+  {
+    "id": "5106012006",
+    "district_id": "510601",
+    "code": "5106012006",
+    "name": "Penglumbaran",
+    "is_active": true
+  },
+  {
+    "id": "5106012007",
+    "district_id": "510601",
+    "code": "5106012007",
+    "name": "Tiga",
+    "is_active": true
+  },
+  {
+    "id": "5106012008",
+    "district_id": "510601",
+    "code": "5106012008",
+    "name": "Selat",
+    "is_active": true
+  },
+  {
+    "id": "5106012009",
+    "district_id": "510601",
+    "code": "5106012009",
+    "name": "Pengiangan",
+    "is_active": true
+  },
+  {
+    "id": "5106021003",
+    "district_id": "510602",
+    "code": "5106021003",
+    "name": "Bebalang",
+    "is_active": true
+  },
+  {
+    "id": "5106021004",
+    "district_id": "510602",
+    "code": "5106021004",
+    "name": "Kawan",
+    "is_active": true
+  },
+  {
+    "id": "5106021005",
+    "district_id": "510602",
+    "code": "5106021005",
+    "name": "Cempaga",
+    "is_active": true
+  },
+  {
+    "id": "5106021006",
+    "district_id": "510602",
+    "code": "5106021006",
+    "name": "Kubu",
+    "is_active": true
+  },
+  {
+    "id": "5106022001",
+    "district_id": "510602",
+    "code": "5106022001",
+    "name": "Bunutin",
+    "is_active": true
+  },
+  {
+    "id": "5106022002",
+    "district_id": "510602",
+    "code": "5106022002",
+    "name": "Tamanbali",
+    "is_active": true
+  },
+  {
+    "id": "5106022007",
+    "district_id": "510602",
+    "code": "5106022007",
+    "name": "Kayubihi",
+    "is_active": true
+  },
+  {
+    "id": "5106022008",
+    "district_id": "510602",
+    "code": "5106022008",
+    "name": "Pengotan",
+    "is_active": true
+  },
+  {
+    "id": "5106022009",
+    "district_id": "510602",
+    "code": "5106022009",
+    "name": "Landih",
+    "is_active": true
+  },
+  {
+    "id": "5106032001",
+    "district_id": "510603",
+    "code": "5106032001",
+    "name": "Jehem",
+    "is_active": true
+  },
+  {
+    "id": "5106032002",
+    "district_id": "510603",
+    "code": "5106032002",
+    "name": "Tembuku",
+    "is_active": true
+  },
+  {
+    "id": "5106032003",
+    "district_id": "510603",
+    "code": "5106032003",
+    "name": "Yangapi",
+    "is_active": true
+  },
+  {
+    "id": "5106032004",
+    "district_id": "510603",
+    "code": "5106032004",
+    "name": "Undisan",
+    "is_active": true
+  },
+  {
+    "id": "5106032005",
+    "district_id": "510603",
+    "code": "5106032005",
+    "name": "Bangbang",
+    "is_active": true
+  },
+  {
+    "id": "5106032006",
+    "district_id": "510603",
+    "code": "5106032006",
+    "name": "Peninjoan",
+    "is_active": true
+  },
+  {
+    "id": "5106042001",
+    "district_id": "510604",
+    "code": "5106042001",
+    "name": "Mengani",
+    "is_active": true
+  },
+  {
+    "id": "5106042002",
+    "district_id": "510604",
+    "code": "5106042002",
+    "name": "Binyan",
+    "is_active": true
+  },
+  {
+    "id": "5106042003",
+    "district_id": "510604",
+    "code": "5106042003",
+    "name": "Ulian",
+    "is_active": true
+  },
+  {
+    "id": "5106042004",
+    "district_id": "510604",
+    "code": "5106042004",
+    "name": "Bunutin",
+    "is_active": true
+  },
+  {
+    "id": "5106042005",
+    "district_id": "510604",
+    "code": "5106042005",
+    "name": "Langgahan",
+    "is_active": true
+  },
+  {
+    "id": "5106042006",
+    "district_id": "510604",
+    "code": "5106042006",
+    "name": "Lembean",
+    "is_active": true
+  },
+  {
+    "id": "5106042007",
+    "district_id": "510604",
+    "code": "5106042007",
+    "name": "Manikliyu",
+    "is_active": true
+  },
+  {
+    "id": "5106042008",
+    "district_id": "510604",
+    "code": "5106042008",
+    "name": "Bayung Cerik",
+    "is_active": true
+  },
+  {
+    "id": "5106042009",
+    "district_id": "510604",
+    "code": "5106042009",
+    "name": "Mangguh",
+    "is_active": true
+  },
+  {
+    "id": "5106042010",
+    "district_id": "510604",
+    "code": "5106042010",
+    "name": "Belancan",
+    "is_active": true
+  },
+  {
+    "id": "5106042011",
+    "district_id": "510604",
+    "code": "5106042011",
+    "name": "Katung",
+    "is_active": true
+  },
+  {
+    "id": "5106042012",
+    "district_id": "510604",
+    "code": "5106042012",
+    "name": "Banua",
+    "is_active": true
+  },
+  {
+    "id": "5106042013",
+    "district_id": "510604",
+    "code": "5106042013",
+    "name": "Abuan",
+    "is_active": true
+  },
+  {
+    "id": "5106042014",
+    "district_id": "510604",
+    "code": "5106042014",
+    "name": "Bonyoh",
+    "is_active": true
+  },
+  {
+    "id": "5106042015",
+    "district_id": "510604",
+    "code": "5106042015",
+    "name": "Sekaan",
+    "is_active": true
+  },
+  {
+    "id": "5106042016",
+    "district_id": "510604",
+    "code": "5106042016",
+    "name": "Bayung Gede",
+    "is_active": true
+  },
+  {
+    "id": "5106042017",
+    "district_id": "510604",
+    "code": "5106042017",
+    "name": "Sekardadi",
+    "is_active": true
+  },
+  {
+    "id": "5106042018",
+    "district_id": "510604",
+    "code": "5106042018",
+    "name": "Kedisan",
+    "is_active": true
+  },
+  {
+    "id": "5106042019",
+    "district_id": "510604",
+    "code": "5106042019",
+    "name": "Buahan",
+    "is_active": true
+  },
+  {
+    "id": "5106042020",
+    "district_id": "510604",
+    "code": "5106042020",
+    "name": "Abangsongan",
+    "is_active": true
+  },
+  {
+    "id": "5106042021",
+    "district_id": "510604",
+    "code": "5106042021",
+    "name": "Suter",
+    "is_active": true
+  },
+  {
+    "id": "5106042022",
+    "district_id": "510604",
+    "code": "5106042022",
+    "name": "Abang Batudinding",
+    "is_active": true
+  },
+  {
+    "id": "5106042023",
+    "district_id": "510604",
+    "code": "5106042023",
+    "name": "Terunyan",
+    "is_active": true
+  },
+  {
+    "id": "5106042024",
+    "district_id": "510604",
+    "code": "5106042024",
+    "name": "Songan A",
+    "is_active": true
+  },
+  {
+    "id": "5106042025",
+    "district_id": "510604",
+    "code": "5106042025",
+    "name": "Songan B",
+    "is_active": true
+  },
+  {
+    "id": "5106042026",
+    "district_id": "510604",
+    "code": "5106042026",
+    "name": "Batur Selatan",
+    "is_active": true
+  },
+  {
+    "id": "5106042027",
+    "district_id": "510604",
+    "code": "5106042027",
+    "name": "Batur Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5106042028",
+    "district_id": "510604",
+    "code": "5106042028",
+    "name": "Batur Utara",
+    "is_active": true
+  },
+  {
+    "id": "5106042029",
+    "district_id": "510604",
+    "code": "5106042029",
+    "name": "Kintamani",
+    "is_active": true
+  },
+  {
+    "id": "5106042030",
+    "district_id": "510604",
+    "code": "5106042030",
+    "name": "Serai",
+    "is_active": true
+  },
+  {
+    "id": "5106042031",
+    "district_id": "510604",
+    "code": "5106042031",
+    "name": "Daup",
+    "is_active": true
+  },
+  {
+    "id": "5106042032",
+    "district_id": "510604",
+    "code": "5106042032",
+    "name": "Awan",
+    "is_active": true
+  },
+  {
+    "id": "5106042033",
+    "district_id": "510604",
+    "code": "5106042033",
+    "name": "Gunungbau",
+    "is_active": true
+  },
+  {
+    "id": "5106042034",
+    "district_id": "510604",
+    "code": "5106042034",
+    "name": "Belanga",
+    "is_active": true
+  },
+  {
+    "id": "5106042035",
+    "district_id": "510604",
+    "code": "5106042035",
+    "name": "Batukaang",
+    "is_active": true
+  },
+  {
+    "id": "5106042036",
+    "district_id": "510604",
+    "code": "5106042036",
+    "name": "Belantih",
+    "is_active": true
+  },
+  {
+    "id": "5106042037",
+    "district_id": "510604",
+    "code": "5106042037",
+    "name": "Catur",
+    "is_active": true
+  },
+  {
+    "id": "5106042038",
+    "district_id": "510604",
+    "code": "5106042038",
+    "name": "Pengejaran",
+    "is_active": true
+  },
+  {
+    "id": "5106042039",
+    "district_id": "510604",
+    "code": "5106042039",
+    "name": "Selulung",
+    "is_active": true
+  },
+  {
+    "id": "5106042040",
+    "district_id": "510604",
+    "code": "5106042040",
+    "name": "Satra",
+    "is_active": true
+  },
+  {
+    "id": "5106042041",
+    "district_id": "510604",
+    "code": "5106042041",
+    "name": "Dausa",
+    "is_active": true
+  },
+  {
+    "id": "5106042042",
+    "district_id": "510604",
+    "code": "5106042042",
+    "name": "Bantang",
+    "is_active": true
+  },
+  {
+    "id": "5106042043",
+    "district_id": "510604",
+    "code": "5106042043",
+    "name": "Sukawana",
+    "is_active": true
+  },
+  {
+    "id": "5106042044",
+    "district_id": "510604",
+    "code": "5106042044",
+    "name": "Kutuh",
+    "is_active": true
+  },
+  {
+    "id": "5106042045",
+    "district_id": "510604",
+    "code": "5106042045",
+    "name": "Subaya",
+    "is_active": true
+  },
+  {
+    "id": "5106042046",
+    "district_id": "510604",
+    "code": "5106042046",
+    "name": "Siakin",
+    "is_active": true
+  },
+  {
+    "id": "5106042047",
+    "district_id": "510604",
+    "code": "5106042047",
+    "name": "Pinggan",
+    "is_active": true
+  },
+  {
+    "id": "5106042048",
+    "district_id": "510604",
+    "code": "5106042048",
+    "name": "Belandingan",
+    "is_active": true
+  },
+  {
+    "id": "5107012001",
+    "district_id": "510701",
+    "code": "5107012001",
+    "name": "Nongan",
+    "is_active": true
+  },
+  {
+    "id": "5107012002",
+    "district_id": "510701",
+    "code": "5107012002",
+    "name": "Rendang",
+    "is_active": true
+  },
+  {
+    "id": "5107012003",
+    "district_id": "510701",
+    "code": "5107012003",
+    "name": "Menanga",
+    "is_active": true
+  },
+  {
+    "id": "5107012004",
+    "district_id": "510701",
+    "code": "5107012004",
+    "name": "Besakih",
+    "is_active": true
+  },
+  {
+    "id": "5107012005",
+    "district_id": "510701",
+    "code": "5107012005",
+    "name": "Pempatan",
+    "is_active": true
+  },
+  {
+    "id": "5107012006",
+    "district_id": "510701",
+    "code": "5107012006",
+    "name": "Pesaban",
+    "is_active": true
+  },
+  {
+    "id": "5107022001",
+    "district_id": "510702",
+    "code": "5107022001",
+    "name": "Tangkup",
+    "is_active": true
+  },
+  {
+    "id": "5107022002",
+    "district_id": "510702",
+    "code": "5107022002",
+    "name": "Talibeng",
+    "is_active": true
+  },
+  {
+    "id": "5107022003",
+    "district_id": "510702",
+    "code": "5107022003",
+    "name": "Sidemen",
+    "is_active": true
+  },
+  {
+    "id": "5107022004",
+    "district_id": "510702",
+    "code": "5107022004",
+    "name": "Sangkan Gunung",
+    "is_active": true
+  },
+  {
+    "id": "5107022005",
+    "district_id": "510702",
+    "code": "5107022005",
+    "name": "Telagatawang",
+    "is_active": true
+  },
+  {
+    "id": "5107022006",
+    "district_id": "510702",
+    "code": "5107022006",
+    "name": "Sinduwati",
+    "is_active": true
+  },
+  {
+    "id": "5107022007",
+    "district_id": "510702",
+    "code": "5107022007",
+    "name": "Tri Eka Buana",
+    "is_active": true
+  },
+  {
+    "id": "5107022008",
+    "district_id": "510702",
+    "code": "5107022008",
+    "name": "Kertha Buana",
+    "is_active": true
+  },
+  {
+    "id": "5107022009",
+    "district_id": "510702",
+    "code": "5107022009",
+    "name": "Lokasari",
+    "is_active": true
+  },
+  {
+    "id": "5107022010",
+    "district_id": "510702",
+    "code": "5107022010",
+    "name": "Wisma Kerta",
+    "is_active": true
+  },
+  {
+    "id": "5107032001",
+    "district_id": "510703",
+    "code": "5107032001",
+    "name": "Gegelang",
+    "is_active": true
+  },
+  {
+    "id": "5107032002",
+    "district_id": "510703",
+    "code": "5107032002",
+    "name": "Antiga",
+    "is_active": true
+  },
+  {
+    "id": "5107032003",
+    "district_id": "510703",
+    "code": "5107032003",
+    "name": "Ulakan",
+    "is_active": true
+  },
+  {
+    "id": "5107032004",
+    "district_id": "510703",
+    "code": "5107032004",
+    "name": "Manggis",
+    "is_active": true
+  },
+  {
+    "id": "5107032005",
+    "district_id": "510703",
+    "code": "5107032005",
+    "name": "Nyuh Tebel",
+    "is_active": true
+  },
+  {
+    "id": "5107032006",
+    "district_id": "510703",
+    "code": "5107032006",
+    "name": "Tenganan",
+    "is_active": true
+  },
+  {
+    "id": "5107032007",
+    "district_id": "510703",
+    "code": "5107032007",
+    "name": "Ngis",
+    "is_active": true
+  },
+  {
+    "id": "5107032008",
+    "district_id": "510703",
+    "code": "5107032008",
+    "name": "Selumbung",
+    "is_active": true
+  },
+  {
+    "id": "5107032009",
+    "district_id": "510703",
+    "code": "5107032009",
+    "name": "Padangbai",
+    "is_active": true
+  },
+  {
+    "id": "5107032010",
+    "district_id": "510703",
+    "code": "5107032010",
+    "name": "Antiga Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5107032011",
+    "district_id": "510703",
+    "code": "5107032011",
+    "name": "Pesedahan",
+    "is_active": true
+  },
+  {
+    "id": "5107032012",
+    "district_id": "510703",
+    "code": "5107032012",
+    "name": "Sengkidu",
+    "is_active": true
+  },
+  {
+    "id": "5107041002",
+    "district_id": "510704",
+    "code": "5107041002",
+    "name": "Subagan",
+    "is_active": true
+  },
+  {
+    "id": "5107041003",
+    "district_id": "510704",
+    "code": "5107041003",
+    "name": "Padangkerta",
+    "is_active": true
+  },
+  {
+    "id": "5107041004",
+    "district_id": "510704",
+    "code": "5107041004",
+    "name": "Karangasem",
+    "is_active": true
+  },
+  {
+    "id": "5107042001",
+    "district_id": "510704",
+    "code": "5107042001",
+    "name": "Bugbug",
+    "is_active": true
+  },
+  {
+    "id": "5107042005",
+    "district_id": "510704",
+    "code": "5107042005",
+    "name": "Tumbu",
+    "is_active": true
+  },
+  {
+    "id": "5107042006",
+    "district_id": "510704",
+    "code": "5107042006",
+    "name": "Seraya",
+    "is_active": true
+  },
+  {
+    "id": "5107042007",
+    "district_id": "510704",
+    "code": "5107042007",
+    "name": "Seraya Barat",
+    "is_active": true
+  },
+  {
+    "id": "5107042008",
+    "district_id": "510704",
+    "code": "5107042008",
+    "name": "Seraya Timur",
+    "is_active": true
+  },
+  {
+    "id": "5107042009",
+    "district_id": "510704",
+    "code": "5107042009",
+    "name": "Pertima",
+    "is_active": true
+  },
+  {
+    "id": "5107042010",
+    "district_id": "510704",
+    "code": "5107042010",
+    "name": "Tegalinggah",
+    "is_active": true
+  },
+  {
+    "id": "5107042011",
+    "district_id": "510704",
+    "code": "5107042011",
+    "name": "Bukit",
+    "is_active": true
+  },
+  {
+    "id": "5107052001",
+    "district_id": "510705",
+    "code": "5107052001",
+    "name": "Ababi",
+    "is_active": true
+  },
+  {
+    "id": "5107052002",
+    "district_id": "510705",
+    "code": "5107052002",
+    "name": "Tiyingtali",
+    "is_active": true
+  },
+  {
+    "id": "5107052003",
+    "district_id": "510705",
+    "code": "5107052003",
+    "name": "Bunutan",
+    "is_active": true
+  },
+  {
+    "id": "5107052004",
+    "district_id": "510705",
+    "code": "5107052004",
+    "name": "Tista",
+    "is_active": true
+  },
+  {
+    "id": "5107052005",
+    "district_id": "510705",
+    "code": "5107052005",
+    "name": "Abang",
+    "is_active": true
+  },
+  {
+    "id": "5107052006",
+    "district_id": "510705",
+    "code": "5107052006",
+    "name": "Pidpid",
+    "is_active": true
+  },
+  {
+    "id": "5107052007",
+    "district_id": "510705",
+    "code": "5107052007",
+    "name": "Datah",
+    "is_active": true
+  },
+  {
+    "id": "5107052008",
+    "district_id": "510705",
+    "code": "5107052008",
+    "name": "Culik",
+    "is_active": true
+  },
+  {
+    "id": "5107052009",
+    "district_id": "510705",
+    "code": "5107052009",
+    "name": "Purwa Kerthi",
+    "is_active": true
+  },
+  {
+    "id": "5107052010",
+    "district_id": "510705",
+    "code": "5107052010",
+    "name": "Kertha Mandala",
+    "is_active": true
+  },
+  {
+    "id": "5107052011",
+    "district_id": "510705",
+    "code": "5107052011",
+    "name": "Laba Sari",
+    "is_active": true
+  },
+  {
+    "id": "5107052012",
+    "district_id": "510705",
+    "code": "5107052012",
+    "name": "Nawa Kerti",
+    "is_active": true
+  },
+  {
+    "id": "5107052013",
+    "district_id": "510705",
+    "code": "5107052013",
+    "name": "Kesimpar",
+    "is_active": true
+  },
+  {
+    "id": "5107052014",
+    "district_id": "510705",
+    "code": "5107052014",
+    "name": "Tri Buana",
+    "is_active": true
+  },
+  {
+    "id": "5107062001",
+    "district_id": "510706",
+    "code": "5107062001",
+    "name": "Bungaya",
+    "is_active": true
+  },
+  {
+    "id": "5107062002",
+    "district_id": "510706",
+    "code": "5107062002",
+    "name": "Budakeling",
+    "is_active": true
+  },
+  {
+    "id": "5107062003",
+    "district_id": "510706",
+    "code": "5107062003",
+    "name": "Bebandem",
+    "is_active": true
+  },
+  {
+    "id": "5107062004",
+    "district_id": "510706",
+    "code": "5107062004",
+    "name": "Sibetan",
+    "is_active": true
+  },
+  {
+    "id": "5107062005",
+    "district_id": "510706",
+    "code": "5107062005",
+    "name": "Jungutan",
+    "is_active": true
+  },
+  {
+    "id": "5107062006",
+    "district_id": "510706",
+    "code": "5107062006",
+    "name": "Bungaya Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5107062007",
+    "district_id": "510706",
+    "code": "5107062007",
+    "name": "Bhuana Giri",
+    "is_active": true
+  },
+  {
+    "id": "5107062008",
+    "district_id": "510706",
+    "code": "5107062008",
+    "name": "Macang",
+    "is_active": true
+  },
+  {
+    "id": "5107072001",
+    "district_id": "510707",
+    "code": "5107072001",
+    "name": "Muncan",
+    "is_active": true
+  },
+  {
+    "id": "5107072002",
+    "district_id": "510707",
+    "code": "5107072002",
+    "name": "Selat",
+    "is_active": true
+  },
+  {
+    "id": "5107072003",
+    "district_id": "510707",
+    "code": "5107072003",
+    "name": "Duda",
+    "is_active": true
+  },
+  {
+    "id": "5107072004",
+    "district_id": "510707",
+    "code": "5107072004",
+    "name": "Sebudi",
+    "is_active": true
+  },
+  {
+    "id": "5107072005",
+    "district_id": "510707",
+    "code": "5107072005",
+    "name": "Duda Utara",
+    "is_active": true
+  },
+  {
+    "id": "5107072006",
+    "district_id": "510707",
+    "code": "5107072006",
+    "name": "Duda Timur",
+    "is_active": true
+  },
+  {
+    "id": "5107072007",
+    "district_id": "510707",
+    "code": "5107072007",
+    "name": "Peringsari",
+    "is_active": true
+  },
+  {
+    "id": "5107072008",
+    "district_id": "510707",
+    "code": "5107072008",
+    "name": "Amerta Bhuana",
+    "is_active": true
+  },
+  {
+    "id": "5107082001",
+    "district_id": "510708",
+    "code": "5107082001",
+    "name": "Ban",
+    "is_active": true
+  },
+  {
+    "id": "5107082002",
+    "district_id": "510708",
+    "code": "5107082002",
+    "name": "Dukuh",
+    "is_active": true
+  },
+  {
+    "id": "5107082003",
+    "district_id": "510708",
+    "code": "5107082003",
+    "name": "Kubu",
+    "is_active": true
+  },
+  {
+    "id": "5107082004",
+    "district_id": "510708",
+    "code": "5107082004",
+    "name": "Tianyar",
+    "is_active": true
+  },
+  {
+    "id": "5107082005",
+    "district_id": "510708",
+    "code": "5107082005",
+    "name": "Tianyar Barat",
+    "is_active": true
+  },
+  {
+    "id": "5107082006",
+    "district_id": "510708",
+    "code": "5107082006",
+    "name": "Tianyar Tengah",
+    "is_active": true
+  },
+  {
+    "id": "5107082007",
+    "district_id": "510708",
+    "code": "5107082007",
+    "name": "Tulamben",
+    "is_active": true
+  },
+  {
+    "id": "5107082008",
+    "district_id": "510708",
+    "code": "5107082008",
+    "name": "Baturinggit",
+    "is_active": true
+  },
+  {
+    "id": "5107082009",
+    "district_id": "510708",
+    "code": "5107082009",
+    "name": "Sukadana",
+    "is_active": true
+  },
+  {
+    "id": "5108012001",
+    "district_id": "510801",
+    "code": "5108012001",
+    "name": "Sumberklampok",
+    "is_active": true
+  },
+  {
+    "id": "5108012002",
+    "district_id": "510801",
+    "code": "5108012002",
+    "name": "Pejarakan",
+    "is_active": true
+  },
+  {
+    "id": "5108012003",
+    "district_id": "510801",
+    "code": "5108012003",
+    "name": "Sumberkima",
+    "is_active": true
+  },
+  {
+    "id": "5108012004",
+    "district_id": "510801",
+    "code": "5108012004",
+    "name": "Pemuteran",
+    "is_active": true
+  },
+  {
+    "id": "5108012005",
+    "district_id": "510801",
+    "code": "5108012005",
+    "name": "Banyupoh",
+    "is_active": true
+  },
+  {
+    "id": "5108012006",
+    "district_id": "510801",
+    "code": "5108012006",
+    "name": "Penyabangan",
+    "is_active": true
+  },
+  {
+    "id": "5108012007",
+    "district_id": "510801",
+    "code": "5108012007",
+    "name": "Musi",
+    "is_active": true
+  },
+  {
+    "id": "5108012008",
+    "district_id": "510801",
+    "code": "5108012008",
+    "name": "Sanggalangit",
+    "is_active": true
+  },
+  {
+    "id": "5108012009",
+    "district_id": "510801",
+    "code": "5108012009",
+    "name": "Gerokgak",
+    "is_active": true
+  },
+  {
+    "id": "5108012010",
+    "district_id": "510801",
+    "code": "5108012010",
+    "name": "Patas",
+    "is_active": true
+  },
+  {
+    "id": "5108012011",
+    "district_id": "510801",
+    "code": "5108012011",
+    "name": "Pengulon",
+    "is_active": true
+  },
+  {
+    "id": "5108012012",
+    "district_id": "510801",
+    "code": "5108012012",
+    "name": "Tinga-tinga",
+    "is_active": true
+  },
+  {
+    "id": "5108012013",
+    "district_id": "510801",
+    "code": "5108012013",
+    "name": "Celukanbawang",
+    "is_active": true
+  },
+  {
+    "id": "5108012014",
+    "district_id": "510801",
+    "code": "5108012014",
+    "name": "Tukadsumaga",
+    "is_active": true
+  },
+  {
+    "id": "5108021015",
+    "district_id": "510802",
+    "code": "5108021015",
+    "name": "Seririt",
+    "is_active": true
+  },
+  {
+    "id": "5108022001",
+    "district_id": "510802",
+    "code": "5108022001",
+    "name": "Unggahan",
+    "is_active": true
+  },
+  {
+    "id": "5108022002",
+    "district_id": "510802",
+    "code": "5108022002",
+    "name": "Ularan",
+    "is_active": true
+  },
+  {
+    "id": "5108022003",
+    "district_id": "510802",
+    "code": "5108022003",
+    "name": "Ringdikit",
+    "is_active": true
+  },
+  {
+    "id": "5108022004",
+    "district_id": "510802",
+    "code": "5108022004",
+    "name": "Rangdu",
+    "is_active": true
+  },
+  {
+    "id": "5108022005",
+    "district_id": "510802",
+    "code": "5108022005",
+    "name": "Mayong",
+    "is_active": true
+  },
+  {
+    "id": "5108022006",
+    "district_id": "510802",
+    "code": "5108022006",
+    "name": "Gunungsari",
+    "is_active": true
+  },
+  {
+    "id": "5108022007",
+    "district_id": "510802",
+    "code": "5108022007",
+    "name": "Munduk Bestala",
+    "is_active": true
+  },
+  {
+    "id": "5108022008",
+    "district_id": "510802",
+    "code": "5108022008",
+    "name": "Bestala",
+    "is_active": true
+  },
+  {
+    "id": "5108022009",
+    "district_id": "510802",
+    "code": "5108022009",
+    "name": "Kalianget",
+    "is_active": true
+  },
+  {
+    "id": "5108022010",
+    "district_id": "510802",
+    "code": "5108022010",
+    "name": "Joanyar",
+    "is_active": true
+  },
+  {
+    "id": "5108022011",
+    "district_id": "510802",
+    "code": "5108022011",
+    "name": "Tangguwisia",
+    "is_active": true
+  },
+  {
+    "id": "5108022012",
+    "district_id": "510802",
+    "code": "5108022012",
+    "name": "Sulanyah",
+    "is_active": true
+  },
+  {
+    "id": "5108022013",
+    "district_id": "510802",
+    "code": "5108022013",
+    "name": "Bubunan",
+    "is_active": true
+  },
+  {
+    "id": "5108022014",
+    "district_id": "510802",
+    "code": "5108022014",
+    "name": "Patemon",
+    "is_active": true
+  },
+  {
+    "id": "5108022016",
+    "district_id": "510802",
+    "code": "5108022016",
+    "name": "Pengastulan",
+    "is_active": true
+  },
+  {
+    "id": "5108022017",
+    "district_id": "510802",
+    "code": "5108022017",
+    "name": "Lokapaksa",
+    "is_active": true
+  },
+  {
+    "id": "5108022018",
+    "district_id": "510802",
+    "code": "5108022018",
+    "name": "Pangkungparuk",
+    "is_active": true
+  },
+  {
+    "id": "5108022019",
+    "district_id": "510802",
+    "code": "5108022019",
+    "name": "Banjarasem",
+    "is_active": true
+  },
+  {
+    "id": "5108022020",
+    "district_id": "510802",
+    "code": "5108022020",
+    "name": "Kalisada",
+    "is_active": true
+  },
+  {
+    "id": "5108022021",
+    "district_id": "510802",
+    "code": "5108022021",
+    "name": "Umeanyar",
+    "is_active": true
+  },
+  {
+    "id": "5108032001",
+    "district_id": "510803",
+    "code": "5108032001",
+    "name": "Sepang",
+    "is_active": true
+  },
+  {
+    "id": "5108032002",
+    "district_id": "510803",
+    "code": "5108032002",
+    "name": "Dapdap Putih",
+    "is_active": true
+  },
+  {
+    "id": "5108032003",
+    "district_id": "510803",
+    "code": "5108032003",
+    "name": "Bongancina",
+    "is_active": true
+  },
+  {
+    "id": "5108032004",
+    "district_id": "510803",
+    "code": "5108032004",
+    "name": "Pucaksari",
+    "is_active": true
+  },
+  {
+    "id": "5108032005",
+    "district_id": "510803",
+    "code": "5108032005",
+    "name": "Telaga",
+    "is_active": true
+  },
+  {
+    "id": "5108032006",
+    "district_id": "510803",
+    "code": "5108032006",
+    "name": "Titab",
+    "is_active": true
+  },
+  {
+    "id": "5108032007",
+    "district_id": "510803",
+    "code": "5108032007",
+    "name": "Subuk",
+    "is_active": true
+  },
+  {
+    "id": "5108032008",
+    "district_id": "510803",
+    "code": "5108032008",
+    "name": "Tinggarsari",
+    "is_active": true
+  },
+  {
+    "id": "5108032009",
+    "district_id": "510803",
+    "code": "5108032009",
+    "name": "Kedis",
+    "is_active": true
+  },
+  {
+    "id": "5108032010",
+    "district_id": "510803",
+    "code": "5108032010",
+    "name": "Kekeran",
+    "is_active": true
+  },
+  {
+    "id": "5108032011",
+    "district_id": "510803",
+    "code": "5108032011",
+    "name": "Busungbiu",
+    "is_active": true
+  },
+  {
+    "id": "5108032012",
+    "district_id": "510803",
+    "code": "5108032012",
+    "name": "Pelapuan",
+    "is_active": true
+  },
+  {
+    "id": "5108032013",
+    "district_id": "510803",
+    "code": "5108032013",
+    "name": "Bengkel",
+    "is_active": true
+  },
+  {
+    "id": "5108032014",
+    "district_id": "510803",
+    "code": "5108032014",
+    "name": "Umejero",
+    "is_active": true
+  },
+  {
+    "id": "5108032015",
+    "district_id": "510803",
+    "code": "5108032015",
+    "name": "Sepang Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5108042001",
+    "district_id": "510804",
+    "code": "5108042001",
+    "name": "Banyuseri",
+    "is_active": true
+  },
+  {
+    "id": "5108042002",
+    "district_id": "510804",
+    "code": "5108042002",
+    "name": "Tirtasari",
+    "is_active": true
+  },
+  {
+    "id": "5108042003",
+    "district_id": "510804",
+    "code": "5108042003",
+    "name": "Kayuputih",
+    "is_active": true
+  },
+  {
+    "id": "5108042004",
+    "district_id": "510804",
+    "code": "5108042004",
+    "name": "Banyuatis",
+    "is_active": true
+  },
+  {
+    "id": "5108042005",
+    "district_id": "510804",
+    "code": "5108042005",
+    "name": "Gesing",
+    "is_active": true
+  },
+  {
+    "id": "5108042006",
+    "district_id": "510804",
+    "code": "5108042006",
+    "name": "Munduk",
+    "is_active": true
+  },
+  {
+    "id": "5108042007",
+    "district_id": "510804",
+    "code": "5108042007",
+    "name": "Gobleg",
+    "is_active": true
+  },
+  {
+    "id": "5108042008",
+    "district_id": "510804",
+    "code": "5108042008",
+    "name": "Pedawa",
+    "is_active": true
+  },
+  {
+    "id": "5108042009",
+    "district_id": "510804",
+    "code": "5108042009",
+    "name": "Cempaga",
+    "is_active": true
+  },
+  {
+    "id": "5108042010",
+    "district_id": "510804",
+    "code": "5108042010",
+    "name": "Sidetapa",
+    "is_active": true
+  },
+  {
+    "id": "5108042011",
+    "district_id": "510804",
+    "code": "5108042011",
+    "name": "Tampekan",
+    "is_active": true
+  },
+  {
+    "id": "5108042012",
+    "district_id": "510804",
+    "code": "5108042012",
+    "name": "Banjar Tegeha",
+    "is_active": true
+  },
+  {
+    "id": "5108042013",
+    "district_id": "510804",
+    "code": "5108042013",
+    "name": "Banjar",
+    "is_active": true
+  },
+  {
+    "id": "5108042014",
+    "district_id": "510804",
+    "code": "5108042014",
+    "name": "Dencarik",
+    "is_active": true
+  },
+  {
+    "id": "5108042015",
+    "district_id": "510804",
+    "code": "5108042015",
+    "name": "Temukus",
+    "is_active": true
+  },
+  {
+    "id": "5108042016",
+    "district_id": "510804",
+    "code": "5108042016",
+    "name": "Tigawasa",
+    "is_active": true
+  },
+  {
+    "id": "5108042017",
+    "district_id": "510804",
+    "code": "5108042017",
+    "name": "Kaliasem",
+    "is_active": true
+  },
+  {
+    "id": "5108051009",
+    "district_id": "510805",
+    "code": "5108051009",
+    "name": "Sukasada",
+    "is_active": true
+  },
+  {
+    "id": "5108052001",
+    "district_id": "510805",
+    "code": "5108052001",
+    "name": "Pancasari",
+    "is_active": true
+  },
+  {
+    "id": "5108052002",
+    "district_id": "510805",
+    "code": "5108052002",
+    "name": "Wanagiri",
+    "is_active": true
+  },
+  {
+    "id": "5108052003",
+    "district_id": "510805",
+    "code": "5108052003",
+    "name": "Ambengan",
+    "is_active": true
+  },
+  {
+    "id": "5108052004",
+    "district_id": "510805",
+    "code": "5108052004",
+    "name": "Gitgit",
+    "is_active": true
+  },
+  {
+    "id": "5108052005",
+    "district_id": "510805",
+    "code": "5108052005",
+    "name": "Pegayaman",
+    "is_active": true
+  },
+  {
+    "id": "5108052006",
+    "district_id": "510805",
+    "code": "5108052006",
+    "name": "Silangjana",
+    "is_active": true
+  },
+  {
+    "id": "5108052007",
+    "district_id": "510805",
+    "code": "5108052007",
+    "name": "Pegadungan",
+    "is_active": true
+  },
+  {
+    "id": "5108052008",
+    "district_id": "510805",
+    "code": "5108052008",
+    "name": "Padangbulia",
+    "is_active": true
+  },
+  {
+    "id": "5108052010",
+    "district_id": "510805",
+    "code": "5108052010",
+    "name": "Sambangan",
+    "is_active": true
+  },
+  {
+    "id": "5108052011",
+    "district_id": "510805",
+    "code": "5108052011",
+    "name": "Panji",
+    "is_active": true
+  },
+  {
+    "id": "5108052012",
+    "district_id": "510805",
+    "code": "5108052012",
+    "name": "Panji Anom",
+    "is_active": true
+  },
+  {
+    "id": "5108052013",
+    "district_id": "510805",
+    "code": "5108052013",
+    "name": "Tegallinggah",
+    "is_active": true
+  },
+  {
+    "id": "5108052014",
+    "district_id": "510805",
+    "code": "5108052014",
+    "name": "Selat",
+    "is_active": true
+  },
+  {
+    "id": "5108052015",
+    "district_id": "510805",
+    "code": "5108052015",
+    "name": "Kayuputih",
+    "is_active": true
+  },
+  {
+    "id": "5108061006",
+    "district_id": "510806",
+    "code": "5108061006",
+    "name": "Banyuasri",
+    "is_active": true
+  },
+  {
+    "id": "5108061007",
+    "district_id": "510806",
+    "code": "5108061007",
+    "name": "Banjar Tegal",
+    "is_active": true
+  },
+  {
+    "id": "5108061008",
+    "district_id": "510806",
+    "code": "5108061008",
+    "name": "Kendran",
+    "is_active": true
+  },
+  {
+    "id": "5108061009",
+    "district_id": "510806",
+    "code": "5108061009",
+    "name": "Paket Agung",
+    "is_active": true
+  },
+  {
+    "id": "5108061010",
+    "district_id": "510806",
+    "code": "5108061010",
+    "name": "Kampung Singaraja",
+    "is_active": true
+  },
+  {
+    "id": "5108061011",
+    "district_id": "510806",
+    "code": "5108061011",
+    "name": "Liligundi",
+    "is_active": true
+  },
+  {
+    "id": "5108061012",
+    "district_id": "510806",
+    "code": "5108061012",
+    "name": "Beratan",
+    "is_active": true
+  },
+  {
+    "id": "5108061019",
+    "district_id": "510806",
+    "code": "5108061019",
+    "name": "Banyuning",
+    "is_active": true
+  },
+  {
+    "id": "5108061020",
+    "district_id": "510806",
+    "code": "5108061020",
+    "name": "Penarukan",
+    "is_active": true
+  },
+  {
+    "id": "5108061021",
+    "district_id": "510806",
+    "code": "5108061021",
+    "name": "Kampung Kajanan",
+    "is_active": true
+  },
+  {
+    "id": "5108061022",
+    "district_id": "510806",
+    "code": "5108061022",
+    "name": "Astina",
+    "is_active": true
+  },
+  {
+    "id": "5108061023",
+    "district_id": "510806",
+    "code": "5108061023",
+    "name": "Banjar Jawa",
+    "is_active": true
+  },
+  {
+    "id": "5108061024",
+    "district_id": "510806",
+    "code": "5108061024",
+    "name": "Kaliuntu",
+    "is_active": true
+  },
+  {
+    "id": "5108061025",
+    "district_id": "510806",
+    "code": "5108061025",
+    "name": "Kampung Anyar",
+    "is_active": true
+  },
+  {
+    "id": "5108061026",
+    "district_id": "510806",
+    "code": "5108061026",
+    "name": "Kampung Bugis",
+    "is_active": true
+  },
+  {
+    "id": "5108061027",
+    "district_id": "510806",
+    "code": "5108061027",
+    "name": "Banjar Bali",
+    "is_active": true
+  },
+  {
+    "id": "5108061029",
+    "district_id": "510806",
+    "code": "5108061029",
+    "name": "Kampung Baru",
+    "is_active": true
+  },
+  {
+    "id": "5108062001",
+    "district_id": "510806",
+    "code": "5108062001",
+    "name": "Kalibukbuk",
+    "is_active": true
+  },
+  {
+    "id": "5108062002",
+    "district_id": "510806",
+    "code": "5108062002",
+    "name": "Anturan",
+    "is_active": true
+  },
+  {
+    "id": "5108062003",
+    "district_id": "510806",
+    "code": "5108062003",
+    "name": "Tukadmungga",
+    "is_active": true
+  },
+  {
+    "id": "5108062004",
+    "district_id": "510806",
+    "code": "5108062004",
+    "name": "Pemaron",
+    "is_active": true
+  },
+  {
+    "id": "5108062005",
+    "district_id": "510806",
+    "code": "5108062005",
+    "name": "Baktiseraga",
+    "is_active": true
+  },
+  {
+    "id": "5108062013",
+    "district_id": "510806",
+    "code": "5108062013",
+    "name": "Sarimekar",
+    "is_active": true
+  },
+  {
+    "id": "5108062014",
+    "district_id": "510806",
+    "code": "5108062014",
+    "name": "Nagasepaha",
+    "is_active": true
+  },
+  {
+    "id": "5108062015",
+    "district_id": "510806",
+    "code": "5108062015",
+    "name": "Petandakan",
+    "is_active": true
+  },
+  {
+    "id": "5108062016",
+    "district_id": "510806",
+    "code": "5108062016",
+    "name": "Alasangker",
+    "is_active": true
+  },
+  {
+    "id": "5108062017",
+    "district_id": "510806",
+    "code": "5108062017",
+    "name": "Poh Bergong",
+    "is_active": true
+  },
+  {
+    "id": "5108062018",
+    "district_id": "510806",
+    "code": "5108062018",
+    "name": "Jinengdalem",
+    "is_active": true
+  },
+  {
+    "id": "5108062028",
+    "district_id": "510806",
+    "code": "5108062028",
+    "name": "Penglatan",
+    "is_active": true
+  },
+  {
+    "id": "5108072001",
+    "district_id": "510807",
+    "code": "5108072001",
+    "name": "Lemukih",
+    "is_active": true
+  },
+  {
+    "id": "5108072002",
+    "district_id": "510807",
+    "code": "5108072002",
+    "name": "Galungan",
+    "is_active": true
+  },
+  {
+    "id": "5108072003",
+    "district_id": "510807",
+    "code": "5108072003",
+    "name": "Sekumpul",
+    "is_active": true
+  },
+  {
+    "id": "5108072004",
+    "district_id": "510807",
+    "code": "5108072004",
+    "name": "Bebetin",
+    "is_active": true
+  },
+  {
+    "id": "5108072005",
+    "district_id": "510807",
+    "code": "5108072005",
+    "name": "Sudaji",
+    "is_active": true
+  },
+  {
+    "id": "5108072006",
+    "district_id": "510807",
+    "code": "5108072006",
+    "name": "Sawan",
+    "is_active": true
+  },
+  {
+    "id": "5108072007",
+    "district_id": "510807",
+    "code": "5108072007",
+    "name": "Menyali",
+    "is_active": true
+  },
+  {
+    "id": "5108072008",
+    "district_id": "510807",
+    "code": "5108072008",
+    "name": "Suwug",
+    "is_active": true
+  },
+  {
+    "id": "5108072009",
+    "district_id": "510807",
+    "code": "5108072009",
+    "name": "Jagaraga",
+    "is_active": true
+  },
+  {
+    "id": "5108072010",
+    "district_id": "510807",
+    "code": "5108072010",
+    "name": "Sinabun",
+    "is_active": true
+  },
+  {
+    "id": "5108072011",
+    "district_id": "510807",
+    "code": "5108072011",
+    "name": "Kerobokan",
+    "is_active": true
+  },
+  {
+    "id": "5108072012",
+    "district_id": "510807",
+    "code": "5108072012",
+    "name": "Sangsit",
+    "is_active": true
+  },
+  {
+    "id": "5108072013",
+    "district_id": "510807",
+    "code": "5108072013",
+    "name": "Bungkulan",
+    "is_active": true
+  },
+  {
+    "id": "5108072014",
+    "district_id": "510807",
+    "code": "5108072014",
+    "name": "Giri Emas",
+    "is_active": true
+  },
+  {
+    "id": "5108082001",
+    "district_id": "510808",
+    "code": "5108082001",
+    "name": "Tambakan",
+    "is_active": true
+  },
+  {
+    "id": "5108082002",
+    "district_id": "510808",
+    "code": "5108082002",
+    "name": "Pakisan",
+    "is_active": true
+  },
+  {
+    "id": "5108082003",
+    "district_id": "510808",
+    "code": "5108082003",
+    "name": "Bontihing",
+    "is_active": true
+  },
+  {
+    "id": "5108082004",
+    "district_id": "510808",
+    "code": "5108082004",
+    "name": "Tajun",
+    "is_active": true
+  },
+  {
+    "id": "5108082005",
+    "district_id": "510808",
+    "code": "5108082005",
+    "name": "Tunjung",
+    "is_active": true
+  },
+  {
+    "id": "5108082006",
+    "district_id": "510808",
+    "code": "5108082006",
+    "name": "Depeha",
+    "is_active": true
+  },
+  {
+    "id": "5108082007",
+    "district_id": "510808",
+    "code": "5108082007",
+    "name": "Tamblang",
+    "is_active": true
+  },
+  {
+    "id": "5108082008",
+    "district_id": "510808",
+    "code": "5108082008",
+    "name": "Bulian",
+    "is_active": true
+  },
+  {
+    "id": "5108082009",
+    "district_id": "510808",
+    "code": "5108082009",
+    "name": "Bila",
+    "is_active": true
+  },
+  {
+    "id": "5108082010",
+    "district_id": "510808",
+    "code": "5108082010",
+    "name": "Bengkala",
+    "is_active": true
+  },
+  {
+    "id": "5108082011",
+    "district_id": "510808",
+    "code": "5108082011",
+    "name": "Kubutambahan",
+    "is_active": true
+  },
+  {
+    "id": "5108082012",
+    "district_id": "510808",
+    "code": "5108082012",
+    "name": "Bukti",
+    "is_active": true
+  },
+  {
+    "id": "5108082013",
+    "district_id": "510808",
+    "code": "5108082013",
+    "name": "Mengening",
+    "is_active": true
+  },
+  {
+    "id": "5108092001",
+    "district_id": "510809",
+    "code": "5108092001",
+    "name": "Sembiran",
+    "is_active": true
+  },
+  {
+    "id": "5108092002",
+    "district_id": "510809",
+    "code": "5108092002",
+    "name": "Pacung",
+    "is_active": true
+  },
+  {
+    "id": "5108092003",
+    "district_id": "510809",
+    "code": "5108092003",
+    "name": "Julah",
+    "is_active": true
+  },
+  {
+    "id": "5108092004",
+    "district_id": "510809",
+    "code": "5108092004",
+    "name": "Madenan",
+    "is_active": true
+  },
+  {
+    "id": "5108092005",
+    "district_id": "510809",
+    "code": "5108092005",
+    "name": "Bondalem",
+    "is_active": true
+  },
+  {
+    "id": "5108092006",
+    "district_id": "510809",
+    "code": "5108092006",
+    "name": "Tejakula",
+    "is_active": true
+  },
+  {
+    "id": "5108092007",
+    "district_id": "510809",
+    "code": "5108092007",
+    "name": "Les",
+    "is_active": true
+  },
+  {
+    "id": "5108092008",
+    "district_id": "510809",
+    "code": "5108092008",
+    "name": "Penuktukan",
+    "is_active": true
+  },
+  {
+    "id": "5108092009",
+    "district_id": "510809",
+    "code": "5108092009",
+    "name": "Sambirenteng",
+    "is_active": true
+  },
+  {
+    "id": "5108092010",
+    "district_id": "510809",
+    "code": "5108092010",
+    "name": "Tembok",
+    "is_active": true
+  },
+  {
+    "id": "5171011001",
+    "district_id": "517101",
+    "code": "5171011001",
+    "name": "Serangan",
+    "is_active": true
+  },
+  {
+    "id": "5171011002",
+    "district_id": "517101",
+    "code": "5171011002",
+    "name": "Pedungan",
+    "is_active": true
+  },
+  {
+    "id": "5171011003",
+    "district_id": "517101",
+    "code": "5171011003",
+    "name": "Sesetan",
+    "is_active": true
+  },
+  {
+    "id": "5171011004",
+    "district_id": "517101",
+    "code": "5171011004",
+    "name": "Panjer",
+    "is_active": true
+  },
+  {
+    "id": "5171011005",
+    "district_id": "517101",
+    "code": "5171011005",
+    "name": "Renon",
+    "is_active": true
+  },
+  {
+    "id": "5171011006",
+    "district_id": "517101",
+    "code": "5171011006",
+    "name": "Sanur",
+    "is_active": true
+  },
+  {
+    "id": "5171012007",
+    "district_id": "517101",
+    "code": "5171012007",
+    "name": "Sidakarya",
+    "is_active": true
+  },
+  {
+    "id": "5171012008",
+    "district_id": "517101",
+    "code": "5171012008",
+    "name": "Pemogan",
+    "is_active": true
+  },
+  {
+    "id": "5171012009",
+    "district_id": "517101",
+    "code": "5171012009",
+    "name": "Sanur Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171012010",
+    "district_id": "517101",
+    "code": "5171012010",
+    "name": "Sanur Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5171021003",
+    "district_id": "517102",
+    "code": "5171021003",
+    "name": "Kesiman",
+    "is_active": true
+  },
+  {
+    "id": "5171021006",
+    "district_id": "517102",
+    "code": "5171021006",
+    "name": "Sumerta",
+    "is_active": true
+  },
+  {
+    "id": "5171021010",
+    "district_id": "517102",
+    "code": "5171021010",
+    "name": "Dangin Puri",
+    "is_active": true
+  },
+  {
+    "id": "5171021014",
+    "district_id": "517102",
+    "code": "5171021014",
+    "name": "Penatih",
+    "is_active": true
+  },
+  {
+    "id": "5171022001",
+    "district_id": "517102",
+    "code": "5171022001",
+    "name": "Dangin Puri Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5171022002",
+    "district_id": "517102",
+    "code": "5171022002",
+    "name": "Sumerta Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5171022004",
+    "district_id": "517102",
+    "code": "5171022004",
+    "name": "Kesiman Petilan",
+    "is_active": true
+  },
+  {
+    "id": "5171022005",
+    "district_id": "517102",
+    "code": "5171022005",
+    "name": "Kesiman Kertalangu",
+    "is_active": true
+  },
+  {
+    "id": "5171022007",
+    "district_id": "517102",
+    "code": "5171022007",
+    "name": "Sumerta Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171022008",
+    "district_id": "517102",
+    "code": "5171022008",
+    "name": "Sumerta Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5171022015",
+    "district_id": "517102",
+    "code": "5171022015",
+    "name": "Penatih Dangin Puri",
+    "is_active": true
+  },
+  {
+    "id": "5171031005",
+    "district_id": "517103",
+    "code": "5171031005",
+    "name": "Dauh Puri",
+    "is_active": true
+  },
+  {
+    "id": "5171031007",
+    "district_id": "517103",
+    "code": "5171031007",
+    "name": "Pemecutan",
+    "is_active": true
+  },
+  {
+    "id": "5171031010",
+    "district_id": "517103",
+    "code": "5171031010",
+    "name": "Padangsambian",
+    "is_active": true
+  },
+  {
+    "id": "5171032001",
+    "district_id": "517103",
+    "code": "5171032001",
+    "name": "Padangsambian Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5171032002",
+    "district_id": "517103",
+    "code": "5171032002",
+    "name": "Pemecutan Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5171032003",
+    "district_id": "517103",
+    "code": "5171032003",
+    "name": "Dauh Puri Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5171032004",
+    "district_id": "517103",
+    "code": "5171032004",
+    "name": "Dauh Puri Kelod",
+    "is_active": true
+  },
+  {
+    "id": "5171032006",
+    "district_id": "517103",
+    "code": "5171032006",
+    "name": "Dauh Puri Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5171032008",
+    "district_id": "517103",
+    "code": "5171032008",
+    "name": "Tegal Harum",
+    "is_active": true
+  },
+  {
+    "id": "5171032009",
+    "district_id": "517103",
+    "code": "5171032009",
+    "name": "Tegal Kertha",
+    "is_active": true
+  },
+  {
+    "id": "5171032011",
+    "district_id": "517103",
+    "code": "5171032011",
+    "name": "Padang Sambian Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171041004",
+    "district_id": "517104",
+    "code": "5171041004",
+    "name": "Tonja",
+    "is_active": true
+  },
+  {
+    "id": "5171041007",
+    "district_id": "517104",
+    "code": "5171041007",
+    "name": "Ubung",
+    "is_active": true
+  },
+  {
+    "id": "5171041009",
+    "district_id": "517104",
+    "code": "5171041009",
+    "name": "Peguyangan",
+    "is_active": true
+  },
+  {
+    "id": "5171042001",
+    "district_id": "517104",
+    "code": "5171042001",
+    "name": "Dangin Puri Kangin",
+    "is_active": true
+  },
+  {
+    "id": "5171042002",
+    "district_id": "517104",
+    "code": "5171042002",
+    "name": "Dangin Puri Kauh",
+    "is_active": true
+  },
+  {
+    "id": "5171042003",
+    "district_id": "517104",
+    "code": "5171042003",
+    "name": "Dangin Puri Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171042005",
+    "district_id": "517104",
+    "code": "5171042005",
+    "name": "Pemecutan Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171042006",
+    "district_id": "517104",
+    "code": "5171042006",
+    "name": "Dauh Puri Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171042008",
+    "district_id": "517104",
+    "code": "5171042008",
+    "name": "Ubung Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171042010",
+    "district_id": "517104",
+    "code": "5171042010",
+    "name": "Peguyangan Kaja",
+    "is_active": true
+  },
+  {
+    "id": "5171042011",
+    "district_id": "517104",
+    "code": "5171042011",
+    "name": "Peguyangan Kangin",
+    "is_active": true
+  }
+]

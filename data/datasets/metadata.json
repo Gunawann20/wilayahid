@@ -1,9 +1,9 @@
 {
   "version": "2026.1",
-  "source": "Kemendagri",
-  "release_date": "2026-01-01",
-  "total_provinces": 1,
-  "total_regencies": 1,
-  "total_districts": 1,
-  "total_villages": 7
+  "source": "Kepmendagri No 300.2.2-2430 Tahun 2025",
+  "release_date": "2026-02-13",
+  "total_provinces": 38,
+  "total_regencies": 514,
+  "total_districts": 7285,
+  "total_villages": 83762
 }

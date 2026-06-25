@@ -1,11 +1,345 @@
 [
     {
-        "id": "11",
-        "code": "11",
-        "name": "Aceh",
-        "aliases": [],
-        "is_active": true,
-        "effective_from": "2000-01-01",
-        "effective_until": null
+      "id": "11",
+      "code": "11",
+      "name": "Aceh",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "12",
+      "code": "12",
+      "name": "Sumatera Utara",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "13",
+      "code": "13",
+      "name": "Sumatera Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "14",
+      "code": "14",
+      "name": "Riau",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "15",
+      "code": "15",
+      "name": "Jambi",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "16",
+      "code": "16",
+      "name": "Sumatera Selatan",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "17",
+      "code": "17",
+      "name": "Bengkulu",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "18",
+      "code": "18",
+      "name": "Lampung",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "19",
+      "code": "19",
+      "name": "Kepulauan Bangka Belitung",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "21",
+      "code": "21",
+      "name": "Kepulauan Riau",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "31",
+      "code": "31",
+      "name": "Daerah Khusus Ibukota Jakarta",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "32",
+      "code": "32",
+      "name": "Jawa Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "33",
+      "code": "33",
+      "name": "Jawa Tengah",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "34",
+      "code": "34",
+      "name": "Daerah Istimewa Yogyakarta",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "35",
+      "code": "35",
+      "name": "Jawa Timur",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "36",
+      "code": "36",
+      "name": "Banten",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "51",
+      "code": "51",
+      "name": "Bali",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "52",
+      "code": "52",
+      "name": "Nusa Tenggara Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "53",
+      "code": "53",
+      "name": "Nusa Tenggara Timur",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "61",
+      "code": "61",
+      "name": "Kalimantan Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "62",
+      "code": "62",
+      "name": "Kalimantan Tengah",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "63",
+      "code": "63",
+      "name": "Kalimantan Selatan",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "64",
+      "code": "64",
+      "name": "Kalimantan Timur",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "65",
+      "code": "65",
+      "name": "Kalimantan Utara",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "71",
+      "code": "71",
+      "name": "Sulawesi Utara",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "72",
+      "code": "72",
+      "name": "Sulawesi Tengah",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "73",
+      "code": "73",
+      "name": "Sulawesi Selatan",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "74",
+      "code": "74",
+      "name": "Sulawesi Tenggara",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "75",
+      "code": "75",
+      "name": "Gorontalo",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "76",
+      "code": "76",
+      "name": "Sulawesi Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "81",
+      "code": "81",
+      "name": "Maluku",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "82",
+      "code": "82",
+      "name": "Maluku Utara",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "91",
+      "code": "91",
+      "name": "Papua",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "92",
+      "code": "92",
+      "name": "Papua Barat",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "93",
+      "code": "93",
+      "name": "Papua Selatan",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "94",
+      "code": "94",
+      "name": "Papua Tengah",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "95",
+      "code": "95",
+      "name": "Papua Pegunungan",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
+    },
+    {
+      "id": "96",
+      "code": "96",
+      "name": "Papua Barat Daya",
+      "aliases": [],
+      "is_active": true,
+      "effective_from": "2000-01-01",
+      "effective_until": null
     }
 ]
+  

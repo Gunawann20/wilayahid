@@ -1,0 +1,3068 @@
+[
+  {
+    "id": "3401012001",
+    "district_id": "340101",
+    "code": "3401012001",
+    "name": "Jangkaran",
+    "is_active": true
+  },
+  {
+    "id": "3401012002",
+    "district_id": "340101",
+    "code": "3401012002",
+    "name": "Sindutan",
+    "is_active": true
+  },
+  {
+    "id": "3401012003",
+    "district_id": "340101",
+    "code": "3401012003",
+    "name": "Palihan",
+    "is_active": true
+  },
+  {
+    "id": "3401012004",
+    "district_id": "340101",
+    "code": "3401012004",
+    "name": "Glagah",
+    "is_active": true
+  },
+  {
+    "id": "3401012005",
+    "district_id": "340101",
+    "code": "3401012005",
+    "name": "Kalidengen",
+    "is_active": true
+  },
+  {
+    "id": "3401012006",
+    "district_id": "340101",
+    "code": "3401012006",
+    "name": "Plumbon",
+    "is_active": true
+  },
+  {
+    "id": "3401012007",
+    "district_id": "340101",
+    "code": "3401012007",
+    "name": "Kedundang",
+    "is_active": true
+  },
+  {
+    "id": "3401012008",
+    "district_id": "340101",
+    "code": "3401012008",
+    "name": "Demen",
+    "is_active": true
+  },
+  {
+    "id": "3401012009",
+    "district_id": "340101",
+    "code": "3401012009",
+    "name": "Kulur",
+    "is_active": true
+  },
+  {
+    "id": "3401012010",
+    "district_id": "340101",
+    "code": "3401012010",
+    "name": "Kaligintung",
+    "is_active": true
+  },
+  {
+    "id": "3401012011",
+    "district_id": "340101",
+    "code": "3401012011",
+    "name": "Temon Wetan",
+    "is_active": true
+  },
+  {
+    "id": "3401012012",
+    "district_id": "340101",
+    "code": "3401012012",
+    "name": "Temon Kulon",
+    "is_active": true
+  },
+  {
+    "id": "3401012013",
+    "district_id": "340101",
+    "code": "3401012013",
+    "name": "Kebonrejo",
+    "is_active": true
+  },
+  {
+    "id": "3401012014",
+    "district_id": "340101",
+    "code": "3401012014",
+    "name": "Janten",
+    "is_active": true
+  },
+  {
+    "id": "3401012015",
+    "district_id": "340101",
+    "code": "3401012015",
+    "name": "Karangwuluh",
+    "is_active": true
+  },
+  {
+    "id": "3401021008",
+    "district_id": "340102",
+    "code": "3401021008",
+    "name": "Wates",
+    "is_active": true
+  },
+  {
+    "id": "3401022001",
+    "district_id": "340102",
+    "code": "3401022001",
+    "name": "Karangwuni",
+    "is_active": true
+  },
+  {
+    "id": "3401022002",
+    "district_id": "340102",
+    "code": "3401022002",
+    "name": "Sogan",
+    "is_active": true
+  },
+  {
+    "id": "3401022003",
+    "district_id": "340102",
+    "code": "3401022003",
+    "name": "Kulwaru",
+    "is_active": true
+  },
+  {
+    "id": "3401022004",
+    "district_id": "340102",
+    "code": "3401022004",
+    "name": "Ngestiharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401022005",
+    "district_id": "340102",
+    "code": "3401022005",
+    "name": "Bendungan",
+    "is_active": true
+  },
+  {
+    "id": "3401022006",
+    "district_id": "340102",
+    "code": "3401022006",
+    "name": "Triharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401022007",
+    "district_id": "340102",
+    "code": "3401022007",
+    "name": "Giripeni",
+    "is_active": true
+  },
+  {
+    "id": "3401032001",
+    "district_id": "340103",
+    "code": "3401032001",
+    "name": "Garongan",
+    "is_active": true
+  },
+  {
+    "id": "3401032002",
+    "district_id": "340103",
+    "code": "3401032002",
+    "name": "Pleret",
+    "is_active": true
+  },
+  {
+    "id": "3401032003",
+    "district_id": "340103",
+    "code": "3401032003",
+    "name": "Bugel",
+    "is_active": true
+  },
+  {
+    "id": "3401032004",
+    "district_id": "340103",
+    "code": "3401032004",
+    "name": "Kanoman",
+    "is_active": true
+  },
+  {
+    "id": "3401032005",
+    "district_id": "340103",
+    "code": "3401032005",
+    "name": "Depok",
+    "is_active": true
+  },
+  {
+    "id": "3401032006",
+    "district_id": "340103",
+    "code": "3401032006",
+    "name": "Bojong",
+    "is_active": true
+  },
+  {
+    "id": "3401032007",
+    "district_id": "340103",
+    "code": "3401032007",
+    "name": "Tayuban",
+    "is_active": true
+  },
+  {
+    "id": "3401032008",
+    "district_id": "340103",
+    "code": "3401032008",
+    "name": "Gotakan",
+    "is_active": true
+  },
+  {
+    "id": "3401032009",
+    "district_id": "340103",
+    "code": "3401032009",
+    "name": "Panjatan",
+    "is_active": true
+  },
+  {
+    "id": "3401032010",
+    "district_id": "340103",
+    "code": "3401032010",
+    "name": "Cerme",
+    "is_active": true
+  },
+  {
+    "id": "3401032011",
+    "district_id": "340103",
+    "code": "3401032011",
+    "name": "Krembangan",
+    "is_active": true
+  },
+  {
+    "id": "3401042001",
+    "district_id": "340104",
+    "code": "3401042001",
+    "name": "Banaran",
+    "is_active": true
+  },
+  {
+    "id": "3401042002",
+    "district_id": "340104",
+    "code": "3401042002",
+    "name": "Kranggan",
+    "is_active": true
+  },
+  {
+    "id": "3401042003",
+    "district_id": "340104",
+    "code": "3401042003",
+    "name": "Nomporejo",
+    "is_active": true
+  },
+  {
+    "id": "3401042004",
+    "district_id": "340104",
+    "code": "3401042004",
+    "name": "Karangsewu",
+    "is_active": true
+  },
+  {
+    "id": "3401042005",
+    "district_id": "340104",
+    "code": "3401042005",
+    "name": "Tirtorahayu",
+    "is_active": true
+  },
+  {
+    "id": "3401042006",
+    "district_id": "340104",
+    "code": "3401042006",
+    "name": "Pandowan",
+    "is_active": true
+  },
+  {
+    "id": "3401042007",
+    "district_id": "340104",
+    "code": "3401042007",
+    "name": "Brosot",
+    "is_active": true
+  },
+  {
+    "id": "3401052001",
+    "district_id": "340105",
+    "code": "3401052001",
+    "name": "Wahyuharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401052002",
+    "district_id": "340105",
+    "code": "3401052002",
+    "name": "Bumirejo",
+    "is_active": true
+  },
+  {
+    "id": "3401052003",
+    "district_id": "340105",
+    "code": "3401052003",
+    "name": "Jatirejo",
+    "is_active": true
+  },
+  {
+    "id": "3401052004",
+    "district_id": "340105",
+    "code": "3401052004",
+    "name": "Sidorejo",
+    "is_active": true
+  },
+  {
+    "id": "3401052005",
+    "district_id": "340105",
+    "code": "3401052005",
+    "name": "Gulurejo",
+    "is_active": true
+  },
+  {
+    "id": "3401052006",
+    "district_id": "340105",
+    "code": "3401052006",
+    "name": "Ngentakrejo",
+    "is_active": true
+  },
+  {
+    "id": "3401062001",
+    "district_id": "340106",
+    "code": "3401062001",
+    "name": "Demangrejo",
+    "is_active": true
+  },
+  {
+    "id": "3401062002",
+    "district_id": "340106",
+    "code": "3401062002",
+    "name": "Srikayangan",
+    "is_active": true
+  },
+  {
+    "id": "3401062003",
+    "district_id": "340106",
+    "code": "3401062003",
+    "name": "Tuksono",
+    "is_active": true
+  },
+  {
+    "id": "3401062004",
+    "district_id": "340106",
+    "code": "3401062004",
+    "name": "Salamrejo",
+    "is_active": true
+  },
+  {
+    "id": "3401062005",
+    "district_id": "340106",
+    "code": "3401062005",
+    "name": "Sukoreno",
+    "is_active": true
+  },
+  {
+    "id": "3401062006",
+    "district_id": "340106",
+    "code": "3401062006",
+    "name": "Kaliagung",
+    "is_active": true
+  },
+  {
+    "id": "3401062007",
+    "district_id": "340106",
+    "code": "3401062007",
+    "name": "Sentolo",
+    "is_active": true
+  },
+  {
+    "id": "3401062008",
+    "district_id": "340106",
+    "code": "3401062008",
+    "name": "Banguncipto",
+    "is_active": true
+  },
+  {
+    "id": "3401072001",
+    "district_id": "340107",
+    "code": "3401072001",
+    "name": "Tawangsari",
+    "is_active": true
+  },
+  {
+    "id": "3401072002",
+    "district_id": "340107",
+    "code": "3401072002",
+    "name": "Karangsari",
+    "is_active": true
+  },
+  {
+    "id": "3401072003",
+    "district_id": "340107",
+    "code": "3401072003",
+    "name": "Kedungsari",
+    "is_active": true
+  },
+  {
+    "id": "3401072004",
+    "district_id": "340107",
+    "code": "3401072004",
+    "name": "Margosari",
+    "is_active": true
+  },
+  {
+    "id": "3401072005",
+    "district_id": "340107",
+    "code": "3401072005",
+    "name": "Pengasih",
+    "is_active": true
+  },
+  {
+    "id": "3401072006",
+    "district_id": "340107",
+    "code": "3401072006",
+    "name": "Sendangsari",
+    "is_active": true
+  },
+  {
+    "id": "3401072007",
+    "district_id": "340107",
+    "code": "3401072007",
+    "name": "Sidomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3401082001",
+    "district_id": "340108",
+    "code": "3401082001",
+    "name": "Hargomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3401082002",
+    "district_id": "340108",
+    "code": "3401082002",
+    "name": "Hargorejo",
+    "is_active": true
+  },
+  {
+    "id": "3401082003",
+    "district_id": "340108",
+    "code": "3401082003",
+    "name": "Hargowilis",
+    "is_active": true
+  },
+  {
+    "id": "3401082004",
+    "district_id": "340108",
+    "code": "3401082004",
+    "name": "Kalirejo",
+    "is_active": true
+  },
+  {
+    "id": "3401082005",
+    "district_id": "340108",
+    "code": "3401082005",
+    "name": "Hargotirto",
+    "is_active": true
+  },
+  {
+    "id": "3401092001",
+    "district_id": "340109",
+    "code": "3401092001",
+    "name": "Jatimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3401092002",
+    "district_id": "340109",
+    "code": "3401092002",
+    "name": "Giripurwo",
+    "is_active": true
+  },
+  {
+    "id": "3401092003",
+    "district_id": "340109",
+    "code": "3401092003",
+    "name": "Pendoworejo",
+    "is_active": true
+  },
+  {
+    "id": "3401092004",
+    "district_id": "340109",
+    "code": "3401092004",
+    "name": "Purwosari",
+    "is_active": true
+  },
+  {
+    "id": "3401102001",
+    "district_id": "340110",
+    "code": "3401102001",
+    "name": "Banyuroto",
+    "is_active": true
+  },
+  {
+    "id": "3401102002",
+    "district_id": "340110",
+    "code": "3401102002",
+    "name": "Donomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3401102003",
+    "district_id": "340110",
+    "code": "3401102003",
+    "name": "Wijimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3401102004",
+    "district_id": "340110",
+    "code": "3401102004",
+    "name": "Tanjungharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401102005",
+    "district_id": "340110",
+    "code": "3401102005",
+    "name": "Jatisarono",
+    "is_active": true
+  },
+  {
+    "id": "3401102006",
+    "district_id": "340110",
+    "code": "3401102006",
+    "name": "Kembang",
+    "is_active": true
+  },
+  {
+    "id": "3401112001",
+    "district_id": "340111",
+    "code": "3401112001",
+    "name": "Kebonharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401112002",
+    "district_id": "340111",
+    "code": "3401112002",
+    "name": "Banjarsari",
+    "is_active": true
+  },
+  {
+    "id": "3401112003",
+    "district_id": "340111",
+    "code": "3401112003",
+    "name": "Purwoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401112004",
+    "district_id": "340111",
+    "code": "3401112004",
+    "name": "Sidoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401112005",
+    "district_id": "340111",
+    "code": "3401112005",
+    "name": "Gerbosari",
+    "is_active": true
+  },
+  {
+    "id": "3401112006",
+    "district_id": "340111",
+    "code": "3401112006",
+    "name": "Ngargosari",
+    "is_active": true
+  },
+  {
+    "id": "3401112007",
+    "district_id": "340111",
+    "code": "3401112007",
+    "name": "Pagerharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401122001",
+    "district_id": "340112",
+    "code": "3401122001",
+    "name": "Banjararum",
+    "is_active": true
+  },
+  {
+    "id": "3401122002",
+    "district_id": "340112",
+    "code": "3401122002",
+    "name": "Banjarasri",
+    "is_active": true
+  },
+  {
+    "id": "3401122003",
+    "district_id": "340112",
+    "code": "3401122003",
+    "name": "Banjarharjo",
+    "is_active": true
+  },
+  {
+    "id": "3401122004",
+    "district_id": "340112",
+    "code": "3401122004",
+    "name": "Banjaroyo",
+    "is_active": true
+  },
+  {
+    "id": "3402012001",
+    "district_id": "340201",
+    "code": "3402012001",
+    "name": "Poncosari",
+    "is_active": true
+  },
+  {
+    "id": "3402012002",
+    "district_id": "340201",
+    "code": "3402012002",
+    "name": "Trimurti",
+    "is_active": true
+  },
+  {
+    "id": "3402022001",
+    "district_id": "340202",
+    "code": "3402022001",
+    "name": "Gadingsari",
+    "is_active": true
+  },
+  {
+    "id": "3402022002",
+    "district_id": "340202",
+    "code": "3402022002",
+    "name": "Gadingharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402022003",
+    "district_id": "340202",
+    "code": "3402022003",
+    "name": "Srigading",
+    "is_active": true
+  },
+  {
+    "id": "3402022004",
+    "district_id": "340202",
+    "code": "3402022004",
+    "name": "Murtigading",
+    "is_active": true
+  },
+  {
+    "id": "3402032001",
+    "district_id": "340203",
+    "code": "3402032001",
+    "name": "Tirtomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402032002",
+    "district_id": "340203",
+    "code": "3402032002",
+    "name": "Parangtritis",
+    "is_active": true
+  },
+  {
+    "id": "3402032003",
+    "district_id": "340203",
+    "code": "3402032003",
+    "name": "Donotirto",
+    "is_active": true
+  },
+  {
+    "id": "3402032004",
+    "district_id": "340203",
+    "code": "3402032004",
+    "name": "Tirtosari",
+    "is_active": true
+  },
+  {
+    "id": "3402032005",
+    "district_id": "340203",
+    "code": "3402032005",
+    "name": "Tirtohargo",
+    "is_active": true
+  },
+  {
+    "id": "3402042001",
+    "district_id": "340204",
+    "code": "3402042001",
+    "name": "Seloharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402042002",
+    "district_id": "340204",
+    "code": "3402042002",
+    "name": "Panjangrejo",
+    "is_active": true
+  },
+  {
+    "id": "3402042003",
+    "district_id": "340204",
+    "code": "3402042003",
+    "name": "Srihardono",
+    "is_active": true
+  },
+  {
+    "id": "3402052001",
+    "district_id": "340205",
+    "code": "3402052001",
+    "name": "Sidomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402052002",
+    "district_id": "340205",
+    "code": "3402052002",
+    "name": "Mulyodadi",
+    "is_active": true
+  },
+  {
+    "id": "3402052003",
+    "district_id": "340205",
+    "code": "3402052003",
+    "name": "Sumbermulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402062001",
+    "district_id": "340206",
+    "code": "3402062001",
+    "name": "Caturharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402062002",
+    "district_id": "340206",
+    "code": "3402062002",
+    "name": "Triharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402062003",
+    "district_id": "340206",
+    "code": "3402062003",
+    "name": "Gilangharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402062004",
+    "district_id": "340206",
+    "code": "3402062004",
+    "name": "Wijirejo",
+    "is_active": true
+  },
+  {
+    "id": "3402072001",
+    "district_id": "340207",
+    "code": "3402072001",
+    "name": "Triwidadi",
+    "is_active": true
+  },
+  {
+    "id": "3402072002",
+    "district_id": "340207",
+    "code": "3402072002",
+    "name": "Sendangsari",
+    "is_active": true
+  },
+  {
+    "id": "3402072003",
+    "district_id": "340207",
+    "code": "3402072003",
+    "name": "Guwosari",
+    "is_active": true
+  },
+  {
+    "id": "3402082001",
+    "district_id": "340208",
+    "code": "3402082001",
+    "name": "Palbapang",
+    "is_active": true
+  },
+  {
+    "id": "3402082002",
+    "district_id": "340208",
+    "code": "3402082002",
+    "name": "Ringinharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402082003",
+    "district_id": "340208",
+    "code": "3402082003",
+    "name": "Bantul",
+    "is_active": true
+  },
+  {
+    "id": "3402082004",
+    "district_id": "340208",
+    "code": "3402082004",
+    "name": "Trirenggo",
+    "is_active": true
+  },
+  {
+    "id": "3402082005",
+    "district_id": "340208",
+    "code": "3402082005",
+    "name": "Sabdodadi",
+    "is_active": true
+  },
+  {
+    "id": "3402092001",
+    "district_id": "340209",
+    "code": "3402092001",
+    "name": "Patalan",
+    "is_active": true
+  },
+  {
+    "id": "3402092002",
+    "district_id": "340209",
+    "code": "3402092002",
+    "name": "Canden",
+    "is_active": true
+  },
+  {
+    "id": "3402092003",
+    "district_id": "340209",
+    "code": "3402092003",
+    "name": "Sumberagung",
+    "is_active": true
+  },
+  {
+    "id": "3402092004",
+    "district_id": "340209",
+    "code": "3402092004",
+    "name": "Trimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402102001",
+    "district_id": "340210",
+    "code": "3402102001",
+    "name": "Selopamioro",
+    "is_active": true
+  },
+  {
+    "id": "3402102002",
+    "district_id": "340210",
+    "code": "3402102002",
+    "name": "Sriharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402102003",
+    "district_id": "340210",
+    "code": "3402102003",
+    "name": "Wukirsari",
+    "is_active": true
+  },
+  {
+    "id": "3402102004",
+    "district_id": "340210",
+    "code": "3402102004",
+    "name": "Kebonagung",
+    "is_active": true
+  },
+  {
+    "id": "3402102005",
+    "district_id": "340210",
+    "code": "3402102005",
+    "name": "Karangtengah",
+    "is_active": true
+  },
+  {
+    "id": "3402102006",
+    "district_id": "340210",
+    "code": "3402102006",
+    "name": "Girirejo",
+    "is_active": true
+  },
+  {
+    "id": "3402102007",
+    "district_id": "340210",
+    "code": "3402102007",
+    "name": "Karangtalun",
+    "is_active": true
+  },
+  {
+    "id": "3402102008",
+    "district_id": "340210",
+    "code": "3402102008",
+    "name": "Imogiri",
+    "is_active": true
+  },
+  {
+    "id": "3402112001",
+    "district_id": "340211",
+    "code": "3402112001",
+    "name": "Mangunan",
+    "is_active": true
+  },
+  {
+    "id": "3402112002",
+    "district_id": "340211",
+    "code": "3402112002",
+    "name": "Muntuk",
+    "is_active": true
+  },
+  {
+    "id": "3402112003",
+    "district_id": "340211",
+    "code": "3402112003",
+    "name": "Dlingo",
+    "is_active": true
+  },
+  {
+    "id": "3402112004",
+    "district_id": "340211",
+    "code": "3402112004",
+    "name": "Temuwuh",
+    "is_active": true
+  },
+  {
+    "id": "3402112005",
+    "district_id": "340211",
+    "code": "3402112005",
+    "name": "Terong",
+    "is_active": true
+  },
+  {
+    "id": "3402112006",
+    "district_id": "340211",
+    "code": "3402112006",
+    "name": "Jatimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402122001",
+    "district_id": "340212",
+    "code": "3402122001",
+    "name": "Baturetno",
+    "is_active": true
+  },
+  {
+    "id": "3402122002",
+    "district_id": "340212",
+    "code": "3402122002",
+    "name": "Banguntapan",
+    "is_active": true
+  },
+  {
+    "id": "3402122003",
+    "district_id": "340212",
+    "code": "3402122003",
+    "name": "Jagalan",
+    "is_active": true
+  },
+  {
+    "id": "3402122004",
+    "district_id": "340212",
+    "code": "3402122004",
+    "name": "Singosaren",
+    "is_active": true
+  },
+  {
+    "id": "3402122005",
+    "district_id": "340212",
+    "code": "3402122005",
+    "name": "Jambidan",
+    "is_active": true
+  },
+  {
+    "id": "3402122006",
+    "district_id": "340212",
+    "code": "3402122006",
+    "name": "Potorono",
+    "is_active": true
+  },
+  {
+    "id": "3402122007",
+    "district_id": "340212",
+    "code": "3402122007",
+    "name": "Tamanan",
+    "is_active": true
+  },
+  {
+    "id": "3402122008",
+    "district_id": "340212",
+    "code": "3402122008",
+    "name": "Wirokerten",
+    "is_active": true
+  },
+  {
+    "id": "3402132001",
+    "district_id": "340213",
+    "code": "3402132001",
+    "name": "Wonokromo",
+    "is_active": true
+  },
+  {
+    "id": "3402132002",
+    "district_id": "340213",
+    "code": "3402132002",
+    "name": "Pleret",
+    "is_active": true
+  },
+  {
+    "id": "3402132003",
+    "district_id": "340213",
+    "code": "3402132003",
+    "name": "Segoroyoso",
+    "is_active": true
+  },
+  {
+    "id": "3402132004",
+    "district_id": "340213",
+    "code": "3402132004",
+    "name": "Bawuran",
+    "is_active": true
+  },
+  {
+    "id": "3402132005",
+    "district_id": "340213",
+    "code": "3402132005",
+    "name": "Wonolelo",
+    "is_active": true
+  },
+  {
+    "id": "3402142001",
+    "district_id": "340214",
+    "code": "3402142001",
+    "name": "Sitimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402142002",
+    "district_id": "340214",
+    "code": "3402142002",
+    "name": "Srimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3402142003",
+    "district_id": "340214",
+    "code": "3402142003",
+    "name": "Srimartani",
+    "is_active": true
+  },
+  {
+    "id": "3402152001",
+    "district_id": "340215",
+    "code": "3402152001",
+    "name": "Pendowoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402152002",
+    "district_id": "340215",
+    "code": "3402152002",
+    "name": "Timbulharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402152003",
+    "district_id": "340215",
+    "code": "3402152003",
+    "name": "Bangunharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402152004",
+    "district_id": "340215",
+    "code": "3402152004",
+    "name": "Panggungharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402162001",
+    "district_id": "340216",
+    "code": "3402162001",
+    "name": "Bangunjiwo",
+    "is_active": true
+  },
+  {
+    "id": "3402162002",
+    "district_id": "340216",
+    "code": "3402162002",
+    "name": "Tirtonirmolo",
+    "is_active": true
+  },
+  {
+    "id": "3402162003",
+    "district_id": "340216",
+    "code": "3402162003",
+    "name": "Tamantirto",
+    "is_active": true
+  },
+  {
+    "id": "3402162004",
+    "district_id": "340216",
+    "code": "3402162004",
+    "name": "Ngestiharjo",
+    "is_active": true
+  },
+  {
+    "id": "3402172001",
+    "district_id": "340217",
+    "code": "3402172001",
+    "name": "Argodadi",
+    "is_active": true
+  },
+  {
+    "id": "3402172002",
+    "district_id": "340217",
+    "code": "3402172002",
+    "name": "Argorejo",
+    "is_active": true
+  },
+  {
+    "id": "3402172003",
+    "district_id": "340217",
+    "code": "3402172003",
+    "name": "Argosari",
+    "is_active": true
+  },
+  {
+    "id": "3402172004",
+    "district_id": "340217",
+    "code": "3402172004",
+    "name": "Argomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3403012001",
+    "district_id": "340301",
+    "code": "3403012001",
+    "name": "Wonosari",
+    "is_active": true
+  },
+  {
+    "id": "3403012002",
+    "district_id": "340301",
+    "code": "3403012002",
+    "name": "Kepek",
+    "is_active": true
+  },
+  {
+    "id": "3403012003",
+    "district_id": "340301",
+    "code": "3403012003",
+    "name": "Piyaman",
+    "is_active": true
+  },
+  {
+    "id": "3403012004",
+    "district_id": "340301",
+    "code": "3403012004",
+    "name": "Gari",
+    "is_active": true
+  },
+  {
+    "id": "3403012005",
+    "district_id": "340301",
+    "code": "3403012005",
+    "name": "Karangtengah",
+    "is_active": true
+  },
+  {
+    "id": "3403012006",
+    "district_id": "340301",
+    "code": "3403012006",
+    "name": "Selang",
+    "is_active": true
+  },
+  {
+    "id": "3403012007",
+    "district_id": "340301",
+    "code": "3403012007",
+    "name": "Baleharjo",
+    "is_active": true
+  },
+  {
+    "id": "3403012008",
+    "district_id": "340301",
+    "code": "3403012008",
+    "name": "Siraman",
+    "is_active": true
+  },
+  {
+    "id": "3403012009",
+    "district_id": "340301",
+    "code": "3403012009",
+    "name": "Pulutan",
+    "is_active": true
+  },
+  {
+    "id": "3403012010",
+    "district_id": "340301",
+    "code": "3403012010",
+    "name": "Wareng",
+    "is_active": true
+  },
+  {
+    "id": "3403012011",
+    "district_id": "340301",
+    "code": "3403012011",
+    "name": "Duwet",
+    "is_active": true
+  },
+  {
+    "id": "3403012012",
+    "district_id": "340301",
+    "code": "3403012012",
+    "name": "Mulo",
+    "is_active": true
+  },
+  {
+    "id": "3403012013",
+    "district_id": "340301",
+    "code": "3403012013",
+    "name": "Wunung",
+    "is_active": true
+  },
+  {
+    "id": "3403012014",
+    "district_id": "340301",
+    "code": "3403012014",
+    "name": "Karangrejek",
+    "is_active": true
+  },
+  {
+    "id": "3403022001",
+    "district_id": "340302",
+    "code": "3403022001",
+    "name": "Natah",
+    "is_active": true
+  },
+  {
+    "id": "3403022002",
+    "district_id": "340302",
+    "code": "3403022002",
+    "name": "Pilangrejo",
+    "is_active": true
+  },
+  {
+    "id": "3403022003",
+    "district_id": "340302",
+    "code": "3403022003",
+    "name": "Kedungpoh",
+    "is_active": true
+  },
+  {
+    "id": "3403022004",
+    "district_id": "340302",
+    "code": "3403022004",
+    "name": "Pengkol",
+    "is_active": true
+  },
+  {
+    "id": "3403022005",
+    "district_id": "340302",
+    "code": "3403022005",
+    "name": "Kedungkeris",
+    "is_active": true
+  },
+  {
+    "id": "3403022006",
+    "district_id": "340302",
+    "code": "3403022006",
+    "name": "Nglipar",
+    "is_active": true
+  },
+  {
+    "id": "3403022007",
+    "district_id": "340302",
+    "code": "3403022007",
+    "name": "Katongan",
+    "is_active": true
+  },
+  {
+    "id": "3403032001",
+    "district_id": "340303",
+    "code": "3403032001",
+    "name": "Banyusoco",
+    "is_active": true
+  },
+  {
+    "id": "3403032002",
+    "district_id": "340303",
+    "code": "3403032002",
+    "name": "Plembutan",
+    "is_active": true
+  },
+  {
+    "id": "3403032003",
+    "district_id": "340303",
+    "code": "3403032003",
+    "name": "Bleberan",
+    "is_active": true
+  },
+  {
+    "id": "3403032004",
+    "district_id": "340303",
+    "code": "3403032004",
+    "name": "Getas",
+    "is_active": true
+  },
+  {
+    "id": "3403032005",
+    "district_id": "340303",
+    "code": "3403032005",
+    "name": "Dengok",
+    "is_active": true
+  },
+  {
+    "id": "3403032006",
+    "district_id": "340303",
+    "code": "3403032006",
+    "name": "Ngunut",
+    "is_active": true
+  },
+  {
+    "id": "3403032007",
+    "district_id": "340303",
+    "code": "3403032007",
+    "name": "Playen",
+    "is_active": true
+  },
+  {
+    "id": "3403032008",
+    "district_id": "340303",
+    "code": "3403032008",
+    "name": "Ngawu",
+    "is_active": true
+  },
+  {
+    "id": "3403032009",
+    "district_id": "340303",
+    "code": "3403032009",
+    "name": "Bandung",
+    "is_active": true
+  },
+  {
+    "id": "3403032010",
+    "district_id": "340303",
+    "code": "3403032010",
+    "name": "Logandeng",
+    "is_active": true
+  },
+  {
+    "id": "3403032011",
+    "district_id": "340303",
+    "code": "3403032011",
+    "name": "Gading",
+    "is_active": true
+  },
+  {
+    "id": "3403032012",
+    "district_id": "340303",
+    "code": "3403032012",
+    "name": "Banaran",
+    "is_active": true
+  },
+  {
+    "id": "3403032013",
+    "district_id": "340303",
+    "code": "3403032013",
+    "name": "Ngleri",
+    "is_active": true
+  },
+  {
+    "id": "3403042001",
+    "district_id": "340304",
+    "code": "3403042001",
+    "name": "Bunder",
+    "is_active": true
+  },
+  {
+    "id": "3403042002",
+    "district_id": "340304",
+    "code": "3403042002",
+    "name": "Beji",
+    "is_active": true
+  },
+  {
+    "id": "3403042003",
+    "district_id": "340304",
+    "code": "3403042003",
+    "name": "Pengkok",
+    "is_active": true
+  },
+  {
+    "id": "3403042004",
+    "district_id": "340304",
+    "code": "3403042004",
+    "name": "Semoyo",
+    "is_active": true
+  },
+  {
+    "id": "3403042005",
+    "district_id": "340304",
+    "code": "3403042005",
+    "name": "Salam",
+    "is_active": true
+  },
+  {
+    "id": "3403042006",
+    "district_id": "340304",
+    "code": "3403042006",
+    "name": "Patuk",
+    "is_active": true
+  },
+  {
+    "id": "3403042007",
+    "district_id": "340304",
+    "code": "3403042007",
+    "name": "Ngoro-oro",
+    "is_active": true
+  },
+  {
+    "id": "3403042008",
+    "district_id": "340304",
+    "code": "3403042008",
+    "name": "Nglanggeran",
+    "is_active": true
+  },
+  {
+    "id": "3403042009",
+    "district_id": "340304",
+    "code": "3403042009",
+    "name": "Putat",
+    "is_active": true
+  },
+  {
+    "id": "3403042010",
+    "district_id": "340304",
+    "code": "3403042010",
+    "name": "Nglegi",
+    "is_active": true
+  },
+  {
+    "id": "3403042011",
+    "district_id": "340304",
+    "code": "3403042011",
+    "name": "Terbah",
+    "is_active": true
+  },
+  {
+    "id": "3403052001",
+    "district_id": "340305",
+    "code": "3403052001",
+    "name": "Sodo",
+    "is_active": true
+  },
+  {
+    "id": "3403052002",
+    "district_id": "340305",
+    "code": "3403052002",
+    "name": "Pampang",
+    "is_active": true
+  },
+  {
+    "id": "3403052003",
+    "district_id": "340305",
+    "code": "3403052003",
+    "name": "Grogol",
+    "is_active": true
+  },
+  {
+    "id": "3403052004",
+    "district_id": "340305",
+    "code": "3403052004",
+    "name": "Karangduwet",
+    "is_active": true
+  },
+  {
+    "id": "3403052005",
+    "district_id": "340305",
+    "code": "3403052005",
+    "name": "Karangasem",
+    "is_active": true
+  },
+  {
+    "id": "3403052006",
+    "district_id": "340305",
+    "code": "3403052006",
+    "name": "Mulusan",
+    "is_active": true
+  },
+  {
+    "id": "3403052007",
+    "district_id": "340305",
+    "code": "3403052007",
+    "name": "Giring",
+    "is_active": true
+  },
+  {
+    "id": "3403062001",
+    "district_id": "340306",
+    "code": "3403062001",
+    "name": "Girikarto",
+    "is_active": true
+  },
+  {
+    "id": "3403062002",
+    "district_id": "340306",
+    "code": "3403062002",
+    "name": "Girisekar",
+    "is_active": true
+  },
+  {
+    "id": "3403062003",
+    "district_id": "340306",
+    "code": "3403062003",
+    "name": "Girimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3403062004",
+    "district_id": "340306",
+    "code": "3403062004",
+    "name": "Giriwungu",
+    "is_active": true
+  },
+  {
+    "id": "3403062005",
+    "district_id": "340306",
+    "code": "3403062005",
+    "name": "Giriharjo",
+    "is_active": true
+  },
+  {
+    "id": "3403062006",
+    "district_id": "340306",
+    "code": "3403062006",
+    "name": "Girisuko",
+    "is_active": true
+  },
+  {
+    "id": "3403072001",
+    "district_id": "340307",
+    "code": "3403072001",
+    "name": "Giripanggung",
+    "is_active": true
+  },
+  {
+    "id": "3403072002",
+    "district_id": "340307",
+    "code": "3403072002",
+    "name": "Sumberwungu",
+    "is_active": true
+  },
+  {
+    "id": "3403072003",
+    "district_id": "340307",
+    "code": "3403072003",
+    "name": "Sidoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3403072004",
+    "district_id": "340307",
+    "code": "3403072004",
+    "name": "Tepus",
+    "is_active": true
+  },
+  {
+    "id": "3403072005",
+    "district_id": "340307",
+    "code": "3403072005",
+    "name": "Purwodadi",
+    "is_active": true
+  },
+  {
+    "id": "3403082001",
+    "district_id": "340308",
+    "code": "3403082001",
+    "name": "Ngeposari",
+    "is_active": true
+  },
+  {
+    "id": "3403082002",
+    "district_id": "340308",
+    "code": "3403082002",
+    "name": "Semanu",
+    "is_active": true
+  },
+  {
+    "id": "3403082003",
+    "district_id": "340308",
+    "code": "3403082003",
+    "name": "Pacarejo",
+    "is_active": true
+  },
+  {
+    "id": "3403082004",
+    "district_id": "340308",
+    "code": "3403082004",
+    "name": "Candirejo",
+    "is_active": true
+  },
+  {
+    "id": "3403082005",
+    "district_id": "340308",
+    "code": "3403082005",
+    "name": "Dadapayu",
+    "is_active": true
+  },
+  {
+    "id": "3403092001",
+    "district_id": "340309",
+    "code": "3403092001",
+    "name": "Bejiharjo",
+    "is_active": true
+  },
+  {
+    "id": "3403092002",
+    "district_id": "340309",
+    "code": "3403092002",
+    "name": "Wiladeg",
+    "is_active": true
+  },
+  {
+    "id": "3403092003",
+    "district_id": "340309",
+    "code": "3403092003",
+    "name": "Bendungan",
+    "is_active": true
+  },
+  {
+    "id": "3403092004",
+    "district_id": "340309",
+    "code": "3403092004",
+    "name": "Kelor",
+    "is_active": true
+  },
+  {
+    "id": "3403092005",
+    "district_id": "340309",
+    "code": "3403092005",
+    "name": "Ngipak",
+    "is_active": true
+  },
+  {
+    "id": "3403092006",
+    "district_id": "340309",
+    "code": "3403092006",
+    "name": "Karangmojo",
+    "is_active": true
+  },
+  {
+    "id": "3403092007",
+    "district_id": "340309",
+    "code": "3403092007",
+    "name": "Gedangrejo",
+    "is_active": true
+  },
+  {
+    "id": "3403092008",
+    "district_id": "340309",
+    "code": "3403092008",
+    "name": "Ngawis",
+    "is_active": true
+  },
+  {
+    "id": "3403092009",
+    "district_id": "340309",
+    "code": "3403092009",
+    "name": "Jatiayu",
+    "is_active": true
+  },
+  {
+    "id": "3403102001",
+    "district_id": "340310",
+    "code": "3403102001",
+    "name": "Umbulrejo",
+    "is_active": true
+  },
+  {
+    "id": "3403102002",
+    "district_id": "340310",
+    "code": "3403102002",
+    "name": "Sawahan",
+    "is_active": true
+  },
+  {
+    "id": "3403102003",
+    "district_id": "340310",
+    "code": "3403102003",
+    "name": "Tambakromo",
+    "is_active": true
+  },
+  {
+    "id": "3403102004",
+    "district_id": "340310",
+    "code": "3403102004",
+    "name": "Kenteng",
+    "is_active": true
+  },
+  {
+    "id": "3403102005",
+    "district_id": "340310",
+    "code": "3403102005",
+    "name": "Sumbergiri",
+    "is_active": true
+  },
+  {
+    "id": "3403102006",
+    "district_id": "340310",
+    "code": "3403102006",
+    "name": "Genjahan",
+    "is_active": true
+  },
+  {
+    "id": "3403102007",
+    "district_id": "340310",
+    "code": "3403102007",
+    "name": "Ponjong",
+    "is_active": true
+  },
+  {
+    "id": "3403102008",
+    "district_id": "340310",
+    "code": "3403102008",
+    "name": "Karangasem",
+    "is_active": true
+  },
+  {
+    "id": "3403102009",
+    "district_id": "340310",
+    "code": "3403102009",
+    "name": "Bedoyo",
+    "is_active": true
+  },
+  {
+    "id": "3403102010",
+    "district_id": "340310",
+    "code": "3403102010",
+    "name": "Sidorejo",
+    "is_active": true
+  },
+  {
+    "id": "3403102011",
+    "district_id": "340310",
+    "code": "3403102011",
+    "name": "Gombang",
+    "is_active": true
+  },
+  {
+    "id": "3403112001",
+    "district_id": "340311",
+    "code": "3403112001",
+    "name": "Bohol",
+    "is_active": true
+  },
+  {
+    "id": "3403112002",
+    "district_id": "340311",
+    "code": "3403112002",
+    "name": "Pringombo",
+    "is_active": true
+  },
+  {
+    "id": "3403112003",
+    "district_id": "340311",
+    "code": "3403112003",
+    "name": "Botodayaan",
+    "is_active": true
+  },
+  {
+    "id": "3403112004",
+    "district_id": "340311",
+    "code": "3403112004",
+    "name": "Petir",
+    "is_active": true
+  },
+  {
+    "id": "3403112005",
+    "district_id": "340311",
+    "code": "3403112005",
+    "name": "Pucanganom",
+    "is_active": true
+  },
+  {
+    "id": "3403112006",
+    "district_id": "340311",
+    "code": "3403112006",
+    "name": "Semugih",
+    "is_active": true
+  },
+  {
+    "id": "3403112007",
+    "district_id": "340311",
+    "code": "3403112007",
+    "name": "Melikan",
+    "is_active": true
+  },
+  {
+    "id": "3403112008",
+    "district_id": "340311",
+    "code": "3403112008",
+    "name": "Karangwuni",
+    "is_active": true
+  },
+  {
+    "id": "3403122001",
+    "district_id": "340312",
+    "code": "3403122001",
+    "name": "Kalitekuk",
+    "is_active": true
+  },
+  {
+    "id": "3403122002",
+    "district_id": "340312",
+    "code": "3403122002",
+    "name": "Kemejing",
+    "is_active": true
+  },
+  {
+    "id": "3403122003",
+    "district_id": "340312",
+    "code": "3403122003",
+    "name": "Bulurejo",
+    "is_active": true
+  },
+  {
+    "id": "3403122004",
+    "district_id": "340312",
+    "code": "3403122004",
+    "name": "Sumberejo",
+    "is_active": true
+  },
+  {
+    "id": "3403122005",
+    "district_id": "340312",
+    "code": "3403122005",
+    "name": "Bendung",
+    "is_active": true
+  },
+  {
+    "id": "3403122006",
+    "district_id": "340312",
+    "code": "3403122006",
+    "name": "Candirejo",
+    "is_active": true
+  },
+  {
+    "id": "3403122007",
+    "district_id": "340312",
+    "code": "3403122007",
+    "name": "Rejosari",
+    "is_active": true
+  },
+  {
+    "id": "3403122008",
+    "district_id": "340312",
+    "code": "3403122008",
+    "name": "Karangsari",
+    "is_active": true
+  },
+  {
+    "id": "3403122009",
+    "district_id": "340312",
+    "code": "3403122009",
+    "name": "Pundungsari",
+    "is_active": true
+  },
+  {
+    "id": "3403122010",
+    "district_id": "340312",
+    "code": "3403122010",
+    "name": "Semin",
+    "is_active": true
+  },
+  {
+    "id": "3403132001",
+    "district_id": "340313",
+    "code": "3403132001",
+    "name": "Tancep",
+    "is_active": true
+  },
+  {
+    "id": "3403132002",
+    "district_id": "340313",
+    "code": "3403132002",
+    "name": "Sambirejo",
+    "is_active": true
+  },
+  {
+    "id": "3403132003",
+    "district_id": "340313",
+    "code": "3403132003",
+    "name": "Jurangjero",
+    "is_active": true
+  },
+  {
+    "id": "3403132004",
+    "district_id": "340313",
+    "code": "3403132004",
+    "name": "Kampung",
+    "is_active": true
+  },
+  {
+    "id": "3403132005",
+    "district_id": "340313",
+    "code": "3403132005",
+    "name": "Beji",
+    "is_active": true
+  },
+  {
+    "id": "3403132006",
+    "district_id": "340313",
+    "code": "3403132006",
+    "name": "Watusigar",
+    "is_active": true
+  },
+  {
+    "id": "3403142001",
+    "district_id": "340314",
+    "code": "3403142001",
+    "name": "Hargomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3403142002",
+    "district_id": "340314",
+    "code": "3403142002",
+    "name": "Mertelu",
+    "is_active": true
+  },
+  {
+    "id": "3403142003",
+    "district_id": "340314",
+    "code": "3403142003",
+    "name": "Watugajah",
+    "is_active": true
+  },
+  {
+    "id": "3403142004",
+    "district_id": "340314",
+    "code": "3403142004",
+    "name": "Sampang",
+    "is_active": true
+  },
+  {
+    "id": "3403142005",
+    "district_id": "340314",
+    "code": "3403142005",
+    "name": "Serut",
+    "is_active": true
+  },
+  {
+    "id": "3403142006",
+    "district_id": "340314",
+    "code": "3403142006",
+    "name": "Ngalang",
+    "is_active": true
+  },
+  {
+    "id": "3403142007",
+    "district_id": "340314",
+    "code": "3403142007",
+    "name": "Tegalrejo",
+    "is_active": true
+  },
+  {
+    "id": "3403152001",
+    "district_id": "340315",
+    "code": "3403152001",
+    "name": "Krambilsawit",
+    "is_active": true
+  },
+  {
+    "id": "3403152002",
+    "district_id": "340315",
+    "code": "3403152002",
+    "name": "Ngloro",
+    "is_active": true
+  },
+  {
+    "id": "3403152003",
+    "district_id": "340315",
+    "code": "3403152003",
+    "name": "Jetis",
+    "is_active": true
+  },
+  {
+    "id": "3403152004",
+    "district_id": "340315",
+    "code": "3403152004",
+    "name": "Kepek",
+    "is_active": true
+  },
+  {
+    "id": "3403152005",
+    "district_id": "340315",
+    "code": "3403152005",
+    "name": "Kanigoro",
+    "is_active": true
+  },
+  {
+    "id": "3403152006",
+    "district_id": "340315",
+    "code": "3403152006",
+    "name": "Monggol",
+    "is_active": true
+  },
+  {
+    "id": "3403152007",
+    "district_id": "340315",
+    "code": "3403152007",
+    "name": "Planjan",
+    "is_active": true
+  },
+  {
+    "id": "3403162001",
+    "district_id": "340316",
+    "code": "3403162001",
+    "name": "Balong",
+    "is_active": true
+  },
+  {
+    "id": "3403162002",
+    "district_id": "340316",
+    "code": "3403162002",
+    "name": "Jepitu",
+    "is_active": true
+  },
+  {
+    "id": "3403162003",
+    "district_id": "340316",
+    "code": "3403162003",
+    "name": "Karangawen",
+    "is_active": true
+  },
+  {
+    "id": "3403162004",
+    "district_id": "340316",
+    "code": "3403162004",
+    "name": "Nglindur",
+    "is_active": true
+  },
+  {
+    "id": "3403162005",
+    "district_id": "340316",
+    "code": "3403162005",
+    "name": "Jerukwudel",
+    "is_active": true
+  },
+  {
+    "id": "3403162006",
+    "district_id": "340316",
+    "code": "3403162006",
+    "name": "Tileng",
+    "is_active": true
+  },
+  {
+    "id": "3403162007",
+    "district_id": "340316",
+    "code": "3403162007",
+    "name": "Pucung",
+    "is_active": true
+  },
+  {
+    "id": "3403162008",
+    "district_id": "340316",
+    "code": "3403162008",
+    "name": "Songbanyu",
+    "is_active": true
+  },
+  {
+    "id": "3403172001",
+    "district_id": "340317",
+    "code": "3403172001",
+    "name": "Hargosari",
+    "is_active": true
+  },
+  {
+    "id": "3403172002",
+    "district_id": "340317",
+    "code": "3403172002",
+    "name": "Kemiri",
+    "is_active": true
+  },
+  {
+    "id": "3403172003",
+    "district_id": "340317",
+    "code": "3403172003",
+    "name": "Kemadang",
+    "is_active": true
+  },
+  {
+    "id": "3403172004",
+    "district_id": "340317",
+    "code": "3403172004",
+    "name": "Banjarejo",
+    "is_active": true
+  },
+  {
+    "id": "3403172005",
+    "district_id": "340317",
+    "code": "3403172005",
+    "name": "Ngestirejo",
+    "is_active": true
+  },
+  {
+    "id": "3403182001",
+    "district_id": "340318",
+    "code": "3403182001",
+    "name": "Giripurwo",
+    "is_active": true
+  },
+  {
+    "id": "3403182002",
+    "district_id": "340318",
+    "code": "3403182002",
+    "name": "Giricahyo",
+    "is_active": true
+  },
+  {
+    "id": "3403182003",
+    "district_id": "340318",
+    "code": "3403182003",
+    "name": "Girijati",
+    "is_active": true
+  },
+  {
+    "id": "3403182004",
+    "district_id": "340318",
+    "code": "3403182004",
+    "name": "Giriasih",
+    "is_active": true
+  },
+  {
+    "id": "3403182005",
+    "district_id": "340318",
+    "code": "3403182005",
+    "name": "Giritirto",
+    "is_active": true
+  },
+  {
+    "id": "3404012001",
+    "district_id": "340401",
+    "code": "3404012001",
+    "name": "Balecatur",
+    "is_active": true
+  },
+  {
+    "id": "3404012002",
+    "district_id": "340401",
+    "code": "3404012002",
+    "name": "Ambarketawang",
+    "is_active": true
+  },
+  {
+    "id": "3404012003",
+    "district_id": "340401",
+    "code": "3404012003",
+    "name": "Banyuraden",
+    "is_active": true
+  },
+  {
+    "id": "3404012004",
+    "district_id": "340401",
+    "code": "3404012004",
+    "name": "Nogotirto",
+    "is_active": true
+  },
+  {
+    "id": "3404012005",
+    "district_id": "340401",
+    "code": "3404012005",
+    "name": "Trihanggo",
+    "is_active": true
+  },
+  {
+    "id": "3404022001",
+    "district_id": "340402",
+    "code": "3404022001",
+    "name": "Sidorejo",
+    "is_active": true
+  },
+  {
+    "id": "3404022002",
+    "district_id": "340402",
+    "code": "3404022002",
+    "name": "Sidoluhur",
+    "is_active": true
+  },
+  {
+    "id": "3404022003",
+    "district_id": "340402",
+    "code": "3404022003",
+    "name": "Sidomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3404022004",
+    "district_id": "340402",
+    "code": "3404022004",
+    "name": "Sidoagung",
+    "is_active": true
+  },
+  {
+    "id": "3404022005",
+    "district_id": "340402",
+    "code": "3404022005",
+    "name": "Sidokarto",
+    "is_active": true
+  },
+  {
+    "id": "3404022006",
+    "district_id": "340402",
+    "code": "3404022006",
+    "name": "Sidoarum",
+    "is_active": true
+  },
+  {
+    "id": "3404022007",
+    "district_id": "340402",
+    "code": "3404022007",
+    "name": "Sidomoyo",
+    "is_active": true
+  },
+  {
+    "id": "3404032001",
+    "district_id": "340403",
+    "code": "3404032001",
+    "name": "Sumberrahayu",
+    "is_active": true
+  },
+  {
+    "id": "3404032002",
+    "district_id": "340403",
+    "code": "3404032002",
+    "name": "Sumbersari",
+    "is_active": true
+  },
+  {
+    "id": "3404032003",
+    "district_id": "340403",
+    "code": "3404032003",
+    "name": "Sumberagung",
+    "is_active": true
+  },
+  {
+    "id": "3404032004",
+    "district_id": "340403",
+    "code": "3404032004",
+    "name": "Sumberarum",
+    "is_active": true
+  },
+  {
+    "id": "3404042001",
+    "district_id": "340404",
+    "code": "3404042001",
+    "name": "Sendangarum",
+    "is_active": true
+  },
+  {
+    "id": "3404042002",
+    "district_id": "340404",
+    "code": "3404042002",
+    "name": "Sendangmulyo",
+    "is_active": true
+  },
+  {
+    "id": "3404042003",
+    "district_id": "340404",
+    "code": "3404042003",
+    "name": "Sendangagung",
+    "is_active": true
+  },
+  {
+    "id": "3404042004",
+    "district_id": "340404",
+    "code": "3404042004",
+    "name": "Sendangsari",
+    "is_active": true
+  },
+  {
+    "id": "3404042005",
+    "district_id": "340404",
+    "code": "3404042005",
+    "name": "Sendangrejo",
+    "is_active": true
+  },
+  {
+    "id": "3404052001",
+    "district_id": "340405",
+    "code": "3404052001",
+    "name": "Margoluwih",
+    "is_active": true
+  },
+  {
+    "id": "3404052002",
+    "district_id": "340405",
+    "code": "3404052002",
+    "name": "Margodadi",
+    "is_active": true
+  },
+  {
+    "id": "3404052003",
+    "district_id": "340405",
+    "code": "3404052003",
+    "name": "Margokaton",
+    "is_active": true
+  },
+  {
+    "id": "3404052004",
+    "district_id": "340405",
+    "code": "3404052004",
+    "name": "Margomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3404052005",
+    "district_id": "340405",
+    "code": "3404052005",
+    "name": "Margoagung",
+    "is_active": true
+  },
+  {
+    "id": "3404062001",
+    "district_id": "340406",
+    "code": "3404062001",
+    "name": "Sinduadi",
+    "is_active": true
+  },
+  {
+    "id": "3404062002",
+    "district_id": "340406",
+    "code": "3404062002",
+    "name": "Sendangadi",
+    "is_active": true
+  },
+  {
+    "id": "3404062003",
+    "district_id": "340406",
+    "code": "3404062003",
+    "name": "Tlogoadi",
+    "is_active": true
+  },
+  {
+    "id": "3404062004",
+    "district_id": "340406",
+    "code": "3404062004",
+    "name": "Tirtoadi",
+    "is_active": true
+  },
+  {
+    "id": "3404062005",
+    "district_id": "340406",
+    "code": "3404062005",
+    "name": "Sumberadi",
+    "is_active": true
+  },
+  {
+    "id": "3404072001",
+    "district_id": "340407",
+    "code": "3404072001",
+    "name": "Caturtunggal",
+    "is_active": true
+  },
+  {
+    "id": "3404072002",
+    "district_id": "340407",
+    "code": "3404072002",
+    "name": "Maguwoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404072003",
+    "district_id": "340407",
+    "code": "3404072003",
+    "name": "Condongcatur",
+    "is_active": true
+  },
+  {
+    "id": "3404082001",
+    "district_id": "340408",
+    "code": "3404082001",
+    "name": "Sendangtirto",
+    "is_active": true
+  },
+  {
+    "id": "3404082002",
+    "district_id": "340408",
+    "code": "3404082002",
+    "name": "Tegaltirto",
+    "is_active": true
+  },
+  {
+    "id": "3404082003",
+    "district_id": "340408",
+    "code": "3404082003",
+    "name": "Kalitirto",
+    "is_active": true
+  },
+  {
+    "id": "3404082004",
+    "district_id": "340408",
+    "code": "3404082004",
+    "name": "Jogotirto",
+    "is_active": true
+  },
+  {
+    "id": "3404092001",
+    "district_id": "340409",
+    "code": "3404092001",
+    "name": "Sumberharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404092002",
+    "district_id": "340409",
+    "code": "3404092002",
+    "name": "Wukirharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404092003",
+    "district_id": "340409",
+    "code": "3404092003",
+    "name": "Gayamharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404092004",
+    "district_id": "340409",
+    "code": "3404092004",
+    "name": "Sambirejo",
+    "is_active": true
+  },
+  {
+    "id": "3404092005",
+    "district_id": "340409",
+    "code": "3404092005",
+    "name": "Madurejo",
+    "is_active": true
+  },
+  {
+    "id": "3404092006",
+    "district_id": "340409",
+    "code": "3404092006",
+    "name": "Bokoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404102001",
+    "district_id": "340410",
+    "code": "3404102001",
+    "name": "Purwomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404102002",
+    "district_id": "340410",
+    "code": "3404102002",
+    "name": "Tirtomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404102003",
+    "district_id": "340410",
+    "code": "3404102003",
+    "name": "Tamanmartani",
+    "is_active": true
+  },
+  {
+    "id": "3404102004",
+    "district_id": "340410",
+    "code": "3404102004",
+    "name": "Selomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404112001",
+    "district_id": "340411",
+    "code": "3404112001",
+    "name": "Sindumartani",
+    "is_active": true
+  },
+  {
+    "id": "3404112002",
+    "district_id": "340411",
+    "code": "3404112002",
+    "name": "Bimomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404112003",
+    "district_id": "340411",
+    "code": "3404112003",
+    "name": "Widodomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404112004",
+    "district_id": "340411",
+    "code": "3404112004",
+    "name": "Wedomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404112005",
+    "district_id": "340411",
+    "code": "3404112005",
+    "name": "Umbulmartani",
+    "is_active": true
+  },
+  {
+    "id": "3404122001",
+    "district_id": "340412",
+    "code": "3404122001",
+    "name": "Sariharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404122002",
+    "district_id": "340412",
+    "code": "3404122002",
+    "name": "Minomartani",
+    "is_active": true
+  },
+  {
+    "id": "3404122003",
+    "district_id": "340412",
+    "code": "3404122003",
+    "name": "Sinduharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404122004",
+    "district_id": "340412",
+    "code": "3404122004",
+    "name": "Sukoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404122005",
+    "district_id": "340412",
+    "code": "3404122005",
+    "name": "Sardonoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404122006",
+    "district_id": "340412",
+    "code": "3404122006",
+    "name": "Donoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404132001",
+    "district_id": "340413",
+    "code": "3404132001",
+    "name": "Caturharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404132002",
+    "district_id": "340413",
+    "code": "3404132002",
+    "name": "Triharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404132003",
+    "district_id": "340413",
+    "code": "3404132003",
+    "name": "Tridadi",
+    "is_active": true
+  },
+  {
+    "id": "3404132004",
+    "district_id": "340413",
+    "code": "3404132004",
+    "name": "Pandowoharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404132005",
+    "district_id": "340413",
+    "code": "3404132005",
+    "name": "Trimulyo",
+    "is_active": true
+  },
+  {
+    "id": "3404142001",
+    "district_id": "340414",
+    "code": "3404142001",
+    "name": "Banyurejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142002",
+    "district_id": "340414",
+    "code": "3404142002",
+    "name": "Tambakrejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142003",
+    "district_id": "340414",
+    "code": "3404142003",
+    "name": "Sumberrejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142004",
+    "district_id": "340414",
+    "code": "3404142004",
+    "name": "Pondokrejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142005",
+    "district_id": "340414",
+    "code": "3404142005",
+    "name": "Mororejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142006",
+    "district_id": "340414",
+    "code": "3404142006",
+    "name": "Margorejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142007",
+    "district_id": "340414",
+    "code": "3404142007",
+    "name": "Lumbungrejo",
+    "is_active": true
+  },
+  {
+    "id": "3404142008",
+    "district_id": "340414",
+    "code": "3404142008",
+    "name": "Merdikorejo",
+    "is_active": true
+  },
+  {
+    "id": "3404152001",
+    "district_id": "340415",
+    "code": "3404152001",
+    "name": "Bangunkerto",
+    "is_active": true
+  },
+  {
+    "id": "3404152002",
+    "district_id": "340415",
+    "code": "3404152002",
+    "name": "Donokerto",
+    "is_active": true
+  },
+  {
+    "id": "3404152003",
+    "district_id": "340415",
+    "code": "3404152003",
+    "name": "Girikerto",
+    "is_active": true
+  },
+  {
+    "id": "3404152004",
+    "district_id": "340415",
+    "code": "3404152004",
+    "name": "Wonokerto",
+    "is_active": true
+  },
+  {
+    "id": "3404162001",
+    "district_id": "340416",
+    "code": "3404162001",
+    "name": "Purwobinangun",
+    "is_active": true
+  },
+  {
+    "id": "3404162002",
+    "district_id": "340416",
+    "code": "3404162002",
+    "name": "Candibinangun",
+    "is_active": true
+  },
+  {
+    "id": "3404162003",
+    "district_id": "340416",
+    "code": "3404162003",
+    "name": "Harjobinangun",
+    "is_active": true
+  },
+  {
+    "id": "3404162004",
+    "district_id": "340416",
+    "code": "3404162004",
+    "name": "Pakembinangun",
+    "is_active": true
+  },
+  {
+    "id": "3404162005",
+    "district_id": "340416",
+    "code": "3404162005",
+    "name": "Hargobinangun",
+    "is_active": true
+  },
+  {
+    "id": "3404172001",
+    "district_id": "340417",
+    "code": "3404172001",
+    "name": "Argomulyo",
+    "is_active": true
+  },
+  {
+    "id": "3404172002",
+    "district_id": "340417",
+    "code": "3404172002",
+    "name": "Wukirsari",
+    "is_active": true
+  },
+  {
+    "id": "3404172003",
+    "district_id": "340417",
+    "code": "3404172003",
+    "name": "Glagaharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404172004",
+    "district_id": "340417",
+    "code": "3404172004",
+    "name": "Kepuharjo",
+    "is_active": true
+  },
+  {
+    "id": "3404172005",
+    "district_id": "340417",
+    "code": "3404172005",
+    "name": "Umbulharjo",
+    "is_active": true
+  },
+  {
+    "id": "3471011001",
+    "district_id": "347101",
+    "code": "3471011001",
+    "name": "Kricak",
+    "is_active": true
+  },
+  {
+    "id": "3471011002",
+    "district_id": "347101",
+    "code": "3471011002",
+    "name": "Karangwaru",
+    "is_active": true
+  },
+  {
+    "id": "3471011003",
+    "district_id": "347101",
+    "code": "3471011003",
+    "name": "Tegalrejo",
+    "is_active": true
+  },
+  {
+    "id": "3471011004",
+    "district_id": "347101",
+    "code": "3471011004",
+    "name": "Bener",
+    "is_active": true
+  },
+  {
+    "id": "3471021001",
+    "district_id": "347102",
+    "code": "3471021001",
+    "name": "Bumijo",
+    "is_active": true
+  },
+  {
+    "id": "3471021002",
+    "district_id": "347102",
+    "code": "3471021002",
+    "name": "Cokrodiningratan",
+    "is_active": true
+  },
+  {
+    "id": "3471021003",
+    "district_id": "347102",
+    "code": "3471021003",
+    "name": "Gowongan",
+    "is_active": true
+  },
+  {
+    "id": "3471031001",
+    "district_id": "347103",
+    "code": "3471031001",
+    "name": "Demangan",
+    "is_active": true
+  },
+  {
+    "id": "3471031002",
+    "district_id": "347103",
+    "code": "3471031002",
+    "name": "Kotabaru",
+    "is_active": true
+  },
+  {
+    "id": "3471031003",
+    "district_id": "347103",
+    "code": "3471031003",
+    "name": "Klitren",
+    "is_active": true
+  },
+  {
+    "id": "3471031004",
+    "district_id": "347103",
+    "code": "3471031004",
+    "name": "Baciro",
+    "is_active": true
+  },
+  {
+    "id": "3471031005",
+    "district_id": "347103",
+    "code": "3471031005",
+    "name": "Terban",
+    "is_active": true
+  },
+  {
+    "id": "3471041001",
+    "district_id": "347104",
+    "code": "3471041001",
+    "name": "Suryatmajan",
+    "is_active": true
+  },
+  {
+    "id": "3471041002",
+    "district_id": "347104",
+    "code": "3471041002",
+    "name": "Tegalpanggung",
+    "is_active": true
+  },
+  {
+    "id": "3471041003",
+    "district_id": "347104",
+    "code": "3471041003",
+    "name": "Bausasran",
+    "is_active": true
+  },
+  {
+    "id": "3471051001",
+    "district_id": "347105",
+    "code": "3471051001",
+    "name": "Sosromenduran",
+    "is_active": true
+  },
+  {
+    "id": "3471051002",
+    "district_id": "347105",
+    "code": "3471051002",
+    "name": "Pringgokusuman",
+    "is_active": true
+  },
+  {
+    "id": "3471061001",
+    "district_id": "347106",
+    "code": "3471061001",
+    "name": "Ngampilan",
+    "is_active": true
+  },
+  {
+    "id": "3471061002",
+    "district_id": "347106",
+    "code": "3471061002",
+    "name": "Notoprajan",
+    "is_active": true
+  },
+  {
+    "id": "3471071001",
+    "district_id": "347107",
+    "code": "3471071001",
+    "name": "Pakuncen",
+    "is_active": true
+  },
+  {
+    "id": "3471071002",
+    "district_id": "347107",
+    "code": "3471071002",
+    "name": "Wirobrajan",
+    "is_active": true
+  },
+  {
+    "id": "3471071003",
+    "district_id": "347107",
+    "code": "3471071003",
+    "name": "Patangpuluhan",
+    "is_active": true
+  },
+  {
+    "id": "3471081001",
+    "district_id": "347108",
+    "code": "3471081001",
+    "name": "Gedongkiwo",
+    "is_active": true
+  },
+  {
+    "id": "3471081002",
+    "district_id": "347108",
+    "code": "3471081002",
+    "name": "Suryodiningratan",
+    "is_active": true
+  },
+  {
+    "id": "3471081003",
+    "district_id": "347108",
+    "code": "3471081003",
+    "name": "Mantrijeron",
+    "is_active": true
+  },
+  {
+    "id": "3471091001",
+    "district_id": "347109",
+    "code": "3471091001",
+    "name": "Patehan",
+    "is_active": true
+  },
+  {
+    "id": "3471091002",
+    "district_id": "347109",
+    "code": "3471091002",
+    "name": "Panembahan",
+    "is_active": true
+  },
+  {
+    "id": "3471091003",
+    "district_id": "347109",
+    "code": "3471091003",
+    "name": "Kadipaten",
+    "is_active": true
+  },
+  {
+    "id": "3471101001",
+    "district_id": "347110",
+    "code": "3471101001",
+    "name": "Ngupasan",
+    "is_active": true
+  },
+  {
+    "id": "3471101002",
+    "district_id": "347110",
+    "code": "3471101002",
+    "name": "Prawirodirjan",
+    "is_active": true
+  },
+  {
+    "id": "3471111001",
+    "district_id": "347111",
+    "code": "3471111001",
+    "name": "Purwokinanti",
+    "is_active": true
+  },
+  {
+    "id": "3471111002",
+    "district_id": "347111",
+    "code": "3471111002",
+    "name": "Gunungketur",
+    "is_active": true
+  },
+  {
+    "id": "3471121001",
+    "district_id": "347112",
+    "code": "3471121001",
+    "name": "Keparakan",
+    "is_active": true
+  },
+  {
+    "id": "3471121002",
+    "district_id": "347112",
+    "code": "3471121002",
+    "name": "Wirogunan",
+    "is_active": true
+  },
+  {
+    "id": "3471121003",
+    "district_id": "347112",
+    "code": "3471121003",
+    "name": "Brontokusuman",
+    "is_active": true
+  },
+  {
+    "id": "3471131001",
+    "district_id": "347113",
+    "code": "3471131001",
+    "name": "Semaki",
+    "is_active": true
+  },
+  {
+    "id": "3471131002",
+    "district_id": "347113",
+    "code": "3471131002",
+    "name": "Muja Muju",
+    "is_active": true
+  },
+  {
+    "id": "3471131003",
+    "district_id": "347113",
+    "code": "3471131003",
+    "name": "Tahunan",
+    "is_active": true
+  },
+  {
+    "id": "3471131004",
+    "district_id": "347113",
+    "code": "3471131004",
+    "name": "Warungboto",
+    "is_active": true
+  },
+  {
+    "id": "3471131005",
+    "district_id": "347113",
+    "code": "3471131005",
+    "name": "Pandeyan",
+    "is_active": true
+  },
+  {
+    "id": "3471131006",
+    "district_id": "347113",
+    "code": "3471131006",
+    "name": "Sorosutan",
+    "is_active": true
+  },
+  {
+    "id": "3471131007",
+    "district_id": "347113",
+    "code": "3471131007",
+    "name": "Giwangan",
+    "is_active": true
+  },
+  {
+    "id": "3471141001",
+    "district_id": "347114",
+    "code": "3471141001",
+    "name": "Rejowinangun",
+    "is_active": true
+  },
+  {
+    "id": "3471141002",
+    "district_id": "347114",
+    "code": "3471141002",
+    "name": "Prenggan",
+    "is_active": true
+  },
+  {
+    "id": "3471141003",
+    "district_id": "347114",
+    "code": "3471141003",
+    "name": "Purbayan",
+    "is_active": true
+  }
+]
